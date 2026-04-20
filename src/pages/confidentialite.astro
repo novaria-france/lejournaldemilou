@@ -1,0 +1,117 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import { SITE } from '~/config/site';
+const today = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+---
+<BaseLayout title="Politique de confidentialité" description="Comment nous collectons, utilisons et protégeons vos données personnelles. Conforme RGPD.">
+  <section class="container-wide pt-12 md:pt-16 pb-16">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'Confidentialité' }]} />
+    <div class="container-prose">
+      <h1 class="text-4xl md:text-5xl mb-6">Politique de confidentialité</h1>
+      <p class="text-sm text-[var(--color-muted)] mb-10">Dernière mise à jour : {today}</p>
+
+      <div class="prose-milou">
+        <p>
+          Cette politique décrit comment {SITE.org.legalName} collecte, utilise et protège les données personnelles des visiteurs et abonnés du site lejournaldemilou.fr, dans le respect du Règlement Général sur la Protection des Données (RGPD) et de la loi Informatique et Libertés.
+        </p>
+
+        <h2>1. Responsable du traitement</h2>
+        <p>
+          Le responsable du traitement est <strong>{SITE.org.legalName}</strong>, SIRET {SITE.org.siret}, représentée par son président {SITE.org.president}.<br/>
+          Contact : <a href={`mailto:${SITE.org.email}`}>{SITE.org.email}</a>.
+        </p>
+
+        <h2>2. Données collectées et finalités</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Donnée</th>
+              <th>Finalité</th>
+              <th>Base légale</th>
+              <th>Durée</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Email (newsletter)</td>
+              <td>Envoi de la newsletter "Le Courrier de Milou"</td>
+              <td>Consentement</td>
+              <td>Jusqu'à désabonnement + 3 ans</td>
+            </tr>
+            <tr>
+              <td>Email + message (contact)</td>
+              <td>Répondre à votre demande</td>
+              <td>Intérêt légitime</td>
+              <td>3 ans</td>
+            </tr>
+            <tr>
+              <td>Données de navigation (analytics)</td>
+              <td>Mesurer l'audience anonymisée</td>
+              <td>Consentement (via cookie)</td>
+              <td>13 mois max</td>
+            </tr>
+            <tr>
+              <td>Adresse IP (logs hébergeur)</td>
+              <td>Sécurité, anti-fraude</td>
+              <td>Intérêt légitime</td>
+              <td>12 mois</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>3. Sous-traitants et destinataires</h2>
+        <p>
+          Nous faisons appel aux prestataires suivants, engagés par contrat au respect du RGPD :
+        </p>
+        <ul>
+          <li><strong>Klaviyo, Inc.</strong> (États-Unis) — envoi de la newsletter. Transfert hors UE encadré par des clauses contractuelles types et le DPF (Data Privacy Framework).</li>
+          <li><strong>Cloudflare, Inc.</strong> (États-Unis) — hébergement du site, CDN, protection anti-DDoS. Encadré par clauses contractuelles types.</li>
+          <li><strong>Google LLC</strong> (États-Unis) — Google Analytics 4 (audience anonymisée), Google Search Console. Encadré par DPF.</li>
+          <li><strong>Amazon EU S.à r.l.</strong> (Luxembourg) — programme Amazon Associates (cookie posé sur le site d'Amazon, pas sur le nôtre, lorsque vous cliquez sur un lien d'affiliation).</li>
+        </ul>
+
+        <h2>4. Vos droits</h2>
+        <p>
+          Conformément au RGPD, vous disposez des droits suivants :
+        </p>
+        <ul>
+          <li><strong>Droit d'accès</strong> — obtenir une copie des données que nous détenons sur vous.</li>
+          <li><strong>Droit de rectification</strong> — corriger une donnée inexacte.</li>
+          <li><strong>Droit à l'effacement</strong> (« droit à l'oubli »).</li>
+          <li><strong>Droit à la limitation</strong> du traitement.</li>
+          <li><strong>Droit à la portabilité</strong> de vos données.</li>
+          <li><strong>Droit d'opposition</strong> au traitement.</li>
+          <li><strong>Droit de retirer votre consentement</strong> à tout moment (désabonnement newsletter en un clic).</li>
+          <li><strong>Droit de définir des directives</strong> relatives au sort de vos données après votre décès.</li>
+        </ul>
+        <p>
+          Pour exercer ces droits : écrivez à <a href={`mailto:${SITE.org.email}`}>{SITE.org.email}</a>. Nous vous répondrons dans un délai maximum d'un mois.
+        </p>
+        <p>
+          En cas de désaccord, vous pouvez introduire une réclamation auprès de la <strong>CNIL</strong> (Commission Nationale de l'Informatique et des Libertés) : <a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>.
+        </p>
+
+        <h2>5. Sécurité</h2>
+        <p>
+          Nous mettons en œuvre des mesures techniques et organisationnelles raisonnables pour protéger vos données : HTTPS systématique, mots de passe robustes, accès restreints, hébergeurs certifiés.
+        </p>
+
+        <h2>6. Cookies</h2>
+        <p>
+          Pour le détail des cookies utilisés, consultez notre <a href="/cookies">politique cookies</a>.
+        </p>
+
+        <h2>7. Mineurs</h2>
+        <p>
+          Le site ne s'adresse pas aux mineurs de moins de 15 ans. Nous ne collectons pas sciemment de données d'enfants. Si vous pensez qu'un enfant nous a transmis des données, contactez-nous et nous les supprimerons.
+        </p>
+
+        <h2>8. Modifications</h2>
+        <p>
+          Cette politique peut être mise à jour. La date de dernière mise à jour figure en haut du document. Pour les modifications substantielles, nous vous informerons par email (si vous êtes abonné).
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

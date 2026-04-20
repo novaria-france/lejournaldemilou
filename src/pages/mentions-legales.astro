@@ -1,0 +1,85 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import { SITE } from '~/config/site';
+const today = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+---
+<BaseLayout title="Mentions légales" description="Mentions légales du site Le Journal de Milou — éditeur, hébergeur, propriété intellectuelle.">
+  <section class="container-wide pt-12 md:pt-16 pb-16">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'Mentions légales' }]} />
+    <div class="container-prose">
+      <h1 class="text-4xl md:text-5xl mb-6">Mentions légales</h1>
+      <p class="text-sm text-[var(--color-muted)] mb-10">Dernière mise à jour : {today}</p>
+
+      <div class="prose-milou">
+        <h2>1. Éditeur du site</h2>
+        <p>
+          Le site <strong>lejournaldemilou.fr</strong> est édité par :<br/>
+          <strong>{SITE.org.legalName}</strong>, Société par Actions Simplifiée Unipersonnelle (SASU).<br/>
+          SIRET : {SITE.org.siret}<br/>
+          Président : {SITE.org.president}<br/>
+          Email : <a href={`mailto:${SITE.org.email}`}>{SITE.org.email}</a><br/>
+          Site internet de la société : <a href={`https://${SITE.org.domain}`}>{SITE.org.domain}</a>
+        </p>
+        <p>
+          Directeur de la publication : {SITE.org.president}.
+        </p>
+
+        <h2>2. Hébergement</h2>
+        <p>
+          Le site est hébergé par <strong>Cloudflare, Inc.</strong>, 101 Townsend St, San Francisco, CA 94107, États-Unis, via l'offre Cloudflare Pages.<br/>
+          Le nom de domaine est enregistré chez <strong>Hostinger International Ltd</strong>, 61 Lordou Vironos Street, 6023 Larnaca, Chypre.
+        </p>
+
+        <h2>3. Propriété intellectuelle</h2>
+        <p>
+          L'ensemble des contenus publiés sur ce site (textes, photographies, illustrations, éléments graphiques, mise en page, code source, logos) est la propriété exclusive de {SITE.org.legalName} ou de ses ayants droit, et est protégé par le droit de la propriété intellectuelle (articles L.111-1 et suivants du Code de la propriété intellectuelle).
+        </p>
+        <p>
+          Toute reproduction, représentation, modification, publication, adaptation, intégrale ou partielle, par quelque procédé que ce soit et sur quelque support que ce soit, est interdite sans autorisation écrite préalable. Les citations courtes sont autorisées à condition d'indiquer clairement la source (lejournaldemilou.fr) et un lien actif vers la page citée.
+        </p>
+
+        <h2>4. Liens hypertextes</h2>
+        <p>
+          Le site peut contenir des liens vers d'autres sites internet. {SITE.org.legalName} n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu. Certains liens sont des liens d'affiliation — voir notre <a href="/transparence">page Transparence</a>.
+        </p>
+
+        <h2>5. Responsabilité</h2>
+        <p>
+          Les contenus publiés sur lejournaldemilou.fr sont proposés à titre informatif. Ils ne sauraient se substituer à l'avis d'un professionnel qualifié (vétérinaire, éducateur canin certifié, comportementaliste). L'éditeur s'efforce de publier des informations fiables et à jour, mais ne peut garantir l'absence d'erreurs ou d'omissions. Toute décision relative à la santé d'un animal doit être prise en concertation avec un vétérinaire.
+        </p>
+
+        <h2>6. Données personnelles</h2>
+        <p>
+          Le traitement des données personnelles est détaillé dans notre <a href="/confidentialite">politique de confidentialité</a>. L'utilisation des cookies est décrite dans notre <a href="/cookies">politique cookies</a>.
+        </p>
+
+        <h2>7. Médiation de la consommation</h2>
+        <p>
+          Conformément à l'article L.616-1 du Code de la consommation, en cas de litige relatif à un achat ou à un service fourni en ligne, le consommateur peut recourir gratuitement au médiateur de la consommation :<br/>
+          <strong>CM2C</strong> — Centre de la Médiation de la Consommation de Conciliateurs de Justice<br/>
+          14 rue Saint-Jean, 75017 Paris<br/>
+          Site : <a href="https://www.cm2c.net" target="_blank" rel="noopener">cm2c.net</a>
+        </p>
+        <p>
+          Le consommateur peut également recourir à la plateforme européenne de règlement en ligne des litiges : <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a>.
+        </p>
+
+        <h2>8. Assurance Responsabilité Civile Professionnelle</h2>
+        <p>
+          {SITE.org.legalName} est couverte par une assurance RC Pro souscrite auprès de {SITE.org.rcPro}.
+        </p>
+
+        <h2>9. Droit applicable</h2>
+        <p>
+          Les présentes mentions légales sont régies par le droit français. En cas de litige, les tribunaux français sont seuls compétents.
+        </p>
+
+        <h2>10. Contact</h2>
+        <p>
+          Pour toute question relative aux présentes mentions : <a href={`mailto:${SITE.org.email}`}>{SITE.org.email}</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

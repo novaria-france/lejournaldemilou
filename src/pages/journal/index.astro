@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+
+const entries = (await getCollection('journal', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const dateFmt = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<BaseLayout
+  title="Le journal de Milou"
+  description="Le carnet intime de Milou, à la première personne. Entre émerveillement, frustrations de chiot, et questions existentielles d'un mini-chien."
+>
+  <section class="container-wide pt-12 md:pt-16 pb-10">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'Journal' }]} />
+    <p class="text-xs uppercase tracking-[0.28em] text-[var(--color-terracotta)] mb-4">Journal intime</p>
+    <h1 class="text-5xl md:text-6xl leading-[1.05] mb-5 max-w-4xl">Ce que Milou écrit, lui.</h1>
+    <p class="text-xl text-[var(--color-muted)] leading-relaxed max-w-3xl">
+      Entrées datées, à la première personne. C'est son journal — les émerveillements, les incompréhensions, les questions existentielles d'un chiot de 2,9 kg qui découvre le monde depuis le 11e étage.
+    </p>
+  </section>
+
+  <section class="container-wide py-10">
+    <div class="max-w-3xl mx-auto">
+      <ol class="relative border-l-2 border-[var(--color-line)] pl-8 md:pl-12 space-y-14">
+        {entries.map((e) => {
+          const href = `/journal/${e.id.replace(/\.(md|mdx)$/, '')}`;
+          return (
+            <li class="relative">
+              <span class="absolute -left-[42px] md:-left-[54px] top-1 w-4 h-4 rounded-full bg-[var(--color-terracotta)] border-4 border-[var(--color-cream)]"></span>
+              <p class="text-xs uppercase tracking-[0.22em] text-[var(--color-muted)] mb-2">
+                <time datetime={e.data.date.toISOString()}>{dateFmt.format(e.data.date)}</time>
+                {e.data.mood && <> · <span class="text-[var(--color-terracotta)]">{e.data.mood}</span></>}
+              </p>
+              <h2 class="text-3xl md:text-4xl mb-3 leading-tight">
+                <a href={href} class="no-underline text-[var(--color-ink)] hover:text-[var(--color-terracotta)]">{e.data.title}</a>
+              </h2>
+              <p class="text-[var(--color-muted)] text-lg leading-relaxed mb-3">{e.data.excerpt}</p>
+              <a href={href} class="text-sm no-underline text-[var(--color-terracotta)]">Lire l'entrée →</a>
+            </li>
+          );
+        })}
+      </ol>
+      {entries.length === 0 && (
+        <p class="text-[var(--color-muted)]">Milou n'a pas encore écrit — bientôt les premières entrées.</p>
+      )}
+    </div>
+  </section>
+</BaseLayout>

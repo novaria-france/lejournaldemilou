@@ -1,0 +1,77 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import PawDivider from '~/components/PawDivider.astro';
+import { SITE } from '~/config/site';
+const today = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+---
+<BaseLayout title="Transparence — affiliation et partenariats" description="Comment nous sommes rémunérés, nos règles déontologiques, et ce que garantit chaque recommandation.">
+  <section class="container-wide pt-12 md:pt-16 pb-8">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'Transparence' }]} />
+    <p class="text-xs uppercase tracking-[0.28em] text-[var(--color-terracotta)] mb-4">Transparence</p>
+    <h1 class="text-5xl md:text-6xl leading-[1.05] mb-6 max-w-3xl">Comment nous gagnons notre vie — et pourquoi ça ne change pas ce qu'on vous dit.</h1>
+    <p class="text-xl text-[var(--color-muted)] leading-relaxed max-w-3xl">
+      Ce site a pour vocation de devenir, à terme, une activité économique pour {SITE.org.legalName}. Nous vous devons de dire clairement comment, et ce que cela garantit (ou non).
+    </p>
+  </section>
+
+  <section class="container-wide pb-16">
+    <div class="container-prose">
+      <p class="text-sm text-[var(--color-muted)] mb-10">Dernière mise à jour : {today}</p>
+
+      <div class="prose-milou">
+        <h2>1. Les liens d'affiliation</h2>
+        <p>
+          Certains liens vers des produits (notamment Amazon) sont des <strong>liens d'affiliation</strong>. Si vous achetez via ces liens, nous percevons une commission comprise entre 1 % et 10 % du prix — <strong>sans surcoût pour vous</strong>.
+        </p>
+        <p>
+          Conformément aux recommandations de l'ARPP (Autorité de Régulation Professionnelle de la Publicité) et aux exigences de la DGCCRF, chaque lien d'affiliation est <strong>clairement identifié</strong> :
+        </p>
+        <ul>
+          <li>Un badge "<strong>partenaire</strong>" accolé au lien.</li>
+          <li>L'attribut HTML <code>rel="sponsored nofollow"</code> pour les moteurs de recherche.</li>
+          <li>Un encart "Lien partenaire · Amazon" sur les blocs produit.</li>
+          <li>Une mention en tête ou pied d'article lorsque l'article contient plusieurs liens affiliés.</li>
+        </ul>
+
+        <h2>2. Les partenariats rémunérés</h2>
+        <p>
+          À ce jour, <strong>aucun contenu du site n'est sponsorisé</strong> par une marque. Si cela évolue, chaque contenu rémunéré par une marque portera la mention <strong>"Partenariat rémunéré"</strong> en tête d'article, conformément aux obligations ARPP et à l'article L.121-1 du Code de la consommation (pratiques commerciales trompeuses).
+        </p>
+
+        <h2>3. Nos règles déontologiques</h2>
+        <p>
+          Les règles ci-dessous sont non négociables. Nous les respectons même quand ça coûte :
+        </p>
+        <ul>
+          <li><strong>Nous ne recommandons que des produits que Milou utilise vraiment</strong> (ou que nous avons évalués sérieusement). Pas de liste d'affiliation bâclée.</li>
+          <li><strong>Nous refusons tout partenariat</strong> qui nous imposerait un angle éditorial biaisé, une omission volontaire, ou une recommandation contre nos convictions.</li>
+          <li><strong>Nous ne publierons jamais</strong> d'article sponsorisé qui ne soit pas signalé comme tel. Pas de "native advertising" déguisé.</li>
+          <li><strong>Nous refusons</strong> les partenariats de marques dont les pratiques (élevage, matières, communication) entrent en conflit avec notre éthique (pas de dropshipping santé, pas de "compléments miracle", pas de matériel coercitif).</li>
+          <li><strong>Nous ne laissons pas les marques relire</strong> un article en dehors de la vérification factuelle de leurs propres produits.</li>
+        </ul>
+
+        <h2>4. Ce qui finance le site aujourd'hui</h2>
+        <ul>
+          <li>Programme Amazon Associates FR (commission sur achats Amazon déclenchés par nos liens).</li>
+          <li>À venir : programme partenaire de marques pet françaises premium.</li>
+          <li>À venir (2026-2027) : ressources pédagogiques payantes (ebook, formations courtes).</li>
+        </ul>
+
+        <h2>5. Ce qui ne finance PAS le site</h2>
+        <ul>
+          <li>Vente de vos données personnelles (nous ne le ferons jamais).</li>
+          <li>Publicité display invasive (bannières, pop-ups).</li>
+          <li>Contenu produit caché ("un jour dans la vie de Milou" avec placement produit non signalé).</li>
+        </ul>
+
+        <h2>6. Vous avez un doute sur un contenu ?</h2>
+        <p>
+          Écrivez-moi à <a href={`mailto:${SITE.org.email}`}>{SITE.org.email}</a>. Si un contenu vous semble biaisé ou insuffisamment transparent, je le corrigerai — et je remercierai publiquement.
+        </p>
+      </div>
+
+      <PawDivider />
+    </div>
+  </section>
+</BaseLayout>

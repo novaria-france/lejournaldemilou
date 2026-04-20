@@ -1,0 +1,32 @@
+---
+interface Props {
+  title?: string;
+  class?: string;
+}
+const {
+  title = 'Cet article ne remplace pas un avis vétérinaire',
+  class: className = '',
+} = Astro.props;
+---
+<aside
+  role="note"
+  aria-label="Avertissement santé"
+  class:list={[
+    'not-prose my-8 rounded-[var(--radius-md)] border border-[var(--color-paw)]/30 bg-[var(--color-paw)]/8 p-5 md:p-6 flex gap-4',
+    className,
+  ]}
+>
+  <div class="shrink-0 w-10 h-10 rounded-full bg-[var(--color-paw)]/20 flex items-center justify-center" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="text-[var(--color-paw-dark)]">
+      <path d="M9 2v3m6-3v3M4 9h16M12 13v4m0 0-2-2m2 2 2-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="4" y="5" width="16" height="17" rx="2" stroke="currentColor" stroke-width="1.6"/>
+    </svg>
+  </div>
+  <div>
+    <p class="font-[var(--font-display)] text-lg text-[var(--color-moka)] mb-1">{title}</p>
+    <p class="text-[0.95rem] text-[var(--color-muted)] leading-relaxed">
+      Les informations partagées ici relèvent de l'expérience personnelle et de sources généralistes. Chaque chiot est unique : tout symptôme, changement de comportement, posologie ou décision santé doit être validé par votre <strong class="text-[var(--color-moka)]">vétérinaire traitant</strong>.
+      <slot />
+    </p>
+  </div>
+</aside>

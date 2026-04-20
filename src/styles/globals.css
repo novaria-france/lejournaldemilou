@@ -1,0 +1,205 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* ---- Fonts (bundled via fontsource) ---- */
+@import "@fontsource-variable/fraunces/index.css";
+@import "@fontsource-variable/fraunces/opsz.css";
+@import "@fontsource-variable/inter/index.css";
+@import "@fontsource/caveat/400.css";
+@import "@fontsource/caveat/700.css";
+
+/* ---- Design tokens — Magazine chiot premium ---- */
+@theme {
+  /* Palette */
+  --color-cream: #FAF6F0;
+  --color-cream-soft: #F4EDE1;
+  --color-ink: #1F1A17;
+  --color-muted: #6B5F54;
+  --color-terracotta: #C5644A;
+  --color-terracotta-dark: #A84E36;
+  --color-moka: #3E2F28;
+  --color-paw: #6B8E4E;
+  --color-paw-dark: #547239;
+  --color-line: #E8E0D4;
+
+  /* Semantic aliases (used throughout) */
+  --color-bg: var(--color-cream);
+  --color-bg-alt: var(--color-cream-soft);
+  --color-fg: var(--color-ink);
+  --color-accent: var(--color-terracotta);
+
+  /* Typography */
+  --font-display: "Fraunces Variable", "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-script: "Caveat", "Fraunces Variable", cursive;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Container */
+  --spacing-prose: 72ch;
+  --spacing-wide: 1200px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(31, 26, 23, 0.05), 0 8px 24px rgba(31, 26, 23, 0.06);
+  --shadow-lift: 0 4px 8px rgba(31, 26, 23, 0.08), 0 20px 40px rgba(31, 26, 23, 0.10);
+}
+
+/* ---- Base ---- */
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-size: 18px;
+    line-height: 1.65;
+  }
+
+  @media (min-width: 768px) {
+    body {
+      font-size: 19px;
+    }
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+    font-variation-settings: "opsz" 144;
+  }
+
+  h1 { font-weight: 600; }
+  h2 { font-weight: 550; }
+  h3 { font-weight: 500; }
+
+  a {
+    color: var(--color-terracotta);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color 150ms ease;
+  }
+  a:hover { color: var(--color-terracotta-dark); }
+
+  ::selection {
+    background: var(--color-terracotta);
+    color: var(--color-cream);
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid var(--color-line);
+  }
+
+  /* Focus style */
+  :focus-visible {
+    outline: 2px solid var(--color-terracotta);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* ---- Editorial prose ---- */
+@layer components {
+  .prose-milou {
+    max-width: 72ch;
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: var(--color-ink);
+  }
+  .prose-milou p { margin: 0 0 1.25em; }
+  .prose-milou > :first-child { margin-top: 0; }
+  .prose-milou h2 {
+    font-family: var(--font-display);
+    font-size: 1.875rem;
+    margin: 2.5em 0 0.6em;
+    font-weight: 550;
+    scroll-margin-top: 6rem;
+  }
+  .prose-milou h3 {
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    margin: 1.8em 0 0.5em;
+    font-weight: 500;
+    scroll-margin-top: 6rem;
+  }
+  .prose-milou blockquote {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.375rem;
+    line-height: 1.45;
+    color: var(--color-moka);
+    border-left: 3px solid var(--color-terracotta);
+    padding-left: 1.25rem;
+    margin: 2rem 0;
+  }
+  .prose-milou ul,
+  .prose-milou ol {
+    padding-left: 1.4rem;
+    margin: 1em 0 1.4em;
+  }
+  .prose-milou li { margin: 0.3em 0; }
+  .prose-milou ul > li::marker { color: var(--color-terracotta); }
+  .prose-milou code {
+    font-size: 0.9em;
+    background: var(--color-cream-soft);
+    padding: 0.1em 0.4em;
+    border-radius: 4px;
+  }
+  .prose-milou img {
+    border-radius: var(--radius-md);
+    margin: 2rem 0;
+  }
+  .prose-milou a {
+    color: var(--color-terracotta);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  .prose-milou strong { color: var(--color-moka); font-weight: 600; }
+  .prose-milou table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    font-size: 0.95em;
+  }
+  .prose-milou th,
+  .prose-milou td {
+    text-align: left;
+    padding: 0.6em 0.8em;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .prose-milou th {
+    background: var(--color-cream-soft);
+    font-family: var(--font-display);
+    font-weight: 550;
+  }
+
+  .diary-signature {
+    font-family: var(--font-script);
+    font-size: 1.85rem;
+    color: var(--color-terracotta);
+  }
+}
+
+/* ---- Utilities ---- */
+@utility container-prose {
+  max-width: 72ch;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+@utility container-wide {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}

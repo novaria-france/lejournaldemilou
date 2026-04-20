@@ -1,0 +1,89 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import { SITE } from '~/config/site';
+const today = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+---
+<BaseLayout title="Conditions Générales d'Utilisation" description="Conditions d'utilisation du site Le Journal de Milou.">
+  <section class="container-wide pt-12 md:pt-16 pb-16">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'CGU' }]} />
+    <div class="container-prose">
+      <h1 class="text-4xl md:text-5xl mb-6">Conditions Générales d'Utilisation</h1>
+      <p class="text-sm text-[var(--color-muted)] mb-10">Dernière mise à jour : {today}</p>
+
+      <div class="prose-milou">
+        <h2>1. Objet</h2>
+        <p>
+          Les présentes CGU définissent les conditions dans lesquelles les utilisateurs peuvent accéder au site lejournaldemilou.fr (ci-après "le Site"), édité par {SITE.org.legalName} (SIRET {SITE.org.siret}).
+        </p>
+        <p>
+          L'utilisation du Site implique l'acceptation sans réserve des présentes CGU.
+        </p>
+
+        <h2>2. Accès au Site</h2>
+        <p>
+          L'accès au Site est gratuit et ouvert à toute personne disposant d'un accès à Internet. Les coûts liés à la connexion restent à la charge de l'utilisateur.
+        </p>
+        <p>
+          L'éditeur s'efforce de maintenir le Site accessible 24 h/24, mais ne peut garantir une disponibilité sans interruption (maintenance, incident technique, force majeure).
+        </p>
+
+        <h2>3. Contenus publiés</h2>
+        <p>
+          Les contenus du Site (articles, guides, journal, images) sont fournis à titre <strong>informatif et éditorial</strong>. Ils reflètent l'expérience personnelle de l'auteur et/ou des sources publiques citées.
+        </p>
+        <p>
+          <strong>Les contenus ne constituent pas des conseils vétérinaires personnalisés.</strong> Toute décision concernant la santé, l'alimentation, ou le comportement d'un animal doit être validée par un vétérinaire ou un professionnel certifié.
+        </p>
+
+        <h2>4. Propriété intellectuelle</h2>
+        <p>
+          Tous les contenus publiés sur le Site sont protégés par le droit d'auteur et restent la propriété exclusive de {SITE.org.legalName}. Toute reproduction, représentation ou diffusion sans autorisation préalable est interdite (articles L.335-2 et suivants du CPI).
+        </p>
+        <p>
+          Les citations courtes avec lien actif vers la source (lejournaldemilou.fr) sont tolérées dans le cadre du droit de courte citation.
+        </p>
+
+        <h2>5. Commentaires et contributions</h2>
+        <p>
+          Le Site ne propose pas d'espace commentaire public à ce jour. En cas d'activation future, les commentaires devront respecter les règles suivantes : respect des personnes, interdiction de contenus diffamatoires, racistes, violents, sexuellement explicites ou contraires à la loi. L'éditeur se réserve le droit de modérer et de supprimer tout commentaire non conforme.
+        </p>
+
+        <h2>6. Liens externes</h2>
+        <p>
+          Le Site contient des liens vers des sites tiers. L'éditeur n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu. Certains liens sont des liens d'affiliation (voir <a href="/transparence">page Transparence</a>).
+        </p>
+
+        <h2>7. Responsabilité</h2>
+        <p>
+          L'éditeur met tout en œuvre pour fournir des informations fiables et à jour. Toutefois, il ne peut être tenu responsable :
+        </p>
+        <ul>
+          <li>des erreurs, inexactitudes ou omissions dans les contenus,</li>
+          <li>des dommages directs ou indirects résultant de l'utilisation du Site ou de l'impossibilité d'y accéder,</li>
+          <li>de l'utilisation faite par l'utilisateur des informations publiées (notamment en matière de santé animale).</li>
+        </ul>
+
+        <h2>8. Données personnelles et cookies</h2>
+        <p>
+          Voir nos pages dédiées : <a href="/confidentialite">politique de confidentialité</a> et <a href="/cookies">politique cookies</a>.
+        </p>
+
+        <h2>9. Modifications des CGU</h2>
+        <p>
+          L'éditeur se réserve le droit de modifier les présentes CGU à tout moment. La version en vigueur est celle publiée sur le Site à la date de la consultation.
+        </p>
+
+        <h2>10. Droit applicable et juridiction</h2>
+        <p>
+          Les présentes CGU sont régies par le droit français. En cas de litige, et à défaut de résolution amiable, les tribunaux français sont seuls compétents. Le consommateur peut saisir le médiateur <strong>CM2C</strong> (voir <a href="/mentions-legales">mentions légales</a>).
+        </p>
+
+        <h2>11. Contact</h2>
+        <p>
+          Pour toute question : <a href={`mailto:${SITE.org.email}`}>{SITE.org.email}</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,61 @@
+---
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  headings: MarkdownHeading[];
+  /** Niveau min/max à afficher (inclusif). Par défaut H2 et H3. */
+  minDepth?: number;
+  maxDepth?: number;
+}
+const { headings, minDepth = 2, maxDepth = 3 } = Astro.props;
+const items = headings.filter((h) => h.depth >= minDepth && h.depth <= maxDepth);
+---
+{items.length > 0 && (
+  <nav aria-label="Sommaire" class="not-prose text-[0.9rem]">
+    <p class="text-xs uppercase tracking-[0.22em] text-[var(--color-terracotta)] mb-3">Sommaire</p>
+    <ol class="space-y-2 border-l border-[var(--color-line)] pl-4">
+      {items.map((h) => (
+        <li class:list={[h.depth === 3 && 'pl-4']}>
+          <a
+            href={`#${h.slug}`}
+            class="toc-link text-[var(--color-muted)] no-underline hover:text-[var(--color-terracotta)] transition-colors block leading-snug"
+            data-toc-target={h.slug}
+          >
+            {h.text}
+          </a>
+        </li>
+      ))}
+    </ol>
+  </nav>
+)}
+
+<script>
+  // Highlight current section in the TOC via IntersectionObserver
+  const links = document.querySelectorAll<HTMLAnchorElement>('.toc-link');
+  if (links.length > 0) {
+    const bySlug = new Map<string, HTMLAnchorElement>();
+    links.forEach((link) => {
+      const slug = link.dataset.tocTarget;
+      if (slug) bySlug.set(slug, link);
+    });
+    const targets: Element[] = [];
+    bySlug.forEach((_, slug) => {
+      const el = document.getElementById(slug);
+      if (el) targets.push(el);
+    });
+    const obs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const link = bySlug.get(entry.target.id);
+          if (!link) return;
+          if (entry.isIntersecting) {
+            bySlug.forEach((l) => l.classList.remove('text-[var(--color-terracotta)]', 'font-medium'));
+            link.classList.add('text-[var(--color-terracotta)]', 'font-medium');
+          }
+        });
+      },
+      { rootMargin: '-20% 0px -70% 0px' },
+    );
+    targets.forEach((t) => obs.observe(t));
+  }
+</script>

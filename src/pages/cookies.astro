@@ -1,0 +1,71 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+const today = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+---
+<BaseLayout title="Politique cookies" description="Liste des cookies déposés sur le site et gestion de votre consentement.">
+  <section class="container-wide pt-12 md:pt-16 pb-16">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'Cookies' }]} />
+    <div class="container-prose">
+      <h1 class="text-4xl md:text-5xl mb-6">Politique cookies</h1>
+      <p class="text-sm text-[var(--color-muted)] mb-10">Dernière mise à jour : {today}</p>
+
+      <div class="prose-milou">
+        <h2>Qu'est-ce qu'un cookie ?</h2>
+        <p>
+          Un cookie est un petit fichier texte déposé sur votre terminal (ordinateur, tablette, smartphone) lors de la consultation d'un site. Il permet au site de reconnaître votre terminal, de mémoriser vos préférences, ou de mesurer l'audience.
+        </p>
+
+        <h2>Cookies utilisés sur lejournaldemilou.fr</h2>
+
+        <h3>Cookies strictement nécessaires (exemptés de consentement)</h3>
+        <table>
+          <thead>
+            <tr><th>Nom</th><th>Finalité</th><th>Durée</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>__cf_bm</code></td><td>Protection anti-bot Cloudflare</td><td>30 min</td></tr>
+            <tr><td><code>cookie-consent</code></td><td>Mémoriser votre choix de consentement</td><td>6 mois</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Cookies de mesure d'audience (soumis à consentement)</h3>
+        <table>
+          <thead>
+            <tr><th>Nom</th><th>Émetteur</th><th>Finalité</th><th>Durée</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>_ga</code>, <code>_ga_*</code></td><td>Google Analytics 4</td><td>Mesure d'audience, IP anonymisée</td><td>13 mois</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Cookies tiers (liens d'affiliation)</h3>
+        <p>
+          Lorsque vous cliquez sur un lien d'affiliation (Amazon notamment), un cookie est déposé par le partenaire sur son propre site. Ce cookie lui permet de nous attribuer la vente éventuelle. Il n'est pas déposé par lejournaldemilou.fr. Sa politique dépend du partenaire concerné.
+        </p>
+
+        <h2>Gérer votre consentement</h2>
+        <p>
+          Lors de votre première visite, un bandeau vous permet d'accepter ou de refuser les cookies non strictement nécessaires. Vous pouvez modifier votre choix à tout moment en cliquant sur le lien "Cookies" dans le pied de page.
+        </p>
+        <p>
+          Vous pouvez également configurer votre navigateur pour refuser ou supprimer les cookies :
+        </p>
+        <ul>
+          <li><strong>Chrome</strong> : Paramètres → Confidentialité et sécurité → Cookies et autres données de sites</li>
+          <li><strong>Firefox</strong> : Paramètres → Vie privée et sécurité → Cookies et données des sites</li>
+          <li><strong>Safari</strong> : Préférences → Confidentialité → Cookies et données de sites web</li>
+          <li><strong>Edge</strong> : Paramètres → Cookies et autorisations de site</li>
+        </ul>
+        <p>
+          Note : le refus des cookies peut affecter certaines fonctionnalités du site, sans en empêcher la consultation.
+        </p>
+
+        <h2>Pour en savoir plus</h2>
+        <p>
+          Consultez notre <a href="/confidentialite">politique de confidentialité</a> et le site de la <a href="https://www.cnil.fr/fr/cookies-et-traceurs" target="_blank" rel="noopener">CNIL</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

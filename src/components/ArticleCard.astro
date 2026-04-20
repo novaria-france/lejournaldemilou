@@ -1,0 +1,54 @@
+---
+import { Image } from 'astro:assets';
+import { CATEGORY_LABELS } from '~/config/site';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  article: CollectionEntry<'articles'>;
+  size?: 'default' | 'compact';
+}
+const { article, size = 'default' } = Astro.props;
+const data = article.data;
+const href = `/guides/${article.id.replace(/\.(md|mdx)$/, '')}`;
+const dateFormatter = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<article class:list={['group flex flex-col', size === 'compact' && 'gap-3']}>
+  <a href={href} class="block overflow-hidden rounded-[var(--radius-md)] bg-[var(--color-cream-soft)] no-underline">
+    {data.heroImage ? (
+      <Image
+        src={data.heroImage}
+        alt={data.heroImageAlt}
+        widths={[400, 600, 900]}
+        sizes="(max-width: 768px) 100vw, 600px"
+        class="w-full h-full object-cover aspect-[4/3] group-hover:scale-[1.02] transition-transform duration-500"
+      />
+    ) : data.heroImageUrl ? (
+      <img src={data.heroImageUrl} alt={data.heroImageAlt} loading="lazy" class="w-full aspect-[4/3] object-cover group-hover:scale-[1.02] transition-transform duration-500" />
+    ) : (
+      <div class="w-full aspect-[4/3] bg-gradient-to-br from-[var(--color-cream-soft)] to-[var(--color-line)] flex items-center justify-center">
+        <svg width="48" height="48" viewBox="0 0 64 64" fill="currentColor" class="text-[var(--color-terracotta)] opacity-40">
+          <ellipse cx="32" cy="44" rx="12" ry="10"/>
+          <ellipse cx="18" cy="28" rx="5" ry="7"/>
+          <ellipse cx="28" cy="22" rx="5" ry="7"/>
+          <ellipse cx="38" cy="22" rx="5" ry="7"/>
+          <ellipse cx="48" cy="28" rx="5" ry="7"/>
+        </svg>
+      </div>
+    )}
+  </a>
+
+  <div class:list={[size === 'default' ? 'pt-5' : 'pt-0']}>
+    <p class="text-xs uppercase tracking-[0.22em] text-[var(--color-terracotta)] mb-2">
+      {CATEGORY_LABELS[data.category] ?? data.category}
+    </p>
+    <h3 class={size === 'default' ? 'text-2xl md:text-[1.65rem] leading-tight mb-2' : 'text-xl leading-snug mb-2'}>
+      <a href={href} class="no-underline text-[var(--color-ink)] group-hover:text-[var(--color-terracotta)] transition-colors">
+        {data.title}
+      </a>
+    </h3>
+    <p class="text-[var(--color-muted)] text-[0.98rem] leading-relaxed mb-3 line-clamp-3">{data.description}</p>
+    <p class="text-xs text-[var(--color-muted)]">
+      <time datetime={data.publishedAt.toISOString()}>{dateFormatter.format(data.publishedAt)}</time>
+    </p>
+  </div>
+</article>

@@ -1,0 +1,18 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+---
+<BaseLayout title="Page introuvable" noindex>
+  <section class="container-wide py-24 md:py-32 text-center">
+    <p class="text-xs uppercase tracking-[0.28em] text-[var(--color-terracotta)] mb-5">Erreur 404</p>
+    <h1 class="text-5xl md:text-7xl mb-6" style="font-variation-settings: 'opsz' 144;">
+      Milou a perdu cette page sous le canapé.
+    </h1>
+    <p class="text-xl text-[var(--color-muted)] max-w-xl mx-auto mb-10">
+      Elle n'existe pas (ou plus). Rassurez-vous, il y a plein d'autres recoins intéressants à explorer.
+    </p>
+    <div class="flex gap-3 justify-center flex-wrap">
+      <a href="/" class="px-6 py-3 rounded-[var(--radius-sm)] bg-[var(--color-ink)] text-[var(--color-cream)] no-underline font-medium hover:bg-[var(--color-moka)] transition-colors">Retour à l'accueil</a>
+      <a href="/guides" class="px-6 py-3 rounded-[var(--radius-sm)] border border-[var(--color-line)] text-[var(--color-ink)] no-underline font-medium hover:border-[var(--color-terracotta)] hover:text-[var(--color-terracotta)] transition-colors">Voir les guides</a>
+    </div>
+  </section>
+</BaseLayout>

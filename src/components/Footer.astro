@@ -1,0 +1,50 @@
+---
+import { NAV_MAIN, NAV_LEGAL, SITE } from '~/config/site';
+import Newsletter from './Newsletter.astro';
+import PawDivider from './PawDivider.astro';
+const year = new Date().getFullYear();
+---
+<footer class="mt-24 border-t border-[var(--color-line)] bg-[var(--color-cream-soft)]">
+  <div class="container-wide py-14">
+    <div class="mb-12">
+      <Newsletter compact={true} />
+    </div>
+
+    <PawDivider />
+
+    <div class="grid gap-10 md:grid-cols-4 mt-10">
+      <div class="md:col-span-2">
+        <p class="font-[var(--font-display)] text-2xl italic mb-3" style="font-variation-settings: 'opsz' 144;">Le journal de Milou</p>
+        <p class="text-[var(--color-muted)] text-base max-w-md">
+          Un mini-chien (Teckel × Papillon) au 11e étage à Marseille. Un journal, des guides, et l'envie sincère d'aider d'autres humains à bien accueillir leur chiot.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-xs uppercase tracking-[0.25em] text-[var(--color-muted)] mb-4">Navigation</h2>
+        <ul class="space-y-2 text-[0.95rem]">
+          {NAV_MAIN.map((n) => (
+            <li><a href={n.href} class="text-[var(--color-ink)] no-underline hover:text-[var(--color-terracotta)]">{n.label}</a></li>
+          ))}
+          <li><a href="/rss.xml" class="text-[var(--color-ink)] no-underline hover:text-[var(--color-terracotta)]">Flux RSS</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-xs uppercase tracking-[0.25em] text-[var(--color-muted)] mb-4">Juridique</h2>
+        <ul class="space-y-2 text-[0.95rem]">
+          {NAV_LEGAL.map((n) => (
+            <li><a href={n.href} class="text-[var(--color-ink)] no-underline hover:text-[var(--color-terracotta)]">{n.label}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-[var(--color-line)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-sm text-[var(--color-muted)]">
+      <p>© {year} Julien Amodeo — {SITE.org.legalName} · SIRET {SITE.org.siret}</p>
+      <p class="sm:text-right">
+        Contact : <a href={`mailto:${SITE.org.email}`} class="text-[var(--color-muted)] hover:text-[var(--color-terracotta)]">{SITE.org.email}</a>
+      </p>
+    </div>
+  </div>
+</footer>

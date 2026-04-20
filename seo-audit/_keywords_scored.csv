@@ -1,0 +1,681 @@
+keyword,search_volume,cpc,competition,competition_index,keyword_difficulty,intent,funnel_stage,hub,priority_score
+teckel,110000,0.69,LOW,0,0,informational,TOFU,Race Teckel,13200.0
+teckel long poil,33100,1.08,LOW,0,0,informational,TOFU,Race Teckel,3972.0
+teckel nain,33100,0.9,LOW,0,0,informational,TOFU,Race Teckel,3972.0
+teckel poil long,33100,1.08,LOW,0,0,informational,TOFU,Race Teckel,3972.0
+teckel poils long,33100,1.08,LOW,0,0,informational,TOFU,Race Teckel,3972.0
+teckel poils longs,33100,1.08,LOW,0,0,informational,TOFU,Race Teckel,3972.0
+chien epagneul papillon,27100,0,LOW,0,6,informational,TOFU,Divers,3252.0
+chien le papillon,27100,0,LOW,0,3,informational,TOFU,Divers,3252.0
+chien papillon,27100,0,LOW,0,4,informational,TOFU,Divers,3252.0
+chien papillon epagneul,27100,0,LOW,0,0,informational,TOFU,Divers,3252.0
+chien papillon nain,27100,0,LOW,0,7,informational,TOFU,Divers,3252.0
+chien race papillon,27100,0,LOW,0,4,informational,TOFU,Adoption & Choix,3252.0
+papillon chien,27100,0,LOW,0,7,informational,TOFU,Race Papillon,3252.0
+race chien papillon,27100,0,LOW,0,0,informational,TOFU,Adoption & Choix,3252.0
+teckel poil dur,27100,1.02,LOW,0,0,informational,TOFU,Race Teckel,3252.0
+teckel poil durs,27100,1.02,LOW,0,0,informational,TOFU,Race Teckel,3252.0
+teckel poils dur,27100,1.02,LOW,0,0,informational,TOFU,Race Teckel,3252.0
+teckel poils durs,27100,1.02,LOW,0,0,informational,TOFU,Race Teckel,3252.0
+teckel à poil dur,27100,1.02,LOW,0,0,informational,TOFU,Race Teckel,3252.0
+teckel à poils dur,27100,1.02,LOW,0,0,informational,TOFU,Race Teckel,3252.0
+teckel à poils durs,27100,1.02,LOW,0,0,informational,TOFU,Race Teckel,3252.0
+teckel arlequin,18100,1,LOW,0,0,informational,TOFU,Race Teckel,2172.0
+teckel arlequin nain,9900,0.99,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+teckel nain arlequin,9900,0.99,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+teckel nain poil long,9900,0.79,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+teckel nain poils longs,9900,0.79,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+teckel nain à poil long,9900,0.79,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+teckel nain à poils longs,9900,0.79,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+teckel poil long nain,9900,0.79,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+teckel poils longs nain,9900,0.79,LOW,0,0,informational,TOFU,Race Teckel,1188.0
+croquette sans cereale chien,6600,3.95,HIGH,69,3,commercial,MOFU,Alimentation Chiot,990.0
+croquette sans cereale pour chien,6600,3.95,HIGH,69,3,commercial,MOFU,Alimentation Chiot,990.0
+croquette sans cereales chien,6600,3.95,HIGH,69,0,commercial,MOFU,Alimentation Chiot,990.0
+chien teckel,8100,0.38,LOW,0,0,informational,TOFU,Race Teckel,972.0
+chiens teckel,8100,0.38,LOW,0,0,informational,TOFU,Race Teckel,972.0
+teckel #chien,8100,0.38,LOW,0,0,informational,TOFU,Race Teckel,972.0
+teckel chien,8100,0.38,LOW,0,4,informational,TOFU,Race Teckel,972.0
+prix d un teckel,5400,1.05,0.01,0,0,commercial,BOFU,Race Teckel,810.0
+prix d'un teckel,5400,1.05,0.01,0,0,commercial,BOFU,Race Teckel,810.0
+prix teckel,5400,1.05,0.01,0,0,commercial,BOFU,Race Teckel,810.0
+teckel prix,5400,1.05,0.01,0,0,commercial,BOFU,Race Teckel,810.0
+croquettes pour chien sans céréales,6600,3.95,HIGH,69,0,informational,TOFU,Alimentation Chiot,792.0
+croquettes pour chiens sans cereales,6600,3.95,HIGH,69,3,informational,TOFU,Alimentation Chiot,792.0
+croquettes sans cereales chiens,6600,3.95,HIGH,69,0,informational,TOFU,Alimentation Chiot,792.0
+croquettes sans céréales pour chien,6600,3.95,HIGH,69,0,informational,TOFU,Alimentation Chiot,792.0
+teckel poil ras,6600,2.71,LOW,0,0,informational,TOFU,Race Teckel,792.0
+teckel poils ras,6600,2.71,LOW,0,0,informational,TOFU,Race Teckel,792.0
+teckel à poil ras,6600,2.71,LOW,0,0,informational,TOFU,Race Teckel,792.0
+teckel à poils ras,6600,2.71,LOW,0,0,informational,TOFU,Race Teckel,792.0
+croquettes chiot,5400,3.3,0.68,0,10,informational,TOFU,Alimentation Chiot,648.0
+croquettes pour chiot,5400,3.3,0.68,0,0,informational,TOFU,Alimentation Chiot,648.0
+elevage teckel,5400,0.61,0.04,0,0,informational,TOFU,Race Teckel,648.0
+teckel elevage,5400,0.61,0.04,0,0,informational,TOFU,Race Teckel,648.0
+teckel à poil long,5400,0.54,LOW,0,0,informational,TOFU,Race Teckel,648.0
+teckel à poils longs,5400,0.54,LOW,0,0,informational,TOFU,Race Teckel,648.0
+teckel élevage,5400,0.61,0.04,0,0,informational,TOFU,Race Teckel,648.0
+élevage teckel,5400,0.61,0.04,0,0,informational,TOFU,Race Teckel,648.0
+elevage teckel nain,4400,0.68,0.02,0,0,informational,TOFU,Race Teckel,528.0
+teckel kaninchen,4400,1.26,LOW,0,0,informational,TOFU,Race Teckel,528.0
+teckel nain elevage,4400,0.68,0.02,0,0,informational,TOFU,Race Teckel,528.0
+teckel nain élevage,4400,0.68,0.02,0,0,informational,TOFU,Race Teckel,528.0
+élevage teckel nain,4400,0.68,0.02,0,0,informational,TOFU,Race Teckel,528.0
+prix d'un teckel nain,2900,0.27,0.01,0,0,commercial,BOFU,Race Teckel,435.0
+prix teckel nain,2900,0.27,0.01,0,0,commercial,BOFU,Race Teckel,435.0
+teckel nain prix,2900,0.27,0.01,0,0,commercial,BOFU,Race Teckel,435.0
+chiot et vermifuge,3600,0.56,HIGH,100,0,informational,TOFU,Santé & Vaccinations,432.0
+chiot teckel,3600,0.78,0.01,0,0,informational,TOFU,Race Teckel,432.0
+chiot vermifuge,3600,0.56,HIGH,100,0,informational,TOFU,Santé & Vaccinations,432.0
+chiots teckel,3600,0.78,0.01,0,0,informational,TOFU,Race Teckel,432.0
+teckel a poils longs,3600,1.42,LOW,0,0,informational,TOFU,Race Teckel,432.0
+teckel arlequin poil long,3600,0,LOW,0,0,informational,TOFU,Race Teckel,432.0
+teckel arlequin poils longs,3600,0,LOW,0,0,informational,TOFU,Race Teckel,432.0
+teckel chiot,3600,0.78,0.01,0,0,informational,TOFU,Race Teckel,432.0
+vermifugation du chiot,3600,0.56,HIGH,100,,informational,TOFU,Santé & Vaccinations,432.0
+vermifuge chiot,3600,0.56,HIGH,100,0,informational,TOFU,Santé & Vaccinations,432.0
+vermifuge pour chiot,3600,0.56,HIGH,100,0,informational,TOFU,Santé & Vaccinations,432.0
+vermifuger les chiots,3600,0.56,HIGH,100,0,informational,TOFU,Santé & Vaccinations,432.0
+vermifuges pour chiots,3600,0.56,HIGH,100,,informational,TOFU,Santé & Vaccinations,432.0
+teckel a poils dur,2900,0.81,LOW,0,0,informational,TOFU,Race Teckel,348.0
+teckel a poils durs,2900,0.81,LOW,0,0,informational,TOFU,Race Teckel,348.0
+teckel poil court,2900,0,LOW,0,0,informational,TOFU,Race Teckel,348.0
+teckel poils court,2900,0,LOW,0,0,informational,TOFU,Race Teckel,348.0
+teckel à poil court,2900,0,LOW,0,0,informational,TOFU,Race Teckel,348.0
+pyjama teckel,2400,0.53,1,0,2,informational,TOFU,Race Teckel,288.0
+pyjamas teckel,2400,0.53,1,0,0,informational,TOFU,Race Teckel,288.0
+sos teckel à adopter,2400,2.17,0.02,0,0,informational,TOFU,Race Teckel,288.0
+teckel bleu,2400,0,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel merle,2400,0,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel nain poil dur,2400,1.78,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel nain poil ras,2400,1.31,0.01,0,0,informational,TOFU,Race Teckel,288.0
+teckel nain poils ras,2400,1.31,0.01,0,0,informational,TOFU,Race Teckel,288.0
+teckel nain à poil dur,2400,1.78,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel nain à poil ras,2400,1.31,0.01,0,0,informational,TOFU,Race Teckel,288.0
+teckel nain à poils durs,2400,1.78,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel poil dur nain,2400,1.78,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel poil long arlequin,2400,0,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel poils durs nain,2400,1.78,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel poils longs arlequin,2400,0,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel à poil dur nain,2400,1.78,LOW,0,0,informational,TOFU,Race Teckel,288.0
+teckel à poil ras nain,2400,1.31,0.01,0,0,informational,TOFU,Race Teckel,288.0
+teckel à poils durs nain,2400,1.78,LOW,0,0,informational,TOFU,Race Teckel,288.0
+vaccin chiots,2400,0.96,LOW,31,,informational,TOFU,Santé & Vaccinations,288.0
+vaccin pour chiot,2400,0.96,LOW,31,5,informational,TOFU,Santé & Vaccinations,288.0
+vaccin pour un chiot,2400,0.96,LOW,31,0,informational,TOFU,Santé & Vaccinations,288.0
+vaccination du chiot,2400,0.96,0.31,0,0,informational,TOFU,Santé & Vaccinations,288.0
+adopter teckel,1900,0.91,0.06,0,0,informational,TOFU,Race Teckel,228.0
+adopter un teckel,1900,0.91,0.06,0,0,informational,TOFU,Race Teckel,228.0
+adoption teckel,1900,0.91,0.06,0,0,informational,TOFU,Race Teckel,228.0
+caractère teckel,1900,0.24,0.11,0,0,informational,TOFU,Race Teckel,228.0
+elevage teckel poil long,1900,0.56,0.01,0,0,informational,TOFU,Race Teckel,228.0
+elevage teckel poils longs,1900,0.56,0.01,0,0,informational,TOFU,Race Teckel,228.0
+femelle teckel à donner,1900,1.71,0.01,0,0,informational,TOFU,Race Teckel,228.0
+peluche teckel,1900,0.38,1,0,0,informational,TOFU,Race Teckel,228.0
+peluches teckel,1900,0.38,1,0,0,informational,TOFU,Race Teckel,228.0
+teckel : caractère,1900,0.24,0.11,0,0,informational,TOFU,Race Teckel,228.0
+teckel adopter,1900,0.91,0.06,0,6,informational,TOFU,Race Teckel,228.0
+teckel adoption,1900,0.91,0.06,0,0,informational,TOFU,Race Teckel,228.0
+teckel caractère,1900,0.24,0.11,0,0,informational,TOFU,Race Teckel,228.0
+teckel nain poil long arlequin,1900,0.28,LOW,0,0,informational,TOFU,Race Teckel,228.0
+teckel peluche,1900,0.38,1,0,0,informational,TOFU,Race Teckel,228.0
+teckel poil long elevage,1900,0.56,0.01,0,0,informational,TOFU,Race Teckel,228.0
+teckel poil long élevage,1900,0.56,0.01,0,0,informational,TOFU,Race Teckel,228.0
+teckel à adopter,1900,0.91,0.06,0,0,informational,TOFU,Race Teckel,228.0
+teckel à adopter spa,1900,2.22,0.02,0,7,informational,TOFU,Race Teckel,228.0
+élevage teckel poil long,1900,0.56,0.01,0,0,informational,TOFU,Race Teckel,228.0
+élevage teckel poils longs,1900,0.56,0.01,0,0,informational,TOFU,Race Teckel,228.0
+adoption teckel seconde chance,1600,1.82,0.02,0,0,informational,TOFU,Race Teckel,192.0
+chiot et propreté,1600,0.57,0.42,0,0,informational,TOFU,Propreté Chiot,192.0
+chiot propreté,1600,0.57,0.42,0,0,informational,TOFU,Propreté Chiot,192.0
+chiot sevrage,1600,0.72,LOW,9,0,informational,TOFU,Développement & Étapes,192.0
+chiot sevré,1600,0.72,LOW,9,0,informational,TOFU,Divers,192.0
+propreté chiot,1600,0.57,0.42,0,0,informational,TOFU,Propreté Chiot,192.0
+propreté du chiot,1600,0.57,0.42,0,0,informational,TOFU,Propreté Chiot,192.0
+sevrage chiot,1600,0.72,LOW,9,0,informational,TOFU,Développement & Étapes,192.0
+sevrage des chiots,1600,0.72,LOW,9,0,informational,TOFU,Développement & Étapes,192.0
+sevrage du chiot,1600,0.72,LOW,9,0,informational,TOFU,Développement & Étapes,192.0
+sevrer un chiot,1600,0.72,LOW,9,0,informational,TOFU,Divers,192.0
+teckel poil long beige,1600,0,LOW,0,0,informational,TOFU,Race Teckel,192.0
+chien papillon noir,1300,0,LOW,0,0,informational,TOFU,Divers,156.0
+dronstop chiot,1300,0.72,MEDIUM,54,0,informational,TOFU,Divers,156.0
+teckel nain merle,1300,0,LOW,0,0,informational,TOFU,Race Teckel,156.0
+meilleur croquettes chiot,1000,2.42,0.79,0,0,commercial,BOFU,Alimentation Chiot,150.0
+meilleur croquettes pour chiot,1000,2.42,0.79,0,0,commercial,BOFU,Alimentation Chiot,150.0
+meilleures croquettes chiot,1000,2.42,0.79,0,0,commercial,MOFU,Alimentation Chiot,150.0
+meilleures croquettes pour chiot,1000,2.42,0.79,0,0,commercial,MOFU,Alimentation Chiot,150.0
+teckel nain arlequin prix,1000,0.05,0.01,0,0,commercial,BOFU,Race Teckel,150.0
+chien papillon prix,880,1.89,LOW,0,0,commercial,BOFU,Adoption & Choix,132.0
+papillon chien prix,880,1.89,LOW,0,0,commercial,BOFU,Race Papillon,132.0
+prix chien papillon,880,1.89,LOW,0,0,commercial,BOFU,Adoption & Choix,132.0
+prix d un chien papillon,880,0,LOW,0,0,commercial,BOFU,Adoption & Choix,132.0
+prix d'un chien papillon,880,1.89,LOW,0,0,commercial,BOFU,Adoption & Choix,132.0
+vaccination chiot prix,880,6.38,0.41,0,0,commercial,BOFU,Santé & Vaccinations,132.0
+elevage teckel nain poil long,1000,0.75,0.01,0,0,informational,TOFU,Race Teckel,120.0
+teckel nain à vendre,1000,0.69,0.03,0,0,informational,TOFU,Race Teckel,120.0
+élevage teckel nain poil long,1000,0.75,0.01,0,0,informational,TOFU,Race Teckel,120.0
+prix teckel nain poil long,720,1.29,LOW,0,0,commercial,BOFU,Race Teckel,108.0
+teckel nain poil long prix,720,1.29,LOW,0,0,commercial,BOFU,Race Teckel,108.0
+chien croise papillon,880,0,LOW,0,0,informational,TOFU,Divers,105.6
+chien croisé papillon,880,0,LOW,0,0,informational,TOFU,Croisés Teckel/Papillon,105.6
+chien papillon croise,880,0,LOW,0,0,informational,TOFU,Divers,105.6
+chien papillon croisé,880,0,LOW,0,0,informational,TOFU,Divers,105.6
+croisé papillon chien,880,0,LOW,0,0,informational,TOFU,Croisés Teckel/Papillon,105.6
+noeud papillon chien,880,0.44,1,0,0,informational,TOFU,Race Papillon,105.6
+noeud papillon pour chien,880,0.44,1,0,0,informational,TOFU,Divers,105.6
+noeuds papillon chien,880,0.44,1,0,0,informational,TOFU,Race Papillon,105.6
+noeuds papillon pour chien,880,0.44,1,0,0,informational,TOFU,Divers,105.6
+nœud papillon chien,880,0.44,1,0,0,informational,TOFU,Race Papillon,105.6
+nœud papillon pour chien,880,0.44,1,0,0,informational,TOFU,Divers,105.6
+teckel nain adulte,880,0,LOW,0,0,informational,TOFU,Race Teckel,105.6
+teckel nain poil long à vendre,880,0.86,0.02,0,0,informational,TOFU,Race Teckel,105.6
+apprendre au chiot la propreté,720,0.63,0.6,0,0,informational,TOFU,Propreté Chiot,86.4
+apprendre la propreté au chiot,720,0.63,0.6,0,0,informational,TOFU,Propreté Chiot,86.4
+apprendre la propreté chiot,720,0.63,0.6,0,0,informational,TOFU,Propreté Chiot,86.4
+apprendre la propreté à un chiot,720,0.63,0.6,0,0,informational,TOFU,Propreté Chiot,86.4
+apprendre propreté chiot,720,0.63,0.6,0,0,informational,TOFU,Propreté Chiot,86.4
+apprendre à un chiot la propreté,720,0.63,0.6,0,0,informational,TOFU,Propreté Chiot,86.4
+chien de race papillon,720,0,LOW,0,7,informational,TOFU,Adoption & Choix,86.4
+chiot apprendre la propreté,720,0.63,0.6,0,0,informational,TOFU,Propreté Chiot,86.4
+chiot teckel nain,720,0.66,0.01,0,0,informational,TOFU,Race Teckel,86.4
+chiots teckel nain,720,0.66,0.01,0,0,informational,TOFU,Race Teckel,86.4
+croquettes chiot sans céréales,720,3.06,MEDIUM,59,2,informational,TOFU,Alimentation Chiot,86.4
+croquettes sans céréales chiot,720,3.06,MEDIUM,59,2,informational,TOFU,Alimentation Chiot,86.4
+croquettes sans céréales pour chiot,720,3.06,MEDIUM,59,2,informational,TOFU,Alimentation Chiot,86.4
+papillon race de chien,720,0,LOW,0,3,informational,TOFU,Adoption & Choix,86.4
+quantité croquettes chiot,720,0.66,0.51,0,0,informational,TOFU,Alimentation Chiot,86.4
+race de chien papillon,720,0,LOW,0,0,informational,TOFU,Adoption & Choix,86.4
+teckel nain arlequin poil long,720,0,LOW,0,0,informational,TOFU,Race Teckel,86.4
+teckel nain chiot,720,0.66,0.01,0,0,informational,TOFU,Race Teckel,86.4
+teckel nain poil court,720,0.08,LOW,0,0,informational,TOFU,Race Teckel,86.4
+teckel nain teckel à adopter spa,720,2.23,0.01,0,0,informational,TOFU,Race Teckel,86.4
+cage chiot,480,0.47,1,0,0,commercial,MOFU,Cage & Enrichissement,72.0
+cage pour chiot,480,0.47,1,0,0,commercial,MOFU,Cage & Enrichissement,72.0
+chiot cage,480,0.47,1,0,0,commercial,MOFU,Cage & Enrichissement,72.0
+alimentation chiot,590,2.75,0.34,0,0,informational,TOFU,Alimentation Chiot,70.8
+alimentation du chiot,590,2.75,0.34,0,0,informational,TOFU,Alimentation Chiot,70.8
+alimentation pour chiot,590,2.75,0.34,0,0,informational,TOFU,Alimentation Chiot,70.8
+alimentation pour un chiot,590,2.75,0.34,0,0,informational,TOFU,Alimentation Chiot,70.8
+chien teckel nain,590,1.96,LOW,0,0,informational,TOFU,Race Teckel,70.8
+chiot alimentation,590,2.75,0.34,0,0,informational,TOFU,Alimentation Chiot,70.8
+comment éduquer chiot,590,0.67,0.56,0,0,informational,MOFU,Éducation & Obéissance,70.8
+comment éduquer un chiot,590,0.67,0.56,0,0,informational,MOFU,Éducation & Obéissance,70.8
+sevrage chien,590,0.18,LOW,1,0,informational,TOFU,Développement & Étapes,70.8
+teckel nain arlequin à vendre,590,0.66,0.02,0,0,informational,TOFU,Race Teckel,70.8
+teckel nain poil long creme,590,0,LOW,0,0,informational,TOFU,Race Teckel,70.8
+teckel nain poil long crème,590,0,LOW,0,0,informational,TOFU,Race Teckel,70.8
+chiot teckel nain poil long à donner,480,1.76,0.03,0,0,informational,TOFU,Race Teckel,57.6
+comment apprendre la propreté à un chiot,480,0.57,0.65,0,0,informational,MOFU,Propreté Chiot,57.6
+comment apprendre propreté chiot,480,0.57,0.65,0,0,informational,MOFU,Propreté Chiot,57.6
+dronstop,480,0.95,LOW,33,0,informational,TOFU,Divers,57.6
+drontal chiot,480,0.49,HIGH,100,0,informational,TOFU,Divers,57.6
+drontal pour chiot,480,0.49,HIGH,100,,informational,TOFU,Divers,57.6
+milbemax chiot,480,0.56,HIGH,100,0,informational,TOFU,Divers,57.6
+poids teckel nain,480,0.2,LOW,0,0,informational,TOFU,Race Teckel,57.6
+éduquer son chiot,480,0.95,0.56,0,0,informational,TOFU,Éducation & Obéissance,57.6
+kong pour chiot,720,0.54,1,0,19,commercial,MOFU,Cage & Enrichissement,56.84
+croquettes chiot sans cereales,720,3.06,0.59,0,17,informational,TOFU,Alimentation Chiot,50.82
+chien epagneul nain papillon à vendre petit prix non lof,320,1.48,0.01,0,0,commercial,BOFU,Adoption & Choix,48.0
+chien épagneul nain papillon à vendre petit prix non lof,320,1.48,0.01,0,0,commercial,BOFU,Race Papillon,48.0
+meilleures croquettes chien sans céréales,320,2.01,MEDIUM,52,0,commercial,MOFU,Alimentation Chiot,48.0
+prix vaccination chiot et puce,320,5.34,0.42,0,0,commercial,BOFU,Santé & Vaccinations,48.0
+bebe teckel nain,390,1.38,0.01,0,0,informational,TOFU,Race Teckel,46.8
+caractère du teckel nain,390,0.27,0.12,0,0,informational,TOFU,Race Teckel,46.8
+caractère teckel nain,390,0.27,0.12,0,0,informational,TOFU,Race Teckel,46.8
+chien papillon croise spitz,390,0,LOW,0,0,informational,TOFU,Divers,46.8
+chien papillon croisé spitz,390,0,LOW,0,0,informational,TOFU,Divers,46.8
+chiot nuit pleure,390,0.33,LOW,18,,informational,TOFU,Socialisation & Morsure,46.8
+chiot pleure la nuit,390,0.33,LOW,18,0,informational,TOFU,Socialisation & Morsure,46.8
+chiot pleure nuit,390,0.33,LOW,18,0,informational,TOFU,Socialisation & Morsure,46.8
+chiot qui pleure la nuit,390,0.33,LOW,18,0,informational,TOFU,Socialisation & Morsure,46.8
+croquettes ownat chiot,390,0.81,1,0,0,informational,TOFU,Alimentation Chiot,46.8
+elevage de teckel nain,390,0.49,0.03,0,0,informational,TOFU,Race Teckel,46.8
+teckel nain caractère,390,0.27,0.12,0,0,informational,TOFU,Race Teckel,46.8
+vermifuge chiot 2 mois,390,0.74,HIGH,100,0,informational,TOFU,Santé & Vaccinations,46.8
+vermifuge pour chiot 2 mois,390,0.74,HIGH,100,0,informational,TOFU,Santé & Vaccinations,46.8
+élevage de teckel nain,390,0.49,0.03,0,0,informational,TOFU,Race Teckel,46.8
+jouet chiot kong,480,0.42,1,0,17,commercial,MOFU,Cage & Enrichissement,42.35
+jouet kong chiot,480,0.42,1,0,17,commercial,MOFU,Cage & Enrichissement,42.35
+jouet kong pour chiot,480,0.42,1,0,17,commercial,MOFU,Cage & Enrichissement,42.35
+jouets kong chiot,480,0.42,1,0,17,commercial,MOFU,Cage & Enrichissement,42.35
+jouets kong pour chiot,480,0.42,1,0,17,commercial,MOFU,Cage & Enrichissement,42.35
+anti puce et vermifuge chien,320,0.57,HIGH,100,0,informational,TOFU,Santé & Vaccinations,38.4
+croquettes chien sterilise sans cereales,320,3.8,MEDIUM,38,0,informational,TOFU,Alimentation Chiot,38.4
+croquettes chien stérilisé sans céréales,320,3.8,MEDIUM,38,4,informational,TOFU,Santé & Vaccinations,38.4
+croquettes chiot jusqu à quel age,320,1.36,0.71,0,0,informational,MOFU,Alimentation Chiot,38.4
+croquettes chiot jusqu'à quel age,320,1.36,0.71,0,0,informational,MOFU,Alimentation Chiot,38.4
+croquettes chiot jusqu'à quel âge,320,1.36,0.71,0,0,informational,MOFU,Alimentation Chiot,38.4
+croquettes chiot premium,320,2.93,0.23,0,0,informational,TOFU,Alimentation Chiot,38.4
+croquettes premium chiot,320,2.93,0.23,0,0,informational,TOFU,Alimentation Chiot,38.4
+croquettes sans céréales chien stérilisé,320,3.8,MEDIUM,38,5,informational,TOFU,Santé & Vaccinations,38.4
+dose croquettes chiot,320,0.68,0.49,0,0,informational,TOFU,Alimentation Chiot,38.4
+elevage teckel nain haut de france,320,0.27,0.02,0,0,informational,TOFU,Race Teckel,38.4
+elevage teckel nain normandie,320,0,0.01,0,1,informational,TOFU,Race Teckel,38.4
+elevage teckel nain poil ras,320,0.92,0.01,0,0,informational,TOFU,Race Teckel,38.4
+pendant combien de temps un chiot pleure la nuit,320,0.26,LOW,6,0,informational,TOFU,Socialisation & Morsure,38.4
+premier vaccin chiot,320,1.3,LOW,25,0,informational,TOFU,Santé & Vaccinations,38.4
+refuge spa teckel nain teckel à adopter spa,320,1.95,LOW,0,0,informational,TOFU,Race Teckel,38.4
+teckel nain arlequin bleu,320,1.17,LOW,0,0,informational,TOFU,Race Teckel,38.4
+teckel nain bebe,320,0,LOW,0,0,informational,TOFU,Race Teckel,38.4
+teckel nain poil long beige,320,0.77,LOW,0,0,informational,TOFU,Race Teckel,38.4
+teckel nain poil long merle,320,1.36,LOW,0,0,informational,TOFU,Race Teckel,38.4
+teckel nain poil ras arlequin,320,0,LOW,0,0,informational,TOFU,Race Teckel,38.4
+teckel poil dur nain à vendre,320,0.63,0.02,0,0,informational,TOFU,Race Teckel,38.4
+vermifuge et anti puce chien,320,0.57,HIGH,100,0,informational,TOFU,Santé & Vaccinations,38.4
+éduquer chiot,320,1,0.61,0,0,informational,TOFU,Éducation & Obéissance,38.4
+éduquer un chiot,320,1,0.61,0,0,informational,TOFU,Éducation & Obéissance,38.4
+élevage teckel nain grand est,320,0.33,0.01,0,0,informational,TOFU,Race Teckel,38.4
+élevage teckel nain haut de france,320,0.27,0.02,0,0,informational,TOFU,Race Teckel,38.4
+élevage teckel nain haut de-france,320,0.27,0.02,0,0,informational,TOFU,Race Teckel,38.4
+élevage teckel nain normandie,320,0,0.01,0,0,informational,TOFU,Race Teckel,38.4
+élevage teckel nain poil ras,320,0.92,0.01,0,0,informational,TOFU,Race Teckel,38.4
+croquettes chiot pas cher,210,1.68,0.6,0,9,commercial,MOFU,Alimentation Chiot,31.5
+croquettes pour chiot pas cher,210,1.68,0.6,0,6,commercial,MOFU,Alimentation Chiot,31.5
+prix teckel nain arlequin,210,0,LOW,0,0,commercial,BOFU,Race Teckel,31.5
+top 10 des meilleures croquettes pour chiot,210,1.13,1,0,0,commercial,BOFU,Alimentation Chiot,31.5
+alimentation chiot 1 mois,260,0.91,0.72,0,0,informational,TOFU,Alimentation Chiot,31.2
+alimentation chiot 2 mois,260,1.15,0.61,0,0,informational,TOFU,Alimentation Chiot,31.2
+chien papillon marron,260,0,LOW,0,0,informational,TOFU,Divers,31.2
+chien papillon poil court,260,0,LOW,0,7,informational,TOFU,Divers,31.2
+chien papillon roux,260,0,LOW,0,0,informational,TOFU,Divers,31.2
+chiot 1 mois alimentation,260,0.91,0.72,0,0,informational,TOFU,Alimentation Chiot,31.2
+chiot 2 mois alimentation,260,1.15,0.61,0,0,informational,TOFU,Alimentation Chiot,31.2
+croquettes chihuahua chiot,260,1.59,0.7,0,0,informational,TOFU,Alimentation Chiot,31.2
+croquettes chiot bouledogue français,260,2.48,0.57,0,0,informational,TOFU,Alimentation Chiot,31.2
+croquettes chiot chihuahua,260,1.59,0.7,0,0,informational,TOFU,Alimentation Chiot,31.2
+croquettes pour chiot bouledogue français,260,2.48,0.57,0,0,informational,TOFU,Alimentation Chiot,31.2
+elevage teckel nain bretagne,260,0,0.01,0,0,informational,TOFU,Race Teckel,31.2
+elevage teckel nain paca,260,0.95,0.08,0,0,informational,TOFU,Race Teckel,31.2
+manteau pour teckel nain,260,0.31,1,0,0,informational,TOFU,Race Teckel,31.2
+manteau teckel nain,260,0.31,1,0,0,informational,TOFU,Race Teckel,31.2
+panacur chiot,260,0.34,HIGH,100,5,informational,TOFU,Divers,31.2
+primo vaccin chiot,260,1.39,LOW,20,,informational,TOFU,Santé & Vaccinations,31.2
+quelle quantité de croquettes pour un chiot de 3 mois,260,0.59,0.44,0,0,informational,TOFU,Alimentation Chiot,31.2
+tapis de propreté pour chiot,260,0.44,0.99,0,0,informational,TOFU,Propreté Chiot,31.2
+teckel a poils durs nain,260,1.82,LOW,0,0,informational,TOFU,Race Teckel,31.2
+teckel nain a poils durs,260,1.82,LOW,0,0,informational,TOFU,Race Teckel,31.2
+teckel nain beige,260,0,LOW,0,0,informational,TOFU,Race Teckel,31.2
+teckel nain chocolat,260,0,LOW,0,0,informational,TOFU,Race Teckel,31.2
+teckel nain creme,260,0,LOW,0,0,informational,TOFU,Race Teckel,31.2
+teckel nain marron,260,0,LOW,0,0,informational,TOFU,Race Teckel,31.2
+teckel nain poil ras à vendre,260,0.95,0.04,0,0,informational,TOFU,Race Teckel,31.2
+teckel papillon,260,0,LOW,0,0,informational,TOFU,Croisés Teckel/Papillon,31.2
+élevage teckel nain arlequin,260,0.47,0.03,0,0,informational,TOFU,Race Teckel,31.2
+élevage teckel nain bretagne,260,0,0.01,0,0,informational,TOFU,Race Teckel,31.2
+élevage teckel nain paca,260,0.95,0.08,0,0,informational,TOFU,Race Teckel,31.2
+prix du vermifuge pour chiot,170,0.23,HIGH,88,,commercial,BOFU,Santé & Vaccinations,25.5
+prix vermifuge chiot,170,0.23,HIGH,88,0,commercial,BOFU,Santé & Vaccinations,25.5
+top 10 des croquettes pour chiot,170,1.59,1,0,0,commercial,BOFU,Alimentation Chiot,25.5
+vermifuge chiot prix,170,0.23,HIGH,88,0,commercial,BOFU,Santé & Vaccinations,25.5
+apprendre le rappel à son chien,210,0.59,LOW,32,0,informational,TOFU,Éducation & Obéissance,25.2
+apprentissage chiot propreté,210,0.69,0.91,0,0,informational,TOFU,Propreté Chiot,25.2
+apprentissage propreté chiot,210,0.69,0.91,0,0,informational,TOFU,Propreté Chiot,25.2
+chiot propreté nuit,210,0.48,0.17,0,0,informational,TOFU,Propreté Chiot,25.2
+croquettes chiot golden retriever,210,2.15,0.79,0,0,informational,TOFU,Alimentation Chiot,25.2
+croquettes chiot staffie,210,3.53,0.4,0,0,informational,TOFU,Alimentation Chiot,25.2
+croquettes pour chiot golden retriever,210,2.15,0.79,0,0,informational,TOFU,Alimentation Chiot,25.2
+dolthene chiot,210,0.47,MEDIUM,56,8,informational,TOFU,Divers,25.2
+dolthene pour chiot,210,0.47,MEDIUM,56,,informational,TOFU,Divers,25.2
+propreté chiot nuit,210,0.48,0.17,0,0,informational,TOFU,Propreté Chiot,25.2
+propreté du chiot la nuit,210,0.48,0.17,0,0,informational,TOFU,Propreté Chiot,25.2
+ration croquettes chiot,210,0.56,0.89,0,0,informational,TOFU,Alimentation Chiot,25.2
+sociabilisation du chiot,210,0.9,LOW,14,9,informational,TOFU,Divers,25.2
+socialisation chiot,210,0.9,LOW,14,3,informational,TOFU,Socialisation & Morsure,25.2
+socialisation du chiot,210,0.9,0.14,0,3,informational,TOFU,Socialisation & Morsure,25.2
+socialiser un chiot,210,0.9,LOW,14,3,informational,TOFU,Socialisation & Morsure,25.2
+teckel nain noir et feu,210,0,LOW,0,0,informational,TOFU,Race Teckel,25.2
+teckel nain poids,210,0,LOW,0,0,informational,TOFU,Race Teckel,25.2
+teckel nain taille,210,0,LOW,0,0,informational,TOFU,Race Teckel,25.2
+teckel nain à donner,210,2.33,0.07,0,0,informational,TOFU,Race Teckel,25.2
+élevage teckel nain aquitaine,210,0.09,0.01,0,0,informational,TOFU,Race Teckel,25.2
+élevage teckel nain ile de france,210,0.35,0.04,0,0,informational,TOFU,Race Teckel,25.2
+élevage teckel nain ile de-france,210,0.35,0.04,0,0,informational,TOFU,Race Teckel,25.2
+élevage teckel nain ile-de-france,210,0.35,0.04,0,0,informational,TOFU,Race Teckel,25.2
+élevage teckel nain occitanie,210,0.51,0.04,0,0,informational,TOFU,Race Teckel,25.2
+élevage teckel nain var,210,0.75,0.08,0,0,informational,TOFU,Race Teckel,25.2
+croquettes chiot stérilisé,210,3.06,0.37,0,12,informational,TOFU,Santé & Vaccinations,21.0
+meilleures croquettes chiot grande taille,140,1.97,0.58,0,0,commercial,MOFU,Alimentation Chiot,21.0
+vermifuge chiot tous les combien,210,2.88,LOW,17,12,informational,TOFU,Santé & Vaccinations,21.0
+a quel age un chiot est sevré,170,0.98,LOW,13,0,informational,MOFU,Divers,20.4
+age propreté chiot,170,0.52,0.24,0,0,informational,TOFU,Propreté Chiot,20.4
+age sevrage chiot,170,0.94,LOW,9,,informational,TOFU,Développement & Étapes,20.4
+age vaccination chiot,170,0.63,0.3,0,0,informational,TOFU,Santé & Vaccinations,20.4
+caractere chien papillon,170,0,LOW,0,4,informational,TOFU,Divers,20.4
+chien chihuahua papillon,170,0,LOW,0,0,informational,TOFU,Divers,20.4
+chien papillon : caractère,170,0,LOW,0,0,informational,TOFU,Divers,20.4
+chien papillon caractère,170,0,LOW,0,0,informational,TOFU,Divers,20.4
+chien papillon chihuahua,170,0,LOW,0,0,informational,TOFU,Divers,20.4
+chien papillon elevage,170,1.43,0.04,0,0,informational,TOFU,Divers,20.4
+chien papillon élevage,170,1.43,0.04,0,0,informational,TOFU,Divers,20.4
+chiot sevrage quel age,170,0.94,LOW,9,,informational,MOFU,Développement & Étapes,20.4
+chiot teckel nain poil long,170,0.68,0.02,0,0,informational,TOFU,Race Teckel,20.4
+comment apprendre la propreté à un chiot de 2 mois,170,0.51,0.4,0,0,informational,MOFU,Propreté Chiot,20.4
+croquettes hypoallergéniques chiot,170,2.33,0.46,0,0,informational,TOFU,Alimentation Chiot,20.4
+dronstop chiot vermifuge,170,0.71,HIGH,97,0,informational,TOFU,Santé & Vaccinations,20.4
+drontal vermifuge chiot,170,0.47,HIGH,100,0,informational,TOFU,Santé & Vaccinations,20.4
+elevage chien papillon,170,1.43,0.04,0,0,informational,TOFU,Divers,20.4
+elevage teckel poil dur nain,170,1.46,0.01,0,0,informational,TOFU,Race Teckel,20.4
+faut il laisser pleurer un chiot la nuit,170,0.37,LOW,6,0,informational,TOFU,Divers,20.4
+mini teckel nain,170,0,LOW,0,0,informational,TOFU,Race Teckel,20.4
+mon chien pleure la nuit,170,0,LOW,5,0,informational,TOFU,Socialisation & Morsure,20.4
+mon chiot pleure la nuit,170,0.44,LOW,24,0,informational,TOFU,Socialisation & Morsure,20.4
+propreté du chiot quel age,170,0.52,0.24,0,0,informational,MOFU,Propreté Chiot,20.4
+quantité croquettes chiot 2 mois,170,0.68,0.72,0,0,informational,TOFU,Alimentation Chiot,20.4
+quantité de croquettes pour chiot,170,0.84,0.47,0,0,informational,TOFU,Alimentation Chiot,20.4
+quantité de croquettes pour un chiot,170,0.84,0.47,0,0,informational,TOFU,Alimentation Chiot,20.4
+quantités de croquettes pour un chiot,170,0.84,0.47,0,0,informational,TOFU,Alimentation Chiot,20.4
+teckel nain adoption,170,0.77,0.05,0,0,informational,TOFU,Race Teckel,20.4
+vermifuge chiot après 6 mois,170,0.28,MEDIUM,39,0,informational,TOFU,Santé & Vaccinations,20.4
+vermifuge chiot drontal,170,0.47,HIGH,100,0,informational,TOFU,Santé & Vaccinations,20.4
+vermifuge drontal chiot,170,0.47,HIGH,100,0,informational,TOFU,Santé & Vaccinations,20.4
+âge propreté chiot,170,0.52,0.24,0,0,informational,TOFU,Propreté Chiot,20.4
+éduquer son chiot pas à pas mois par mois,170,0.73,0.64,0,0,informational,TOFU,Éducation & Obéissance,20.4
+élevage chien papillon,170,1.43,0.04,0,0,informational,TOFU,Divers,20.4
+élevage teckel nain vosges,170,0.32,LOW,0,0,informational,TOFU,Race Teckel,20.4
+chiot socialisation,210,0.9,LOW,14,14,informational,TOFU,Socialisation & Morsure,18.0
+croquettes chiot berger australien,170,3.64,0.65,0,12,informational,TOFU,Alimentation Chiot,17.0
+croquettes chiot malinois,170,3.3,0.45,0,12,informational,TOFU,Alimentation Chiot,17.0
+alimentation chiot 3 mois,140,0.99,0.64,0,0,informational,TOFU,Alimentation Chiot,16.8
+calendrier vaccination chiot,140,1.32,0.27,0,0,informational,TOFU,Santé & Vaccinations,16.8
+chien oreille papillon,140,0,LOW,0,0,informational,TOFU,Divers,16.8
+chien papillon blanc,140,0,LOW,0,0,informational,TOFU,Divers,16.8
+chien papillon croisé chihuahua,140,0,LOW,0,0,informational,TOFU,Divers,16.8
+chien papillon noir et blanc,140,0,LOW,0,0,informational,TOFU,Divers,16.8
+chiot education propreté,140,0.68,0.66,0,0,informational,TOFU,Propreté Chiot,16.8
+croquettes chiot gamm vert,140,0.09,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+croquettes chiot orijen,140,1.17,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+croquettes orijen chiot,140,1.17,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+drontal chiot liquide,140,0.39,HIGH,100,0,informational,TOFU,Divers,16.8
+education propreté chiot,140,0.68,0.66,0,0,informational,TOFU,Propreté Chiot,16.8
+milpro chiot,140,0.27,HIGH,71,0,informational,TOFU,Divers,16.8
+ownat croquettes chiot,140,0.73,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+quantite de croquettes chiot,140,0.72,0.6,0,0,informational,TOFU,Alimentation Chiot,16.8
+quel croquettes pour chiot,140,1.46,1,0,0,informational,MOFU,Alimentation Chiot,16.8
+quelle croquettes pour chiot,140,1.46,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+quelle croquettes pour un chiot,140,1.46,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+quelle quantité de croquettes pour un chiot de 2 mois,140,0.61,0.41,0,0,informational,TOFU,Alimentation Chiot,16.8
+quelles croquettes pour chiot,140,1.46,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+quelles croquettes pour un chiot,140,1.46,1,0,0,informational,TOFU,Alimentation Chiot,16.8
+vaccination chiot 2 mois,140,1.13,0.33,0,0,informational,TOFU,Santé & Vaccinations,16.8
+vermifuge chiot dronstop,140,0.53,HIGH,100,0,informational,TOFU,Santé & Vaccinations,16.8
+vermifuge chiot liquide,140,0.36,HIGH,100,0,informational,TOFU,Santé & Vaccinations,16.8
+vermifuge dronstop chiot,140,0.53,HIGH,100,0,informational,TOFU,Santé & Vaccinations,16.8
+vermifuge naturel chiot,140,0.5,HIGH,100,0,informational,TOFU,Santé & Vaccinations,16.8
+vermifuge naturel pour chiot,140,0.5,HIGH,100,0,informational,TOFU,Santé & Vaccinations,16.8
+éducation chiot propreté,140,0.68,0.66,0,0,informational,TOFU,Propreté Chiot,16.8
+cage chiot nuit,110,0.38,1,0,0,commercial,MOFU,Cage & Enrichissement,16.5
+cage pour chiot la nuit,110,0.38,1,0,0,commercial,MOFU,Cage & Enrichissement,16.5
+chiot cage nuit,110,0.38,1,0,0,commercial,MOFU,Cage & Enrichissement,16.5
+croquettes chiot leclerc,170,0.17,1,0,14,informational,TOFU,Alimentation Chiot,14.57
+meilleures croquettes chien sans glucides,90,1.85,MEDIUM,61,0,commercial,MOFU,Alimentation Chiot,13.5
+meilleurs croquettes pour chiot,90,2.45,1,0,0,commercial,MOFU,Alimentation Chiot,13.5
+a quel age vermifuger un chiot,110,0.21,LOW,18,0,informational,MOFU,Santé & Vaccinations,13.2
+aliment pour chien sans cereales,110,4.38,LOW,21,3,informational,TOFU,Alimentation Chiot,13.2
+alimentation sans cereales chien,110,4.38,LOW,21,0,informational,TOFU,Alimentation Chiot,13.2
+arbre à papillon toxique chien,110,0,LOW,0,0,informational,TOFU,Divers,13.2
+chien papillon croisé epagneul noir,110,0,LOW,0,0,informational,TOFU,Divers,13.2
+collier chien noeud papillon,110,0.53,1,0,0,informational,TOFU,Accessoires & Matériel,13.2
+collier noeud papillon chien,110,0.53,1,0,0,informational,TOFU,Race Papillon,13.2
+collier noeud papillon pour chien,110,0.53,1,0,0,informational,TOFU,Accessoires & Matériel,13.2
+collier nœud papillon chien,110,0.53,1,0,0,informational,TOFU,Race Papillon,13.2
+collier pour chien noeud papillon,110,0.53,1,0,0,informational,TOFU,Accessoires & Matériel,13.2
+comment éduquer un chiot pour la propreté,110,0.52,0.6,0,0,informational,MOFU,Propreté Chiot,13.2
+comment éduquer un chiot à la propreté,110,0.52,0.6,0,0,informational,MOFU,Propreté Chiot,13.2
+croquettes bab'in chiot,110,0.91,1,0,6,informational,TOFU,Alimentation Chiot,13.2
+croquettes chiot beagle,110,5.29,0.29,0,0,informational,TOFU,Alimentation Chiot,13.2
+croquettes chiot border collie,110,2.48,0.58,0,0,informational,TOFU,Alimentation Chiot,13.2
+croquettes chiot boxer,110,1.26,0.38,0,0,informational,TOFU,Alimentation Chiot,13.2
+croquettes chiot digestion sensible,110,2.63,1,0,1,informational,TOFU,Alimentation Chiot,13.2
+croquettes chiot grande taille,110,3.18,0.88,0,0,informational,TOFU,Alimentation Chiot,13.2
+croquettes chiot husky,110,6.56,0.26,0,0,informational,TOFU,Alimentation Chiot,13.2
+croquettes pour chiot sans cereales,110,2.47,MEDIUM,39,,informational,TOFU,Alimentation Chiot,13.2
+croquettes pour chiot sans céréales,110,2.47,MEDIUM,39,2,informational,TOFU,Alimentation Chiot,13.2
+petit chien papillon,110,0,LOW,0,0,informational,TOFU,Divers,13.2
+quel quantité de croquettes pour un chiot,110,0.51,0.53,0,0,informational,MOFU,Alimentation Chiot,13.2
+quelle quantité de croquettes pour un chiot,110,0.51,0.53,0,0,informational,TOFU,Alimentation Chiot,13.2
+sevrage chiot age,110,0.5,LOW,8,0,informational,TOFU,Développement & Étapes,13.2
+sevrage d un chiot,110,0.43,LOW,9,,informational,TOFU,Développement & Étapes,13.2
+temps de sevrage chiot,110,0.85,LOW,6,,informational,TOFU,Développement & Étapes,13.2
+vaccination chiot calendrier,110,0.5,0.29,0,0,informational,TOFU,Santé & Vaccinations,13.2
+vaccination chiot quel age,110,0.87,0.38,0,0,informational,MOFU,Santé & Vaccinations,13.2
+vermifuge chiot 15 jours,110,0.55,HIGH,100,0,informational,TOFU,Santé & Vaccinations,13.2
+vermifuge chiot pharmacie,110,0.25,HIGH,100,10,informational,TOFU,Santé & Vaccinations,13.2
+vermifuge pour chiot a quel age,110,0.21,LOW,18,,informational,MOFU,Santé & Vaccinations,13.2
+vermifuge pour chiots 15 jours,110,0.55,HIGH,100,,informational,TOFU,Santé & Vaccinations,13.2
+vermifuger un chiot a quel age,110,0.21,LOW,18,0,informational,MOFU,Santé & Vaccinations,13.2
+vermifuge chiot naturel,140,0.5,HIGH,100,14,informational,TOFU,Santé & Vaccinations,12.0
+apprendre le rappel à son chiot,110,0.78,MEDIUM,51,12,informational,TOFU,Éducation & Obéissance,11.0
+croquettes chiot carrefour,110,0.23,1,0,12,informational,TOFU,Alimentation Chiot,11.0
+1er vaccin chiot,90,0.84,LOW,32,0,informational,TOFU,Santé & Vaccinations,10.8
+alimentation chiot 4 mois,90,1.24,0.5,0,0,informational,TOFU,Alimentation Chiot,10.8
+chien papillon photo,90,0,0.05,0,0,informational,TOFU,Divers,10.8
+chien papillon photos,90,0,0.05,0,0,informational,TOFU,Divers,10.8
+combien de croquettes par jour pour un chiot,90,0.86,0.49,0,0,informational,TOFU,Alimentation Chiot,10.8
+croquettes carnilove chiot,90,0.6,1,0,0,informational,TOFU,Alimentation Chiot,10.8
+croquettes chiot berger allemand,90,1.48,1,0,0,informational,TOFU,Alimentation Chiot,10.8
+croquettes franklin chiot,90,0.66,1,0,0,informational,TOFU,Alimentation Chiot,10.8
+croquettes pour chien stérilisé sans céréales,90,2.7,HIGH,100,1,informational,TOFU,Santé & Vaccinations,10.8
+croquettes pour chiot berger allemand,90,1.48,1,0,0,informational,TOFU,Alimentation Chiot,10.8
+croquettes pure family chiot,90,0.2,0.76,0,0,informational,TOFU,Alimentation Chiot,10.8
+franklin croquettes chiot,90,0.33,1,0,0,informational,TOFU,Alimentation Chiot,10.8
+le chien papillon,90,0,LOW,0,3,informational,TOFU,Divers,10.8
+le papillon chien,90,0,LOW,0,3,informational,TOFU,Race Papillon,10.8
+milbactor chiot,90,0.4,HIGH,100,0,informational,TOFU,Divers,10.8
+mon chiot ne mange pas ses croquettes,90,0.74,0.31,0,9,informational,TOFU,Alimentation Chiot,10.8
+papillon chien photo,90,0,0.05,0,0,informational,TOFU,Race Papillon,10.8
+photo chien papillon,90,0,0.05,0,0,informational,TOFU,Divers,10.8
+photos chien papillon,90,0,0.05,0,0,informational,TOFU,Divers,10.8
+propreté chiot age,90,0.38,0.27,0,0,informational,TOFU,Propreté Chiot,10.8
+propreté chiot combien de temps,90,0.53,0.18,0,0,informational,TOFU,Propreté Chiot,10.8
+propreté chiot âge,90,0.38,0.27,0,0,informational,TOFU,Propreté Chiot,10.8
+quelle quantité de croquettes pour un chiot de 4 mois,90,0.67,0.54,0,0,informational,TOFU,Alimentation Chiot,10.8
+race papillon chien,90,0,LOW,0,0,informational,TOFU,Race Papillon,10.8
+tapis propreté chiot,90,0.43,1,0,0,informational,TOFU,Propreté Chiot,10.8
+tapis propreté pour chiot,90,0.43,1,0,0,informational,TOFU,Propreté Chiot,10.8
+vermifuge chiot 1 mois,90,0.28,HIGH,100,0,informational,TOFU,Santé & Vaccinations,10.8
+vermifuge chiot 3 mois,90,0.33,HIGH,100,0,informational,TOFU,Santé & Vaccinations,10.8
+vermifuger un chiot,90,0.69,LOW,32,0,informational,TOFU,Santé & Vaccinations,10.8
+cage pour chiot interieur,70,0.31,1,0,,commercial,MOFU,Cage & Enrichissement,10.5
+chien papillon prix élevage,70,0,LOW,0,,commercial,BOFU,Adoption & Choix,10.5
+chiot chien papillon prix,70,0,LOW,0,,commercial,BOFU,Adoption & Choix,10.5
+comparatif croquettes chiot,70,1.76,1,0,0,commercial,BOFU,Alimentation Chiot,10.5
+croquette chien sans céréales pas cher,70,1.79,HIGH,100,4,commercial,MOFU,Alimentation Chiot,10.5
+meilleures croquettes chiot sans cereales,70,0,LOW,1,0,commercial,MOFU,Alimentation Chiot,10.5
+remplir un kong pour chiot,70,0.12,0.8,0,0,commercial,MOFU,Cage & Enrichissement,10.5
+croquettes pour chiot labrador,110,2.95,0.69,0,13,informational,TOFU,Alimentation Chiot,10.15
+age pour vermifuger un chiot,70,0,LOW,3,,informational,TOFU,Santé & Vaccinations,8.4
+age vermifuge chiot,70,0,LOW,3,,informational,TOFU,Santé & Vaccinations,8.4
+alimentation chiot stérilisé,70,0.47,0.02,0,0,informational,TOFU,Santé & Vaccinations,8.4
+chien papillon croisé noir,70,0,LOW,0,8,informational,TOFU,Divers,8.4
+chien papillon croisé yorkshire,70,0,LOW,0,0,informational,TOFU,Divers,8.4
+chien papillon noir et feu,70,0,LOW,0,0,informational,TOFU,Divers,8.4
+chien épagneul papillon,70,0,LOW,0,,informational,TOFU,Race Papillon,8.4
+chiot vermifuge quel age,70,0,LOW,3,0,informational,MOFU,Santé & Vaccinations,8.4
+comment apprendre a un chiot la propreté,70,0.6,0.74,0,1,informational,MOFU,Propreté Chiot,8.4
+comment bien éduquer un chiot,70,0.92,0.62,0,0,informational,MOFU,Éducation & Obéissance,8.4
+comment éduquer son chiot,70,0.74,0.59,0,0,informational,MOFU,Éducation & Obéissance,8.4
+comment éduquer un chiot de 2 mois,70,0.52,0.48,0,0,informational,MOFU,Éducation & Obéissance,8.4
+comment éduquer un chiot de 3 mois,70,0.47,0.38,0,0,informational,MOFU,Éducation & Obéissance,8.4
+croquettes chiot friskies,70,0.09,1,0,0,informational,TOFU,Alimentation Chiot,8.4
+croquettes chiot super u,70,0.07,1,0,,informational,TOFU,Alimentation Chiot,8.4
+croquettes edgard cooper chiot,70,0.65,1,0,0,informational,TOFU,Alimentation Chiot,8.4
+croquettes friskies chiot,70,0.39,1,0,0,informational,TOFU,Alimentation Chiot,8.4
+croquettes pour chiot berger australien,70,2.97,1,0,0,informational,TOFU,Alimentation Chiot,8.4
+dose de croquettes pour chiot,70,0.66,0.64,0,0,informational,TOFU,Alimentation Chiot,8.4
+dronstop chaton,70,0.75,HIGH,100,0,informational,TOFU,Divers,8.4
+dronstop chiot pharmacie,70,0.18,LOW,29,,informational,TOFU,Divers,8.4
+milbemax vermifuge chiot,70,0.37,HIGH,100,,informational,TOFU,Santé & Vaccinations,8.4
+noeud papillon chien mariage,70,0.42,1,0,0,informational,TOFU,Race Papillon,8.4
+papillon chien noir,70,0,LOW,0,0,informational,TOFU,Race Papillon,8.4
+que faire quand mon chiot pleure la nuit,70,0.41,MEDIUM,34,0,informational,MOFU,Socialisation & Morsure,8.4
+temps sevrage chiot,70,0.14,LOW,5,,informational,TOFU,Développement & Étapes,8.4
+vaccination chiot tarif,70,0,0.44,0,0,informational,TOFU,Santé & Vaccinations,8.4
+vermifuge chiot age,70,0,LOW,3,0,informational,TOFU,Santé & Vaccinations,8.4
+vermifuge chiot milbemax,70,0.37,HIGH,100,0,informational,TOFU,Santé & Vaccinations,8.4
+vermifuge milbemax chiot,70,0.37,HIGH,100,0,informational,TOFU,Santé & Vaccinations,8.4
+à quel âge un chiot mange des croquettes,70,0.32,0.29,0,0,informational,MOFU,Alimentation Chiot,8.4
+cage chiot maison,50,0.38,1,0,,commercial,MOFU,Cage & Enrichissement,7.5
+cage d éducation chiot,50,0.48,1,0,,commercial,MOFU,Cage & Enrichissement,7.5
+cage d'éducation chiot,50,0.48,1,0,0,commercial,MOFU,Cage & Enrichissement,7.5
+croquette avec ou sans cereale chien,50,1.4,HIGH,95,0,commercial,MOFU,Alimentation Chiot,7.5
+croquette chien sterilise sans cereale,50,3.95,HIGH,100,0,commercial,MOFU,Alimentation Chiot,7.5
+mon chiot pleure dans sa cage la nuit,50,0.46,LOW,17,,commercial,MOFU,Cage & Enrichissement,7.5
+chien papillon chiot,70,0,LOW,0,12,informational,TOFU,Divers,7.0
+a quel age sevrer un chiot,50,0.23,LOW,11,,informational,MOFU,Divers,6.0
+alimentation chiot de 2 mois,50,0.76,1,0,0,informational,TOFU,Alimentation Chiot,6.0
+alimentation pour chiot de 2 mois,50,0.76,1,0,0,informational,TOFU,Alimentation Chiot,6.0
+chien papillon croisé border collie,50,0,LOW,0,,informational,TOFU,Divers,6.0
+chien papillon croisé jack russel,50,0,LOW,0,0,informational,TOFU,Divers,6.0
+chien papillon croisé pinscher,50,0,LOW,0,0,informational,TOFU,Divers,6.0
+chien papillon poil ras,50,0,LOW,0,,informational,TOFU,Divers,6.0
+chien papillon taille,50,0,LOW,0,,informational,TOFU,Divers,6.0
+chien papillon à vendre,50,0.87,0.02,0,0,informational,TOFU,Divers,6.0
+chien pleure la nuit,50,0.4,LOW,2,0,informational,TOFU,Socialisation & Morsure,6.0
+chiot de 2 mois alimentation,50,0.76,1,0,0,informational,TOFU,Alimentation Chiot,6.0
+chiot qui pleure la nuit dans sa cage,40,0.35,LOW,3,0,commercial,MOFU,Cage & Enrichissement,6.0
+chiot qui pleure la nuit que faire,50,0.3,LOW,10,0,informational,TOFU,Socialisation & Morsure,6.0
+croquette sans céréales chien pas cher,40,1.73,HIGH,100,5,commercial,MOFU,Alimentation Chiot,6.0
+croquettes sans céréales chien pas cher,40,1.73,HIGH,100,5,commercial,MOFU,Alimentation Chiot,6.0
+dressage chien rappel,50,0.47,MEDIUM,38,,informational,TOFU,Éducation & Obéissance,6.0
+dresser un chien au rappel,50,0.47,MEDIUM,38,,informational,TOFU,Éducation & Obéissance,6.0
+eduquer chiot propreté,50,0.57,0.66,0,,informational,TOFU,Propreté Chiot,6.0
+meilleur croquette sans cereales pour chien,40,2.41,HIGH,100,0,commercial,BOFU,Alimentation Chiot,6.0
+meilleure croquette chien sans cereales,40,2.53,HIGH,100,0,commercial,MOFU,Alimentation Chiot,6.0
+noeud papillon chien noel,50,0.15,1,0,9,informational,TOFU,Race Papillon,6.0
+noeud papillon chien noël,50,0.15,1,0,10,informational,TOFU,Race Papillon,6.0
+noeud papillon pour chien gifi,50,0.04,1,0,0,informational,TOFU,Divers,6.0
+nourriture pour chien sans cereales,50,8.22,HIGH,99,,informational,TOFU,Divers,6.0
+nœud papillon chien noël,50,0.15,1,0,,informational,TOFU,Race Papillon,6.0
+papillon race chien,50,0,LOW,0,4,informational,TOFU,Adoption & Choix,6.0
+propreté chiot 3 mois,50,0.57,0.48,0,0,informational,TOFU,Propreté Chiot,6.0
+rappel du chien dressage,50,0.47,MEDIUM,38,0,informational,TOFU,Éducation & Obéissance,6.0
+sevrage chiot 1 mois,50,0.97,LOW,28,,informational,TOFU,Développement & Étapes,6.0
+sevrage des chiots a quel age,50,0.23,LOW,11,,informational,MOFU,Développement & Étapes,6.0
+teckel croisé papillon,50,0,LOW,0,0,informational,TOFU,Croisés Teckel/Papillon,6.0
+un chien papillon,50,0,LOW,0,0,informational,TOFU,Divers,6.0
+vermifuge liquide chiot,50,0.68,HIGH,100,0,informational,TOFU,Santé & Vaccinations,6.0
+vermifuge pour chiot en pharmacie,50,0.45,HIGH,99,10,informational,TOFU,Santé & Vaccinations,6.0
+éduquer chiot propreté,50,0.57,0.66,0,0,informational,TOFU,Propreté Chiot,6.0
+éduquer un chiot à la propreté,50,0.57,0.66,0,0,informational,TOFU,Propreté Chiot,6.0
+cage education chiot,50,0.48,1,0,13,commercial,MOFU,Cage & Enrichissement,5.77
+cage éducation chiot,50,0.48,1,0,13,commercial,MOFU,Cage & Enrichissement,5.77
+vaccination chiot obligatoire,50,0.43,0.28,0,12,informational,TOFU,Santé & Vaccinations,5.0
+alimentation chihuahua chiot,40,1.06,0.98,0,,informational,TOFU,Alimentation Chiot,4.8
+alimentation chiot chihuahua,40,1.06,0.98,0,,informational,TOFU,Alimentation Chiot,4.8
+alimentation du chiot chihuahua,40,1.06,0.98,0,,informational,TOFU,Alimentation Chiot,4.8
+chien noeud papillon,40,0.13,0.52,0,0,informational,TOFU,Divers,4.8
+chiot 2 mois propreté,40,0.25,0.35,0,0,informational,TOFU,Propreté Chiot,4.8
+chiot 4 mois propreté,40,0.28,0.29,0,0,informational,TOFU,Propreté Chiot,4.8
+chiot chihuahua alimentation,40,1.06,0.98,0,,informational,TOFU,Alimentation Chiot,4.8
+chiot propreté age,40,0.44,0.3,0,0,informational,TOFU,Propreté Chiot,4.8
+chiot propreté âge,40,0.44,0.3,0,0,informational,TOFU,Propreté Chiot,4.8
+combien de temps un chiot pleure la nuit,40,0.35,LOW,18,0,informational,TOFU,Socialisation & Morsure,4.8
+comment apprendre la propreté à un chiot de 3 mois,40,0.37,0.41,0,,informational,MOFU,Propreté Chiot,4.8
+duree sevrage chiot,40,1.24,LOW,10,,informational,TOFU,Développement & Étapes,4.8
+elevage papillon chien,40,0,0.02,0,0,informational,TOFU,Race Papillon,4.8
+esprit dog propreté chiot,40,0.36,0.07,0,,informational,TOFU,Propreté Chiot,4.8
+la propreté chez le chiot,40,0.38,0.6,0,,informational,TOFU,Propreté Chiot,4.8
+milbetel chiot,40,0,HIGH,96,,informational,TOFU,Divers,4.8
+nœud papillon chien maxi zoo,40,0.49,1,0,,informational,TOFU,Race Papillon,4.8
+photo chien race papillon,40,0,LOW,0,,informational,TOFU,Adoption & Choix,4.8
+pleur de chiot,40,0,LOW,2,0,informational,TOFU,Divers,4.8
+propreté chez le chiot,40,0.58,0.59,0,,informational,TOFU,Propreté Chiot,4.8
+propreté chez un chiot,40,0.58,0.59,0,,informational,TOFU,Propreté Chiot,4.8
+propreté chiot 2 mois,40,0.48,0.7,0,0,informational,TOFU,Propreté Chiot,4.8
+propreté chiot 4 mois,40,0.28,0.29,0,0,informational,TOFU,Propreté Chiot,4.8
+sevrage chien age,40,0,LOW,5,,informational,TOFU,Développement & Étapes,4.8
+sevrage chiot duree,40,1.24,LOW,10,,informational,TOFU,Développement & Étapes,4.8
+tableau alimentation chiot,40,1.27,0.54,0,,informational,TOFU,Alimentation Chiot,4.8
+vaccination d'un chiot,40,0.72,0.28,0,,informational,TOFU,Santé & Vaccinations,4.8
+vermifuge chiot 4 mois,40,0.25,HIGH,100,,informational,TOFU,Santé & Vaccinations,4.8
+vermifuge chiot jusqu à quel age,40,0,LOW,2,0,informational,MOFU,Santé & Vaccinations,4.8
+vermifuge dronstop,40,0.26,HIGH,96,0,informational,TOFU,Santé & Vaccinations,4.8
+vermifuge milpro chiot,40,0.18,HIGH,94,,informational,TOFU,Santé & Vaccinations,4.8
+vermifuge pour chiot de 2 mois,40,0.32,HIGH,100,0,informational,TOFU,Santé & Vaccinations,4.8
+vermiscan 100mg,40,0.2,HIGH,93,0,informational,TOFU,Divers,4.8
+éduquer son chiot pas à pas mois par mois pdf,40,0,0.25,0,0,informational,TOFU,Éducation & Obéissance,4.8
+élevage papillon chien,40,0,0.02,0,0,informational,TOFU,Race Papillon,4.8
+sevrage chiot combien de temps,50,0.4,LOW,7,13,informational,TOFU,Développement & Étapes,4.62
+acheter vermifuge pour chien,30,0.76,HIGH,100,,commercial,MOFU,Santé & Vaccinations,4.5
+cage a chiot,30,0.32,1,0,9,commercial,MOFU,Cage & Enrichissement,4.5
+chien papillon noir prix,30,0,LOW,0,,commercial,BOFU,Adoption & Choix,4.5
+croquette chien poisson sans cereales,30,2.96,HIGH,100,,commercial,MOFU,Alimentation Chiot,4.5
+dronstop chiot prix,30,0.49,LOW,11,,commercial,BOFU,Adoption & Choix,4.5
+meilleur alimentation chiot,30,3.35,1,0,,commercial,BOFU,Alimentation Chiot,4.5
+meilleur vermifuge pour chiot,30,0.25,HIGH,100,,commercial,BOFU,Santé & Vaccinations,4.5
+meilleure alimentation chiot,30,3.35,1,0,,commercial,MOFU,Alimentation Chiot,4.5
+quoi mettre dans un kong pour chiot,30,0.53,1,0,,commercial,MOFU,Cage & Enrichissement,4.5
+recette kong chiot,30,0.65,MEDIUM,42,,commercial,MOFU,Cage & Enrichissement,4.5
+alimentation chiot 5 mois,30,1.37,0.98,0,,informational,TOFU,Alimentation Chiot,3.6
+alimentation chiot border collie 3 mois,30,1.39,0.99,0,,informational,TOFU,Alimentation Chiot,3.6
+apprendre la propreté à son chiot,30,0.51,0.69,0,,informational,TOFU,Propreté Chiot,3.6
+chien race papillon noir,30,0,LOW,0,,informational,TOFU,Adoption & Choix,3.6
+chiot 3 mois propreté,30,0.35,0.36,0,0,informational,TOFU,Propreté Chiot,3.6
+chiot pleure la nuit que faire,30,0.25,LOW,22,,informational,TOFU,Socialisation & Morsure,3.6
+combien de temps laisser pleurer un chiot,30,0,LOW,1,,informational,TOFU,Divers,3.6
+combien de temps pour sevrer un chiot,30,0,LOW,10,,informational,TOFU,Divers,3.6
+dronstop vermifuge,30,0,MEDIUM,61,0,informational,TOFU,Santé & Vaccinations,3.6
+dronstop vermifuge chiot,30,0.34,HIGH,74,0,informational,TOFU,Santé & Vaccinations,3.6
+elevage de papillon chien,30,0,0.01,0,0,informational,TOFU,Race Papillon,3.6
+marque de croquettes pour chien sans céréales,30,3.7,HIGH,99,5,informational,TOFU,Alimentation Chiot,3.6
+papillon phalène chien,30,0,LOW,0,,informational,TOFU,Divers,3.6
+periode socialisation chiot,30,0.23,LOW,12,,informational,TOFU,Socialisation & Morsure,3.6
+propreté chiot la nuit,30,0.48,0.2,0,0,informational,TOFU,Propreté Chiot,3.6
+quantité nourriture chiot teckel,30,0,HIGH,71,,informational,TOFU,Race Teckel,3.6
+que faire quand un chiot pleure la nuit,30,0.31,LOW,16,0,informational,MOFU,Socialisation & Morsure,3.6
+teckel chocolat poil dur,30,0,LOW,1,0,informational,TOFU,Race Teckel,3.6
+vermifuge chiot 5 mois,30,1.72,HIGH,100,,informational,TOFU,Santé & Vaccinations,3.6
+vermifuge chiot 6 mois,30,0.41,HIGH,100,,informational,TOFU,Santé & Vaccinations,3.6
+vermifuge chiot quel age,30,0,LOW,3,,informational,MOFU,Santé & Vaccinations,3.6
+sevrage chiot 2 mois,50,0,LOW,11,19,informational,TOFU,Développement & Étapes,3.16
+rappel chiot,30,0.55,LOW,23,12,informational,TOFU,Éducation & Obéissance,3.0
+rappel chien de chasse,30,0.36,LOW,21,13,informational,TOFU,Éducation & Obéissance,2.77
+apprentissage de la propreté chiot,30,0.45,0.64,0,14,informational,TOFU,Propreté Chiot,2.57
+apprentissage de la propreté pour un chiot,30,0.45,0.64,0,14,informational,TOFU,Propreté Chiot,2.57
+chiot apprentissage de la propreté,30,0.45,0.64,0,14,informational,TOFU,Propreté Chiot,2.57
+eleveur de chien papillon,30,0,0.01,0,14,informational,TOFU,Divers,2.57
+alimentation chiot 3 semaines,50,0.37,0.32,0,24,informational,TOFU,Alimentation Chiot,2.5
+cage chiot propreté,30,0.48,0.94,0,23,commercial,MOFU,Cage & Enrichissement,1.96
+propreté chiot cage,30,0.48,0.94,0,23,commercial,MOFU,Cage & Enrichissement,1.96
+mon chiot pleure la nuit que faire,70,0.41,MEDIUM,34,48,informational,TOFU,Socialisation & Morsure,1.75
+propreté d'un chiot,50,0.52,0.57,0,41,informational,TOFU,Propreté Chiot,1.46
+cage de transport chiot,50,0.25,1,0,53,commercial,MOFU,Cage & Enrichissement,1.42
+cage de transport pour chiot,50,0.25,1,0,53,commercial,MOFU,Cage & Enrichissement,1.42
+milbemax tab chiot,50,0.61,HIGH,100,45,informational,TOFU,Divers,1.33
+milbemaxtab chiot,50,0.61,HIGH,100,45,informational,TOFU,Divers,1.33
+a quel age un chiot est il sevré,50,0,LOW,10,46,informational,MOFU,Divers,1.3
+protocole vaccination chiot,50,0.49,0.19,0,46,informational,TOFU,Santé & Vaccinations,1.3
+chien papillon croisé teckel,50,0,LOW,0,48,informational,TOFU,Croisés Teckel/Papillon,1.25
+chien loulou papillon,50,0,LOW,0,51,informational,TOFU,Divers,1.18
+chien papillon croisé epagneul,50,0,LOW,0,51,informational,TOFU,Divers,1.18
+nourriture pour chien sans céréales,50,8.22,HIGH,99,51,informational,TOFU,Divers,1.18
+éduquer son chiot qui mordille,50,0,LOW,0,51,informational,TOFU,Socialisation & Morsure,1.18
+mon chiot pleure tout le temps,30,0,LOW,20,31,informational,TOFU,Socialisation & Morsure,1.16
+croquette hypoallergenique chien sans céréales,40,2.39,HIGH,100,52,commercial,MOFU,Alimentation Chiot,1.15
+croquette hypoallergénique chien sans céréales,40,2.39,HIGH,100,52,commercial,MOFU,Alimentation Chiot,1.15
+anti puce vermifuge chien,40,0.63,HIGH,100,42,informational,TOFU,Santé & Vaccinations,1.14
+vermifuge chiot 2 semaines,40,0.34,HIGH,99,45,informational,TOFU,Santé & Vaccinations,1.07
+chiot 8 semaines,40,0,LOW,8,46,informational,TOFU,Développement & Étapes,1.04
+drontal chiot comprimé,40,0.59,HIGH,100,46,informational,TOFU,Divers,1.04
+que mettre dans un kong pour chiot,30,0.75,0.98,0,44,commercial,MOFU,Cage & Enrichissement,1.02
+apprendre la propreté à un chiot en appartement,40,0.84,MEDIUM,40,48,informational,TOFU,Propreté Chiot,1.0
+apprendre propreté chiot appartement,40,0.84,MEDIUM,40,48,informational,TOFU,Propreté Chiot,1.0
+teckel kaninchen poil dur chocolat,40,0,LOW,0,48,informational,TOFU,Race Teckel,1.0
+vermifuge chiot pipette,40,0.35,HIGH,100,48,informational,TOFU,Santé & Vaccinations,1.0
+acheter vermifuge chien,30,0.76,HIGH,100,48,commercial,MOFU,Santé & Vaccinations,0.94
+croquettes petit chien sans céréales,40,1.9,HIGH,100,51,informational,TOFU,Alimentation Chiot,0.94
+noeud papillon chien maxi zoo,40,0.49,1,0,51,informational,TOFU,Race Papillon,0.94
+meilleur vermifuge chiot,30,0.25,HIGH,100,49,commercial,BOFU,Santé & Vaccinations,0.92
+apprendre la propreté à un chiot quand on travaille,30,0.98,0.41,0,41,informational,MOFU,Propreté Chiot,0.88
+milprazikan chiot,30,0.12,HIGH,100,44,informational,TOFU,Divers,0.82
+premier vermifuge chiot,30,0,MEDIUM,35,45,informational,TOFU,Santé & Vaccinations,0.8
+rappel chiot 3 mois,30,0.52,LOW,32,45,informational,TOFU,Éducation & Obéissance,0.8
+vermifuge dolthene chiot,30,0.38,HIGH,70,45,informational,TOFU,Santé & Vaccinations,0.8
+bien éduquer son chiot,30,1.11,0.86,0,48,informational,TOFU,Éducation & Obéissance,0.75
+chiot appartement,30,0.75,0.29,0,49,informational,TOFU,Chiot en Appartement,0.73
+chiot en appartement,30,0.75,0.29,0,49,informational,TOFU,Chiot en Appartement,0.73
+loulou papillon chien,30,0,LOW,0,51,informational,TOFU,Race Papillon,0.71
+2eme vaccin chiot,30,0,LOW,14,52,informational,TOFU,Santé & Vaccinations,0.69
+comment bien éduquer son chiot,30,0.81,0.8,0,53,informational,MOFU,Éducation & Obéissance,0.68
+chien croisé papillon teckel,10,0,,0,48,informational,TOFU,Croisés Teckel/Papillon,0.25
+chien papillon teckel,0,0,,0,,informational,TOFU,Croisés Teckel/Papillon,0.0

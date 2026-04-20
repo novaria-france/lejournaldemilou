@@ -1,0 +1,44 @@
+---
+import { Image } from 'astro:assets';
+import { CATEGORY_LABELS } from '~/config/site';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  article: CollectionEntry<'articles'>;
+}
+const { article } = Astro.props;
+const data = article.data;
+const href = `/guides/${article.id.replace(/\.(md|mdx)$/, '')}`;
+const dateFormatter = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<article class="grid gap-8 md:grid-cols-5 items-center">
+  <a href={href} class="md:col-span-3 block overflow-hidden rounded-[var(--radius-lg)] bg-[var(--color-cream-soft)] no-underline group">
+    {data.heroImage ? (
+      <Image
+        src={data.heroImage}
+        alt={data.heroImageAlt}
+        widths={[600, 900, 1200, 1600]}
+        sizes="(max-width: 768px) 100vw, 720px"
+        class="w-full aspect-[4/3] md:aspect-[5/4] object-cover group-hover:scale-[1.015] transition-transform duration-700"
+      />
+    ) : data.heroImageUrl ? (
+      <img src={data.heroImageUrl} alt={data.heroImageAlt} class="w-full aspect-[4/3] md:aspect-[5/4] object-cover group-hover:scale-[1.015] transition-transform duration-700" />
+    ) : (
+      <div class="w-full aspect-[4/3] md:aspect-[5/4] bg-gradient-to-br from-[var(--color-terracotta)]/30 via-[var(--color-cream-soft)] to-[var(--color-paw)]/20"></div>
+    )}
+  </a>
+  <div class="md:col-span-2">
+    <p class="text-xs uppercase tracking-[0.25em] text-[var(--color-terracotta)] mb-4">
+      À la une · {CATEGORY_LABELS[data.category] ?? data.category}
+    </p>
+    <h2 class="text-4xl md:text-5xl leading-[1.05] mb-5">
+      <a href={href} class="no-underline text-[var(--color-ink)] hover:text-[var(--color-terracotta)] transition-colors">
+        {data.title}
+      </a>
+    </h2>
+    <p class="text-[var(--color-muted)] text-lg leading-relaxed mb-5">{data.description}</p>
+    <p class="text-sm text-[var(--color-muted)]">
+      Par {data.author === 'milou' ? 'Milou' : 'Julien'} · <time datetime={data.publishedAt.toISOString()}>{dateFormatter.format(data.publishedAt)}</time>
+    </p>
+  </div>
+</article>

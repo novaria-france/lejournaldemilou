@@ -1,0 +1,55 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import Newsletter from '~/components/Newsletter.astro';
+import PawDivider from '~/components/PawDivider.astro';
+---
+<BaseLayout
+  title="Le Courrier de Milou — la newsletter"
+  description="1 email par semaine. 1 guide pratique + 1 histoire du journal de Milou. Zéro spam, désabonnement en un clic."
+>
+  <section class="container-wide pt-12 md:pt-16 pb-10">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'Newsletter' }]} />
+    <div class="max-w-3xl">
+      <p class="text-xs uppercase tracking-[0.28em] text-[var(--color-terracotta)] mb-4">Le Courrier de Milou</p>
+      <h1 class="text-5xl md:text-6xl leading-[1.05] mb-6">Une lettre par semaine. Pas une de plus.</h1>
+      <p class="text-xl text-[var(--color-muted)] leading-relaxed mb-8">
+        Le dimanche soir, je vous envoie <strong>un guide pratique</strong> (ce que Milou m'a appris cette semaine) et <strong>une entrée de son journal</strong>. C'est tout. Pas de promo, pas de tracking agressif, pas de spam.
+      </p>
+    </div>
+  </section>
+
+  <section class="container-wide pb-10">
+    <div class="max-w-3xl">
+      <Newsletter />
+    </div>
+  </section>
+
+  <section class="container-wide pt-10 pb-20">
+    <div class="container-prose">
+      <div class="prose-milou">
+        <h2>Ce que vous recevrez concrètement</h2>
+        <ul>
+          <li><strong>Dimanche, 19h.</strong> Une seule newsletter par semaine, écrite à la main.</li>
+          <li><strong>Un guide pratique</strong> court (5-7 min de lecture) : propreté, cage, socialisation, alimentation, santé, accessoires testés.</li>
+          <li><strong>Une entrée du journal</strong> signée Milou — pour sourire, pour ralentir.</li>
+          <li>Occasionnellement : un produit qu'on utilise vraiment (mention "partenaire" si lien d'affiliation).</li>
+        </ul>
+
+        <h2>Ce que vous ne recevrez pas</h2>
+        <ul>
+          <li>De mails quotidiens.</li>
+          <li>De "dernière chance !!!" à minuit.</li>
+          <li>De partage de votre email à qui que ce soit.</li>
+        </ul>
+
+        <h2>Vos données</h2>
+        <p>
+          Votre email est stocké chez Klaviyo (serveurs aux États-Unis, clauses contractuelles types GDPR). Vous pouvez vous désabonner à tout moment (lien présent dans chaque email), ou demander la suppression complète de vos données en écrivant à info@novaria-france.fr. Détails : <a href="/confidentialite">politique de confidentialité</a>.
+        </p>
+      </div>
+
+      <PawDivider />
+    </div>
+  </section>
+</BaseLayout>

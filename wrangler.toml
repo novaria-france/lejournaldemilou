@@ -1,0 +1,14 @@
+# Cloudflare Pages configuration stub.
+# Cloudflare Pages auto-detects the Astro build when connected via Git,
+# so this file is optional. Keep it for reference / future Workers bindings.
+
+name = "lejournaldemilou"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+# [vars]
+# PUBLIC_SITE_ENV = "production"
+
+# [[kv_namespaces]]
+# binding = "KV"
+# id = ""

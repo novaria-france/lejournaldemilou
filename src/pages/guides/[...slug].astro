@@ -1,0 +1,171 @@
+---
+import { getCollection, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import TableOfContents from '~/components/TableOfContents.astro';
+import VetDisclaimer from '~/components/VetDisclaimer.astro';
+import Newsletter from '~/components/Newsletter.astro';
+import PawDivider from '~/components/PawDivider.astro';
+import AffiliateLink from '~/components/AffiliateLink.astro';
+import { CATEGORY_LABELS, SITE } from '~/config/site';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles', ({ data }) => !data.draft);
+  return articles.map((a) => ({
+    params: { slug: a.id.replace(/\.(md|mdx)$/, '') },
+    props: { article: a },
+  }));
+}
+
+const { article } = Astro.props;
+const { Content, headings } = await render(article);
+const data = article.data;
+const url = new URL(Astro.url.pathname, SITE.url).toString();
+const dateFmt = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+
+const authorName = data.author === 'milou' ? 'Milou' : SITE.author.name;
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: data.title,
+  description: data.description,
+  image: data.heroImage?.src ?? data.heroImageUrl ?? `${SITE.url}${SITE.defaultOgImage}`,
+  datePublished: data.publishedAt.toISOString(),
+  dateModified: (data.updatedAt ?? data.publishedAt).toISOString(),
+  author: {
+    '@type': 'Person',
+    name: authorName,
+    url: `${SITE.url}/a-propos`,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.org.legalName,
+    url: SITE.url,
+  },
+  mainEntityOfPage: url,
+  inLanguage: SITE.locale,
+  articleSection: CATEGORY_LABELS[data.category] ?? data.category,
+  keywords: data.keywords.join(', '),
+};
+
+const faqSchema = data.faqs && data.faqs.length > 0 ? {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: data.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+} : null;
+
+const schemas = faqSchema ? [articleSchema, faqSchema] : [articleSchema];
+---
+<BaseLayout
+  title={data.title}
+  description={data.description}
+  ogType="article"
+  publishedTime={data.publishedAt.toISOString()}
+  modifiedTime={data.updatedAt?.toISOString()}
+  articleAuthor={authorName}
+  articleSection={CATEGORY_LABELS[data.category] ?? data.category}
+  keywords={data.keywords}
+  jsonLd={schemas}
+>
+  <article class="container-wide pt-10 md:pt-16 pb-16">
+    <Breadcrumbs
+      items={[
+        { label: 'Accueil', href: '/' },
+        { label: 'Guides', href: '/guides' },
+        { label: data.title },
+      ]}
+    />
+
+    <!-- Article header -->
+    <header class="max-w-3xl mb-10">
+      <p class="text-xs uppercase tracking-[0.25em] text-[var(--color-terracotta)] mb-4">
+        {CATEGORY_LABELS[data.category] ?? data.category}
+      </p>
+      <h1 class="text-4xl md:text-6xl leading-[1.05] mb-5">{data.title}</h1>
+      <p class="text-xl text-[var(--color-muted)] leading-relaxed mb-6">{data.description}</p>
+      <p class="text-sm text-[var(--color-muted)]">
+        Par <a href="/a-propos" class="text-[var(--color-ink)] no-underline hover:text-[var(--color-terracotta)]">{authorName}</a>
+        · <time datetime={data.publishedAt.toISOString()}>Publié le {dateFmt.format(data.publishedAt)}</time>
+        {data.updatedAt && <> · Mis à jour le {dateFmt.format(data.updatedAt)}</>}
+      </p>
+    </header>
+
+    {data.heroImage && (
+      <figure class="mb-12 rounded-[var(--radius-lg)] overflow-hidden">
+        <Image
+          src={data.heroImage}
+          alt={data.heroImageAlt}
+          widths={[600, 900, 1200, 1600]}
+          sizes="(max-width: 1200px) 100vw, 1200px"
+          class="w-full aspect-[16/9] object-cover"
+        />
+      </figure>
+    )}
+
+    <div class="grid gap-10 lg:grid-cols-[72ch_1fr] lg:gap-16">
+      <!-- Article body -->
+      <div>
+        {data.vetDisclaimer && <VetDisclaimer />}
+
+        <div class="prose-milou">
+          <Content components={{ AffiliateLink, VetDisclaimer }} />
+        </div>
+
+        {/* FAQ block */}
+        {data.faqs && data.faqs.length > 0 && (
+          <section class="mt-14 border-t border-[var(--color-line)] pt-10">
+            <h2 class="text-3xl mb-6">Questions fréquentes</h2>
+            <div class="space-y-3">
+              {data.faqs.map((f) => (
+                <details class="group rounded-[var(--radius-md)] border border-[var(--color-line)] bg-white p-5">
+                  <summary class="cursor-pointer font-[var(--font-display)] text-lg text-[var(--color-ink)] list-none flex justify-between items-start gap-4">
+                    <span>{f.question}</span>
+                    <span class="shrink-0 text-[var(--color-terracotta)] group-open:rotate-45 transition-transform text-2xl leading-none">+</span>
+                  </summary>
+                  <div class="mt-3 text-[var(--color-muted)] leading-relaxed">{f.answer}</div>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Affiliate block (optional) */}
+        {data.affiliateProducts && data.affiliateProducts.length > 0 && (
+          <section class="mt-14 border-t border-[var(--color-line)] pt-10">
+            <h2 class="text-3xl mb-2">Ce qu'on utilise pour Milou</h2>
+            <p class="text-sm text-[var(--color-muted)] mb-6">
+              Liens d'affiliation. Nous recevons une petite commission si vous achetez, sans surcoût pour vous. <a href="/transparence" class="underline">En savoir plus</a>.
+            </p>
+            <div class="grid gap-4 md:grid-cols-2">
+              {data.affiliateProducts.map((p) => (
+                <AffiliateLink variant="card" href={p.url} label={p.title} note={p.note} />
+              ))}
+            </div>
+          </section>
+        )}
+
+        <PawDivider />
+      </div>
+
+      <!-- Sidebar (TOC) -->
+      <aside class="hidden lg:block">
+        <div class="sticky top-28">
+          <TableOfContents headings={headings} />
+        </div>
+      </aside>
+    </div>
+
+    <div class="max-w-3xl mt-12">
+      <Newsletter
+        title="Un guide par semaine, directement dans votre boîte."
+        subtitle="Le Courrier de Milou — 1 guide pratique, 1 extrait du journal. Zéro spam."
+      />
+    </div>
+  </article>
+</BaseLayout>

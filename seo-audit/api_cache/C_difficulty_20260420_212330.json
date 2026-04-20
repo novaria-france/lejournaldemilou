@@ -1,0 +1,4126 @@
+{
+  "version": "0.1.20260420",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "1.1477 sec.",
+  "cost": 0.078,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "04210023-1488-0392-0000-4b6b85c1ca8d",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "1.1004 sec.",
+      "cost": 0.078,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "dataforseo_labs",
+        "google",
+        "bulk_keyword_difficulty",
+        "live"
+      ],
+      "data": {
+        "api": "dataforseo_labs",
+        "function": "bulk_keyword_difficulty",
+        "se_type": "google",
+        "keywords": [
+          "1er vaccin chiot",
+          "2eme vaccin chiot",
+          "a quel age sevrer un chiot",
+          "a quel age un chiot est il sevré",
+          "a quel age un chiot est sevré",
+          "a quel age vermifuger un chiot",
+          "acheter vermifuge chien",
+          "acheter vermifuge pour chien",
+          "adopter teckel",
+          "adopter un teckel",
+          "adoption teckel",
+          "adoption teckel seconde chance",
+          "age pour vermifuger un chiot",
+          "age propreté chiot",
+          "age sevrage chiot",
+          "age vaccination chiot",
+          "age vermifuge chiot",
+          "aliment pour chien sans cereales",
+          "alimentation chihuahua chiot",
+          "alimentation chiot",
+          "alimentation chiot 1 mois",
+          "alimentation chiot 2 mois",
+          "alimentation chiot 3 mois",
+          "alimentation chiot 3 semaines",
+          "alimentation chiot 4 mois",
+          "alimentation chiot 5 mois",
+          "alimentation chiot border collie 3 mois",
+          "alimentation chiot chihuahua",
+          "alimentation chiot de 2 mois",
+          "alimentation chiot stérilisé",
+          "alimentation du chiot",
+          "alimentation du chiot chihuahua",
+          "alimentation pour chiot",
+          "alimentation pour chiot de 2 mois",
+          "alimentation pour un chiot",
+          "alimentation sans cereales chien",
+          "anti puce et vermifuge chien",
+          "anti puce vermifuge chien",
+          "apprendre au chiot la propreté",
+          "apprendre la propreté au chiot",
+          "apprendre la propreté chiot",
+          "apprendre la propreté à son chiot",
+          "apprendre la propreté à un chiot",
+          "apprendre la propreté à un chiot en appartement",
+          "apprendre la propreté à un chiot quand on travaille",
+          "apprendre le rappel à son chien",
+          "apprendre le rappel à son chiot",
+          "apprendre propreté chiot",
+          "apprendre propreté chiot appartement",
+          "apprendre à un chiot la propreté",
+          "apprentissage chiot propreté",
+          "apprentissage de la propreté chiot",
+          "apprentissage de la propreté pour un chiot",
+          "apprentissage propreté chiot",
+          "arbre à papillon toxique chien",
+          "bebe teckel nain",
+          "bien éduquer son chiot",
+          "cage a chiot",
+          "cage chiot",
+          "cage chiot maison",
+          "cage chiot nuit",
+          "cage chiot propreté",
+          "cage d éducation chiot",
+          "cage d'éducation chiot",
+          "cage de transport chiot",
+          "cage de transport pour chiot",
+          "cage education chiot",
+          "cage pour chiot",
+          "cage pour chiot interieur",
+          "cage pour chiot la nuit",
+          "cage éducation chiot",
+          "calendrier vaccination chiot",
+          "caractere chien papillon",
+          "caractère du teckel nain",
+          "caractère teckel",
+          "caractère teckel nain",
+          "chien chihuahua papillon",
+          "chien croise papillon",
+          "chien croisé papillon",
+          "chien croisé papillon teckel",
+          "chien de race papillon",
+          "chien epagneul nain papillon à vendre petit prix non lof",
+          "chien epagneul papillon",
+          "chien le papillon",
+          "chien loulou papillon",
+          "chien noeud papillon",
+          "chien oreille papillon",
+          "chien papillon",
+          "chien papillon : caractère",
+          "chien papillon blanc",
+          "chien papillon caractère",
+          "chien papillon chihuahua",
+          "chien papillon chiot",
+          "chien papillon croise",
+          "chien papillon croise spitz",
+          "chien papillon croisé",
+          "chien papillon croisé border collie",
+          "chien papillon croisé chihuahua",
+          "chien papillon croisé epagneul",
+          "chien papillon croisé epagneul noir",
+          "chien papillon croisé jack russel",
+          "chien papillon croisé noir",
+          "chien papillon croisé pinscher",
+          "chien papillon croisé spitz",
+          "chien papillon croisé teckel",
+          "chien papillon croisé yorkshire",
+          "chien papillon elevage",
+          "chien papillon epagneul",
+          "chien papillon marron",
+          "chien papillon nain",
+          "chien papillon noir",
+          "chien papillon noir et blanc",
+          "chien papillon noir et feu",
+          "chien papillon noir prix",
+          "chien papillon photo",
+          "chien papillon photos",
+          "chien papillon poil court",
+          "chien papillon poil ras",
+          "chien papillon prix",
+          "chien papillon prix élevage",
+          "chien papillon roux",
+          "chien papillon taille",
+          "chien papillon teckel",
+          "chien papillon à vendre",
+          "chien papillon élevage",
+          "chien pleure la nuit",
+          "chien race papillon",
+          "chien race papillon noir",
+          "chien teckel",
+          "chien teckel nain",
+          "chien épagneul nain papillon à vendre petit prix non lof",
+          "chien épagneul papillon",
+          "chiens teckel",
+          "chiot 1 mois alimentation",
+          "chiot 2 mois alimentation",
+          "chiot 2 mois propreté",
+          "chiot 3 mois propreté",
+          "chiot 4 mois propreté",
+          "chiot 8 semaines",
+          "chiot alimentation",
+          "chiot appartement",
+          "chiot apprendre la propreté",
+          "chiot apprentissage de la propreté",
+          "chiot cage",
+          "chiot cage nuit",
+          "chiot chien papillon prix",
+          "chiot chihuahua alimentation",
+          "chiot de 2 mois alimentation",
+          "chiot education propreté",
+          "chiot en appartement",
+          "chiot et propreté",
+          "chiot et vermifuge",
+          "chiot nuit pleure",
+          "chiot pleure la nuit",
+          "chiot pleure la nuit que faire",
+          "chiot pleure nuit",
+          "chiot propreté",
+          "chiot propreté age",
+          "chiot propreté nuit",
+          "chiot propreté âge",
+          "chiot qui pleure la nuit",
+          "chiot qui pleure la nuit dans sa cage",
+          "chiot qui pleure la nuit que faire",
+          "chiot sevrage",
+          "chiot sevrage quel age",
+          "chiot sevré",
+          "chiot socialisation",
+          "chiot teckel",
+          "chiot teckel nain",
+          "chiot teckel nain poil long",
+          "chiot teckel nain poil long à donner",
+          "chiot vermifuge",
+          "chiot vermifuge quel age",
+          "chiots teckel",
+          "chiots teckel nain",
+          "collier chien noeud papillon",
+          "collier noeud papillon chien",
+          "collier noeud papillon pour chien",
+          "collier nœud papillon chien",
+          "collier pour chien noeud papillon",
+          "combien de croquettes par jour pour un chiot",
+          "combien de temps laisser pleurer un chiot",
+          "combien de temps pour sevrer un chiot",
+          "combien de temps un chiot pleure la nuit",
+          "comment apprendre a un chiot la propreté",
+          "comment apprendre la propreté à un chiot",
+          "comment apprendre la propreté à un chiot de 2 mois",
+          "comment apprendre la propreté à un chiot de 3 mois",
+          "comment apprendre propreté chiot",
+          "comment bien éduquer son chiot",
+          "comment bien éduquer un chiot",
+          "comment éduquer chiot",
+          "comment éduquer son chiot",
+          "comment éduquer un chiot",
+          "comment éduquer un chiot de 2 mois",
+          "comment éduquer un chiot de 3 mois",
+          "comment éduquer un chiot pour la propreté",
+          "comment éduquer un chiot à la propreté",
+          "comparatif croquettes chiot",
+          "croisé papillon chien",
+          "croquette avec ou sans cereale chien",
+          "croquette chien poisson sans cereales",
+          "croquette chien sans céréales pas cher",
+          "croquette chien sterilise sans cereale",
+          "croquette hypoallergenique chien sans céréales",
+          "croquette hypoallergénique chien sans céréales",
+          "croquette sans cereale chien",
+          "croquette sans cereale pour chien",
+          "croquette sans cereales chien",
+          "croquette sans céréales chien pas cher",
+          "croquettes bab'in chiot",
+          "croquettes carnilove chiot",
+          "croquettes chien sterilise sans cereales",
+          "croquettes chien stérilisé sans céréales",
+          "croquettes chihuahua chiot",
+          "croquettes chiot",
+          "croquettes chiot beagle",
+          "croquettes chiot berger allemand",
+          "croquettes chiot berger australien",
+          "croquettes chiot border collie",
+          "croquettes chiot bouledogue français",
+          "croquettes chiot boxer",
+          "croquettes chiot carrefour",
+          "croquettes chiot chihuahua",
+          "croquettes chiot digestion sensible",
+          "croquettes chiot friskies",
+          "croquettes chiot gamm vert",
+          "croquettes chiot golden retriever",
+          "croquettes chiot grande taille",
+          "croquettes chiot husky",
+          "croquettes chiot jusqu à quel age",
+          "croquettes chiot jusqu'à quel age",
+          "croquettes chiot jusqu'à quel âge",
+          "croquettes chiot leclerc",
+          "croquettes chiot malinois",
+          "croquettes chiot orijen",
+          "croquettes chiot pas cher",
+          "croquettes chiot premium",
+          "croquettes chiot sans cereales",
+          "croquettes chiot sans céréales",
+          "croquettes chiot staffie",
+          "croquettes chiot stérilisé",
+          "croquettes chiot super u",
+          "croquettes edgard cooper chiot",
+          "croquettes franklin chiot",
+          "croquettes friskies chiot",
+          "croquettes hypoallergéniques chiot",
+          "croquettes orijen chiot",
+          "croquettes ownat chiot",
+          "croquettes petit chien sans céréales",
+          "croquettes pour chien sans céréales",
+          "croquettes pour chien stérilisé sans céréales",
+          "croquettes pour chiens sans cereales",
+          "croquettes pour chiot",
+          "croquettes pour chiot berger allemand",
+          "croquettes pour chiot berger australien",
+          "croquettes pour chiot bouledogue français",
+          "croquettes pour chiot golden retriever",
+          "croquettes pour chiot labrador",
+          "croquettes pour chiot pas cher",
+          "croquettes pour chiot sans cereales",
+          "croquettes pour chiot sans céréales",
+          "croquettes premium chiot",
+          "croquettes pure family chiot",
+          "croquettes sans cereales chiens",
+          "croquettes sans céréales chien pas cher",
+          "croquettes sans céréales chien stérilisé",
+          "croquettes sans céréales chiot",
+          "croquettes sans céréales pour chien",
+          "croquettes sans céréales pour chiot",
+          "dolthene chiot",
+          "dolthene pour chiot",
+          "dose croquettes chiot",
+          "dose de croquettes pour chiot",
+          "dressage chien rappel",
+          "dresser un chien au rappel",
+          "dronstop",
+          "dronstop chaton",
+          "dronstop chiot",
+          "dronstop chiot pharmacie",
+          "dronstop chiot prix",
+          "dronstop chiot vermifuge",
+          "dronstop vermifuge",
+          "dronstop vermifuge chiot",
+          "drontal chiot",
+          "drontal chiot comprimé",
+          "drontal chiot liquide",
+          "drontal pour chiot",
+          "drontal vermifuge chiot",
+          "duree sevrage chiot",
+          "education propreté chiot",
+          "eduquer chiot propreté",
+          "elevage chien papillon",
+          "elevage de papillon chien",
+          "elevage de teckel nain",
+          "elevage papillon chien",
+          "elevage teckel",
+          "elevage teckel nain",
+          "elevage teckel nain bretagne",
+          "elevage teckel nain haut de france",
+          "elevage teckel nain normandie",
+          "elevage teckel nain paca",
+          "elevage teckel nain poil long",
+          "elevage teckel nain poil ras",
+          "elevage teckel poil dur nain",
+          "elevage teckel poil long",
+          "elevage teckel poils longs",
+          "eleveur de chien papillon",
+          "esprit dog propreté chiot",
+          "faut il laisser pleurer un chiot la nuit",
+          "femelle teckel à donner",
+          "franklin croquettes chiot",
+          "jouet chiot kong",
+          "jouet kong chiot",
+          "jouet kong pour chiot",
+          "jouets kong chiot",
+          "jouets kong pour chiot",
+          "kong pour chiot",
+          "la propreté chez le chiot",
+          "le chien papillon",
+          "le papillon chien",
+          "loulou papillon chien",
+          "manteau pour teckel nain",
+          "manteau teckel nain",
+          "marque de croquettes pour chien sans céréales",
+          "meilleur alimentation chiot",
+          "meilleur croquette sans cereales pour chien",
+          "meilleur croquettes chiot",
+          "meilleur croquettes pour chiot",
+          "meilleur vermifuge chiot",
+          "meilleur vermifuge pour chiot",
+          "meilleure alimentation chiot",
+          "meilleure croquette chien sans cereales",
+          "meilleures croquettes chien sans céréales",
+          "meilleures croquettes chien sans glucides",
+          "meilleures croquettes chiot",
+          "meilleures croquettes chiot grande taille",
+          "meilleures croquettes chiot sans cereales",
+          "meilleures croquettes pour chiot",
+          "meilleurs croquettes pour chiot",
+          "milbactor chiot",
+          "milbemax chiot",
+          "milbemax tab chiot",
+          "milbemax vermifuge chiot",
+          "milbemaxtab chiot",
+          "milbetel chiot",
+          "milprazikan chiot",
+          "milpro chiot",
+          "mini teckel nain",
+          "mon chien pleure la nuit",
+          "mon chiot ne mange pas ses croquettes",
+          "mon chiot pleure dans sa cage la nuit",
+          "mon chiot pleure la nuit",
+          "mon chiot pleure la nuit que faire",
+          "mon chiot pleure tout le temps",
+          "noeud papillon chien",
+          "noeud papillon chien mariage",
+          "noeud papillon chien maxi zoo",
+          "noeud papillon chien noel",
+          "noeud papillon chien noël",
+          "noeud papillon pour chien",
+          "noeud papillon pour chien gifi",
+          "noeuds papillon chien",
+          "noeuds papillon pour chien",
+          "nourriture pour chien sans cereales",
+          "nourriture pour chien sans céréales",
+          "nœud papillon chien",
+          "nœud papillon chien maxi zoo",
+          "nœud papillon chien noël",
+          "nœud papillon pour chien",
+          "ownat croquettes chiot",
+          "panacur chiot",
+          "papillon chien",
+          "papillon chien noir",
+          "papillon chien photo",
+          "papillon chien prix",
+          "papillon phalène chien",
+          "papillon race chien",
+          "papillon race de chien",
+          "peluche teckel",
+          "peluches teckel",
+          "pendant combien de temps un chiot pleure la nuit",
+          "periode socialisation chiot",
+          "petit chien papillon",
+          "photo chien papillon",
+          "photo chien race papillon",
+          "photos chien papillon",
+          "pleur de chiot",
+          "poids teckel nain",
+          "premier vaccin chiot",
+          "premier vermifuge chiot",
+          "primo vaccin chiot",
+          "prix chien papillon",
+          "prix d un chien papillon",
+          "prix d un teckel",
+          "prix d'un chien papillon",
+          "prix d'un teckel",
+          "prix d'un teckel nain",
+          "prix du vermifuge pour chiot",
+          "prix teckel",
+          "prix teckel nain",
+          "prix teckel nain arlequin",
+          "prix teckel nain poil long",
+          "prix vaccination chiot et puce",
+          "prix vermifuge chiot",
+          "propreté chez le chiot",
+          "propreté chez un chiot",
+          "propreté chiot",
+          "propreté chiot 2 mois",
+          "propreté chiot 3 mois",
+          "propreté chiot 4 mois",
+          "propreté chiot age",
+          "propreté chiot cage",
+          "propreté chiot combien de temps",
+          "propreté chiot la nuit",
+          "propreté chiot nuit",
+          "propreté chiot âge",
+          "propreté d'un chiot",
+          "propreté du chiot",
+          "propreté du chiot la nuit",
+          "propreté du chiot quel age",
+          "protocole vaccination chiot",
+          "pyjama teckel",
+          "pyjamas teckel",
+          "quantite de croquettes chiot",
+          "quantité croquettes chiot",
+          "quantité croquettes chiot 2 mois",
+          "quantité de croquettes pour chiot",
+          "quantité de croquettes pour un chiot",
+          "quantité nourriture chiot teckel",
+          "quantités de croquettes pour un chiot",
+          "que faire quand mon chiot pleure la nuit",
+          "que faire quand un chiot pleure la nuit",
+          "que mettre dans un kong pour chiot",
+          "quel croquettes pour chiot",
+          "quel quantité de croquettes pour un chiot",
+          "quelle croquettes pour chiot",
+          "quelle croquettes pour un chiot",
+          "quelle quantité de croquettes pour un chiot",
+          "quelle quantité de croquettes pour un chiot de 2 mois",
+          "quelle quantité de croquettes pour un chiot de 3 mois",
+          "quelle quantité de croquettes pour un chiot de 4 mois",
+          "quelles croquettes pour chiot",
+          "quelles croquettes pour un chiot",
+          "quoi mettre dans un kong pour chiot",
+          "race chien papillon",
+          "race de chien papillon",
+          "race papillon chien",
+          "rappel chien de chasse",
+          "rappel chiot",
+          "rappel chiot 3 mois",
+          "rappel du chien dressage",
+          "ration croquettes chiot",
+          "recette kong chiot",
+          "refuge spa teckel nain teckel à adopter spa",
+          "remplir un kong pour chiot",
+          "sevrage chien",
+          "sevrage chien age",
+          "sevrage chiot",
+          "sevrage chiot 1 mois",
+          "sevrage chiot 2 mois",
+          "sevrage chiot age",
+          "sevrage chiot combien de temps",
+          "sevrage chiot duree",
+          "sevrage d un chiot",
+          "sevrage des chiots",
+          "sevrage des chiots a quel age",
+          "sevrage du chiot",
+          "sevrer un chiot",
+          "sociabilisation du chiot",
+          "socialisation chiot",
+          "socialisation du chiot",
+          "socialiser un chiot",
+          "sos teckel à adopter",
+          "tableau alimentation chiot",
+          "tapis de propreté pour chiot",
+          "tapis propreté chiot",
+          "tapis propreté pour chiot",
+          "teckel",
+          "teckel #chien",
+          "teckel : caractère",
+          "teckel a poils dur",
+          "teckel a poils durs",
+          "teckel a poils durs nain",
+          "teckel a poils longs",
+          "teckel adopter",
+          "teckel adoption",
+          "teckel arlequin",
+          "teckel arlequin nain",
+          "teckel arlequin poil long",
+          "teckel arlequin poils longs",
+          "teckel bleu",
+          "teckel caractère",
+          "teckel chien",
+          "teckel chiot",
+          "teckel chocolat poil dur",
+          "teckel croisé papillon",
+          "teckel elevage",
+          "teckel kaninchen",
+          "teckel kaninchen poil dur chocolat",
+          "teckel long poil",
+          "teckel merle",
+          "teckel nain",
+          "teckel nain a poils durs",
+          "teckel nain adoption",
+          "teckel nain adulte",
+          "teckel nain arlequin",
+          "teckel nain arlequin bleu",
+          "teckel nain arlequin poil long",
+          "teckel nain arlequin prix",
+          "teckel nain arlequin à vendre",
+          "teckel nain bebe",
+          "teckel nain beige",
+          "teckel nain caractère",
+          "teckel nain chiot",
+          "teckel nain chocolat",
+          "teckel nain creme",
+          "teckel nain elevage",
+          "teckel nain marron",
+          "teckel nain merle",
+          "teckel nain noir et feu",
+          "teckel nain poids",
+          "teckel nain poil court",
+          "teckel nain poil dur",
+          "teckel nain poil long",
+          "teckel nain poil long arlequin",
+          "teckel nain poil long beige",
+          "teckel nain poil long creme",
+          "teckel nain poil long crème",
+          "teckel nain poil long merle",
+          "teckel nain poil long prix",
+          "teckel nain poil long à vendre",
+          "teckel nain poil ras",
+          "teckel nain poil ras arlequin",
+          "teckel nain poil ras à vendre",
+          "teckel nain poils longs",
+          "teckel nain poils ras",
+          "teckel nain prix",
+          "teckel nain taille",
+          "teckel nain teckel à adopter spa",
+          "teckel nain à donner",
+          "teckel nain à poil dur",
+          "teckel nain à poil long",
+          "teckel nain à poil ras",
+          "teckel nain à poils durs",
+          "teckel nain à poils longs",
+          "teckel nain à vendre",
+          "teckel nain élevage",
+          "teckel papillon",
+          "teckel peluche",
+          "teckel poil court",
+          "teckel poil dur",
+          "teckel poil dur nain",
+          "teckel poil dur nain à vendre",
+          "teckel poil durs",
+          "teckel poil long",
+          "teckel poil long arlequin",
+          "teckel poil long beige",
+          "teckel poil long elevage",
+          "teckel poil long nain",
+          "teckel poil long élevage",
+          "teckel poil ras",
+          "teckel poils court",
+          "teckel poils dur",
+          "teckel poils durs",
+          "teckel poils durs nain",
+          "teckel poils long",
+          "teckel poils longs",
+          "teckel poils longs arlequin",
+          "teckel poils longs nain",
+          "teckel poils ras",
+          "teckel prix",
+          "teckel à adopter",
+          "teckel à adopter spa",
+          "teckel à poil court",
+          "teckel à poil dur",
+          "teckel à poil dur nain",
+          "teckel à poil long",
+          "teckel à poil ras",
+          "teckel à poil ras nain",
+          "teckel à poils dur",
+          "teckel à poils durs",
+          "teckel à poils durs nain",
+          "teckel à poils longs",
+          "teckel à poils ras",
+          "teckel élevage",
+          "temps de sevrage chiot",
+          "temps sevrage chiot",
+          "top 10 des croquettes pour chiot",
+          "top 10 des meilleures croquettes pour chiot",
+          "un chien papillon",
+          "vaccin chiots",
+          "vaccin pour chiot",
+          "vaccin pour un chiot",
+          "vaccination chiot 2 mois",
+          "vaccination chiot calendrier",
+          "vaccination chiot obligatoire",
+          "vaccination chiot prix",
+          "vaccination chiot quel age",
+          "vaccination chiot tarif",
+          "vaccination d'un chiot",
+          "vaccination du chiot",
+          "vermifugation du chiot",
+          "vermifuge chiot",
+          "vermifuge chiot 1 mois",
+          "vermifuge chiot 15 jours",
+          "vermifuge chiot 2 mois",
+          "vermifuge chiot 2 semaines",
+          "vermifuge chiot 3 mois",
+          "vermifuge chiot 4 mois",
+          "vermifuge chiot 5 mois",
+          "vermifuge chiot 6 mois",
+          "vermifuge chiot age",
+          "vermifuge chiot après 6 mois",
+          "vermifuge chiot dronstop",
+          "vermifuge chiot drontal",
+          "vermifuge chiot jusqu à quel age",
+          "vermifuge chiot liquide",
+          "vermifuge chiot milbemax",
+          "vermifuge chiot naturel",
+          "vermifuge chiot pharmacie",
+          "vermifuge chiot pipette",
+          "vermifuge chiot prix",
+          "vermifuge chiot quel age",
+          "vermifuge chiot tous les combien",
+          "vermifuge dolthene chiot",
+          "vermifuge dronstop",
+          "vermifuge dronstop chiot",
+          "vermifuge drontal chiot",
+          "vermifuge et anti puce chien",
+          "vermifuge liquide chiot",
+          "vermifuge milbemax chiot",
+          "vermifuge milpro chiot",
+          "vermifuge naturel chiot",
+          "vermifuge naturel pour chiot",
+          "vermifuge pour chiot",
+          "vermifuge pour chiot 2 mois",
+          "vermifuge pour chiot a quel age",
+          "vermifuge pour chiot de 2 mois",
+          "vermifuge pour chiot en pharmacie",
+          "vermifuge pour chiots 15 jours",
+          "vermifuger les chiots",
+          "vermifuger un chiot",
+          "vermifuger un chiot a quel age",
+          "vermifuges pour chiots",
+          "vermiscan 100mg",
+          "à quel âge un chiot mange des croquettes",
+          "âge propreté chiot",
+          "éducation chiot propreté",
+          "éduquer chiot",
+          "éduquer chiot propreté",
+          "éduquer son chiot",
+          "éduquer son chiot pas à pas mois par mois",
+          "éduquer son chiot pas à pas mois par mois pdf",
+          "éduquer son chiot qui mordille",
+          "éduquer un chiot",
+          "éduquer un chiot à la propreté",
+          "élevage chien papillon",
+          "élevage de teckel nain",
+          "élevage papillon chien",
+          "élevage teckel",
+          "élevage teckel nain",
+          "élevage teckel nain aquitaine",
+          "élevage teckel nain arlequin",
+          "élevage teckel nain bretagne",
+          "élevage teckel nain grand est",
+          "élevage teckel nain haut de france",
+          "élevage teckel nain haut de-france",
+          "élevage teckel nain ile de france",
+          "élevage teckel nain ile de-france",
+          "élevage teckel nain ile-de-france",
+          "élevage teckel nain normandie",
+          "élevage teckel nain occitanie",
+          "élevage teckel nain paca",
+          "élevage teckel nain poil long",
+          "élevage teckel nain poil ras",
+          "élevage teckel nain var",
+          "élevage teckel nain vosges",
+          "élevage teckel poil long",
+          "élevage teckel poils longs"
+        ],
+        "location_code": 2250,
+        "language_code": "fr"
+      },
+      "result": [
+        {
+          "se_type": "google",
+          "location_code": 2250,
+          "language_code": "fr",
+          "total_count": 680,
+          "items_count": 680,
+          "items": [
+            {
+              "se_type": "google",
+              "keyword": "1er vaccin chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "2eme vaccin chiot",
+              "keyword_difficulty": 52
+            },
+            {
+              "se_type": "google",
+              "keyword": "a quel age un chiot est il sevré",
+              "keyword_difficulty": 46
+            },
+            {
+              "se_type": "google",
+              "keyword": "a quel age un chiot est sevré",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "a quel age vermifuger un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "acheter vermifuge chien",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "adopter teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "adopter un teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "adoption teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "adoption teckel seconde chance",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "age propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "age vaccination chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "aliment pour chien sans cereales",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chihuahua chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot 1 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot 3 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot 3 semaines",
+              "keyword_difficulty": 24
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot 4 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot 5 mois",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot border collie 3 mois",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot chihuahua",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot de 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation chiot stérilisé",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation du chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation du chiot chihuahua",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation pour chiot de 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "alimentation sans cereales chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "anti puce et vermifuge chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "anti puce vermifuge chien",
+              "keyword_difficulty": 42
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre au chiot la propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté au chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté à son chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté à un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté à un chiot en appartement",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté à un chiot quand on travaille",
+              "keyword_difficulty": 41
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre le rappel à son chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre le rappel à son chiot",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre propreté chiot appartement",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre à un chiot la propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprentissage chiot propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprentissage de la propreté chiot",
+              "keyword_difficulty": 14
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprentissage propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "arbre à papillon toxique chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "bebe teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "bien éduquer son chiot",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage a chiot",
+              "keyword_difficulty": 9
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage chiot maison",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage chiot nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage chiot propreté",
+              "keyword_difficulty": 23
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage d éducation chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage d'éducation chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage de transport chiot",
+              "keyword_difficulty": 53
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage de transport pour chiot",
+              "keyword_difficulty": 53
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage education chiot",
+              "keyword_difficulty": 13
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage pour chiot interieur",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage pour chiot la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "cage éducation chiot",
+              "keyword_difficulty": 13
+            },
+            {
+              "se_type": "google",
+              "keyword": "calendrier vaccination chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "caractere chien papillon",
+              "keyword_difficulty": 4
+            },
+            {
+              "se_type": "google",
+              "keyword": "caractère teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "caractère teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien chihuahua papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien croise papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien croisé papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien croisé papillon teckel",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien de race papillon",
+              "keyword_difficulty": 7
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien epagneul nain papillon à vendre petit prix non lof",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien epagneul papillon",
+              "keyword_difficulty": 6
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien le papillon",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien loulou papillon",
+              "keyword_difficulty": 51
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien noeud papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien oreille papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon",
+              "keyword_difficulty": 4
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon : caractère",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon blanc",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon caractère",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon chihuahua",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon chiot",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croise",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croise spitz",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé border collie",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé chihuahua",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé epagneul",
+              "keyword_difficulty": 51
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé epagneul noir",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé jack russel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé noir",
+              "keyword_difficulty": 8
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé pinscher",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé spitz",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé teckel",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon croisé yorkshire",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon elevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon epagneul",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon marron",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon nain",
+              "keyword_difficulty": 7
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon noir",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon noir et blanc",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon noir et feu",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon noir prix",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon photo",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon photos",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon poil court",
+              "keyword_difficulty": 7
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon poil ras",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon prix élevage",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon roux",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon taille",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon teckel",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon à vendre",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien papillon élevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien race papillon",
+              "keyword_difficulty": 4
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien race papillon noir",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien épagneul nain papillon à vendre petit prix non lof",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chien épagneul papillon",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiens teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot 1 mois alimentation",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot 2 mois alimentation",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot 2 mois propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot 3 mois propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot 4 mois propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot 8 semaines",
+              "keyword_difficulty": 46
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot alimentation",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot appartement",
+              "keyword_difficulty": 49
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot apprendre la propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot apprentissage de la propreté",
+              "keyword_difficulty": 14
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot cage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot cage nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot chien papillon prix",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot chihuahua alimentation",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot de 2 mois alimentation",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot education propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot en appartement",
+              "keyword_difficulty": 49
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot et propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot et vermifuge",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot pleure la nuit que faire",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot pleure nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot propreté age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot propreté nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot propreté âge",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot qui pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot qui pleure la nuit dans sa cage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot qui pleure la nuit que faire",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot sevrage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot sevré",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot socialisation",
+              "keyword_difficulty": 14
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot teckel nain poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot teckel nain poil long à donner",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot vermifuge",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot vermifuge quel age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiots teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiots teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "collier chien noeud papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "collier noeud papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "collier noeud papillon pour chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "collier nœud papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "collier pour chien noeud papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "combien de croquettes par jour pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "combien de temps laisser pleurer un chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "combien de temps un chiot pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre a un chiot la propreté",
+              "keyword_difficulty": 1
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre la propreté à un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre la propreté à un chiot de 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre la propreté à un chiot de 3 mois",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment bien éduquer son chiot",
+              "keyword_difficulty": 53
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment bien éduquer un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment éduquer chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment éduquer son chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment éduquer un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment éduquer un chiot de 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment éduquer un chiot de 3 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment éduquer un chiot pour la propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment éduquer un chiot à la propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "comparatif croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croisé papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette avec ou sans cereale chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette chien poisson sans cereales",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette chien sans céréales pas cher",
+              "keyword_difficulty": 4
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette chien sterilise sans cereale",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette hypoallergenique chien sans céréales",
+              "keyword_difficulty": 52
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette hypoallergénique chien sans céréales",
+              "keyword_difficulty": 52
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette sans cereale chien",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette sans cereale pour chien",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette sans cereales chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquette sans céréales chien pas cher",
+              "keyword_difficulty": 5
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes bab'in chiot",
+              "keyword_difficulty": 6
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes carnilove chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chien sterilise sans cereales",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chien stérilisé sans céréales",
+              "keyword_difficulty": 4
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chihuahua chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot",
+              "keyword_difficulty": 10
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot beagle",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot berger allemand",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot berger australien",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot border collie",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot bouledogue français",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot boxer",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot carrefour",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot chihuahua",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot digestion sensible",
+              "keyword_difficulty": 1
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot friskies",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot gamm vert",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot golden retriever",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot grande taille",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot husky",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot jusqu à quel age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot jusqu'à quel age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot jusqu'à quel âge",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot leclerc",
+              "keyword_difficulty": 14
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot malinois",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot orijen",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot pas cher",
+              "keyword_difficulty": 9
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot premium",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot sans cereales",
+              "keyword_difficulty": 17
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot sans céréales",
+              "keyword_difficulty": 2
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot staffie",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot stérilisé",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes chiot super u",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes edgard cooper chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes franklin chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes friskies chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes hypoallergéniques chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes orijen chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes ownat chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes petit chien sans céréales",
+              "keyword_difficulty": 51
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chien sans céréales",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chien stérilisé sans céréales",
+              "keyword_difficulty": 1
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiens sans cereales",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot berger allemand",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot berger australien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot bouledogue français",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot golden retriever",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot labrador",
+              "keyword_difficulty": 13
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot pas cher",
+              "keyword_difficulty": 6
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot sans céréales",
+              "keyword_difficulty": 2
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes premium chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pure family chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes sans cereales chiens",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes sans céréales chien pas cher",
+              "keyword_difficulty": 5
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes sans céréales chien stérilisé",
+              "keyword_difficulty": 5
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes sans céréales chiot",
+              "keyword_difficulty": 2
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes sans céréales pour chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes sans céréales pour chiot",
+              "keyword_difficulty": 2
+            },
+            {
+              "se_type": "google",
+              "keyword": "dolthene chiot",
+              "keyword_difficulty": 8
+            },
+            {
+              "se_type": "google",
+              "keyword": "dose croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "dose de croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "dressage chien rappel",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "dresser un chien au rappel",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop chaton",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop chiot pharmacie",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop chiot prix",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop chiot vermifuge",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop vermifuge",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "dronstop vermifuge chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "drontal chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "drontal chiot comprimé",
+              "keyword_difficulty": 46
+            },
+            {
+              "se_type": "google",
+              "keyword": "drontal chiot liquide",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "drontal vermifuge chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "education propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "eduquer chiot propreté",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage de papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage de teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel nain bretagne",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel nain haut de france",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel nain normandie",
+              "keyword_difficulty": 1
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel nain paca",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel nain poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel nain poil ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel poil dur nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "elevage teckel poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "eleveur de chien papillon",
+              "keyword_difficulty": 14
+            },
+            {
+              "se_type": "google",
+              "keyword": "esprit dog propreté chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "faut il laisser pleurer un chiot la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "femelle teckel à donner",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "franklin croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet chiot kong",
+              "keyword_difficulty": 17
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong chiot",
+              "keyword_difficulty": 17
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong pour chiot",
+              "keyword_difficulty": 17
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouets kong chiot",
+              "keyword_difficulty": 17
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouets kong pour chiot",
+              "keyword_difficulty": 17
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong pour chiot",
+              "keyword_difficulty": 19
+            },
+            {
+              "se_type": "google",
+              "keyword": "la propreté chez le chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "le chien papillon",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "le papillon chien",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "loulou papillon chien",
+              "keyword_difficulty": 51
+            },
+            {
+              "se_type": "google",
+              "keyword": "manteau pour teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "manteau teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "marque de croquettes pour chien sans céréales",
+              "keyword_difficulty": 5
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleur alimentation chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleur croquette sans cereales pour chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleur croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleur croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleur vermifuge chiot",
+              "keyword_difficulty": 49
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleur vermifuge pour chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleure croquette chien sans cereales",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleures croquettes chien sans céréales",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleures croquettes chien sans glucides",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleures croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleures croquettes chiot grande taille",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleures croquettes chiot sans cereales",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleures croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleurs croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "milbactor chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "milbemax chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "milbemax tab chiot",
+              "keyword_difficulty": 45
+            },
+            {
+              "se_type": "google",
+              "keyword": "milbemaxtab chiot",
+              "keyword_difficulty": 45
+            },
+            {
+              "se_type": "google",
+              "keyword": "milbetel chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "milprazikan chiot",
+              "keyword_difficulty": 44
+            },
+            {
+              "se_type": "google",
+              "keyword": "milpro chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "mini teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "mon chien pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "mon chiot ne mange pas ses croquettes",
+              "keyword_difficulty": 9
+            },
+            {
+              "se_type": "google",
+              "keyword": "mon chiot pleure dans sa cage la nuit",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "mon chiot pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "mon chiot pleure la nuit que faire",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "mon chiot pleure tout le temps",
+              "keyword_difficulty": 31
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeud papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeud papillon chien mariage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeud papillon chien maxi zoo",
+              "keyword_difficulty": 51
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeud papillon chien noel",
+              "keyword_difficulty": 9
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeud papillon chien noël",
+              "keyword_difficulty": 10
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeud papillon pour chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeud papillon pour chien gifi",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeuds papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "noeuds papillon pour chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "nourriture pour chien sans céréales",
+              "keyword_difficulty": 51
+            },
+            {
+              "se_type": "google",
+              "keyword": "nœud papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "nœud papillon chien maxi zoo",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "nœud papillon chien noël",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "nœud papillon pour chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "ownat croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "panacur chiot",
+              "keyword_difficulty": 5
+            },
+            {
+              "se_type": "google",
+              "keyword": "papillon chien",
+              "keyword_difficulty": 7
+            },
+            {
+              "se_type": "google",
+              "keyword": "papillon chien noir",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "papillon chien photo",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "papillon chien prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "papillon phalène chien",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "papillon race chien",
+              "keyword_difficulty": 4
+            },
+            {
+              "se_type": "google",
+              "keyword": "papillon race de chien",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "peluche teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "peluches teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "pendant combien de temps un chiot pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "periode socialisation chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "petit chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "photo chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "photo chien race papillon",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "photos chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "pleur de chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "poids teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "premier vaccin chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "premier vermifuge chiot",
+              "keyword_difficulty": 45
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix d un chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix d un teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix d'un chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix d'un teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix d'un teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix teckel nain arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix teckel nain poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix vaccination chiot et puce",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix vermifuge chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chez le chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chez un chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot 3 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot 4 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot cage",
+              "keyword_difficulty": 23
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot combien de temps",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot âge",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté d'un chiot",
+              "keyword_difficulty": 41
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté du chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté du chiot la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté du chiot quel age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "protocole vaccination chiot",
+              "keyword_difficulty": 46
+            },
+            {
+              "se_type": "google",
+              "keyword": "pyjama teckel",
+              "keyword_difficulty": 2
+            },
+            {
+              "se_type": "google",
+              "keyword": "pyjamas teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quantite de croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quantité croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quantité croquettes chiot 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quantité de croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quantité de croquettes pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quantité nourriture chiot teckel",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "quantités de croquettes pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "que faire quand mon chiot pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "que faire quand un chiot pleure la nuit",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "que mettre dans un kong pour chiot",
+              "keyword_difficulty": 44
+            },
+            {
+              "se_type": "google",
+              "keyword": "quel croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quel quantité de croquettes pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelle croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelle croquettes pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelle quantité de croquettes pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelle quantité de croquettes pour un chiot de 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelle quantité de croquettes pour un chiot de 3 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelle quantité de croquettes pour un chiot de 4 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelles croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quelles croquettes pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "quoi mettre dans un kong pour chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "race chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "race de chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "race papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "rappel chien de chasse",
+              "keyword_difficulty": 13
+            },
+            {
+              "se_type": "google",
+              "keyword": "rappel chiot",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "rappel chiot 3 mois",
+              "keyword_difficulty": 45
+            },
+            {
+              "se_type": "google",
+              "keyword": "rappel du chien dressage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "ration croquettes chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "recette kong chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "refuge spa teckel nain teckel à adopter spa",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "remplir un kong pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chiot 1 mois",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chiot 2 mois",
+              "keyword_difficulty": 19
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chiot age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chiot combien de temps",
+              "keyword_difficulty": 13
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chiot duree",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage des chiots",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage du chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrer un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "sociabilisation du chiot",
+              "keyword_difficulty": 9
+            },
+            {
+              "se_type": "google",
+              "keyword": "socialisation chiot",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "socialisation du chiot",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "socialiser un chiot",
+              "keyword_difficulty": 3
+            },
+            {
+              "se_type": "google",
+              "keyword": "sos teckel à adopter",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "tableau alimentation chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "tapis de propreté pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "tapis propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "tapis propreté pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel : caractère",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel a poils dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel a poils durs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel a poils durs nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel a poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel adopter",
+              "keyword_difficulty": 6
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel adoption",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel arlequin nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel arlequin poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel arlequin poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel bleu",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel caractère",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel chien",
+              "keyword_difficulty": 4
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel chocolat poil dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel croisé papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel elevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel kaninchen",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel kaninchen poil dur chocolat",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel long poil",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel merle",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain a poils durs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain adoption",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain adulte",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain arlequin bleu",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain arlequin poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain arlequin prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain arlequin à vendre",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain bebe",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain beige",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain caractère",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain chocolat",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain creme",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain elevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain marron",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain merle",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain noir et feu",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poids",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil court",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long beige",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long creme",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long crème",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long merle",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil long à vendre",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil ras arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poil ras à vendre",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain poils ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain taille",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain teckel à adopter spa",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain à donner",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain à poil dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain à poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain à poil ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain à poils durs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain à poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain à vendre",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel nain élevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel peluche",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil court",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil dur nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil dur nain à vendre",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil durs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil long arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil long beige",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil long elevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil long nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil long élevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poil ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils court",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils durs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils durs nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils longs arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils longs nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel poils ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à adopter",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à adopter spa",
+              "keyword_difficulty": 7
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poil court",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poil dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poil dur nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poil ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poil ras nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poils dur",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poils durs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poils durs nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel à poils ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel élevage",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "top 10 des croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "top 10 des meilleures croquettes pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "un chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccin pour chiot",
+              "keyword_difficulty": 5
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccin pour un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination chiot 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination chiot calendrier",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination chiot obligatoire",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination chiot prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination chiot quel age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination chiot tarif",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination d'un chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccination du chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 1 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 15 jours",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 2 semaines",
+              "keyword_difficulty": 45
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 3 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 4 mois",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 5 mois",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot 6 mois",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot après 6 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot dronstop",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot drontal",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot jusqu à quel age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot liquide",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot milbemax",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot naturel",
+              "keyword_difficulty": 14
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot pharmacie",
+              "keyword_difficulty": 10
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot pipette",
+              "keyword_difficulty": 48
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot prix",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot tous les combien",
+              "keyword_difficulty": 12
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge dolthene chiot",
+              "keyword_difficulty": 45
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge dronstop",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge dronstop chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge drontal chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge et anti puce chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge liquide chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge milbemax chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge milpro chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge naturel chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge naturel pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge pour chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge pour chiot 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge pour chiot de 2 mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge pour chiot en pharmacie",
+              "keyword_difficulty": 10
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuger les chiots",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuger un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuger un chiot a quel age",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermiscan 100mg",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "à quel âge un chiot mange des croquettes",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "âge propreté chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éducation chiot propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer chiot propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer son chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer son chiot pas à pas mois par mois",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer son chiot pas à pas mois par mois pdf",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer son chiot qui mordille",
+              "keyword_difficulty": 51
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer un chiot",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer un chiot à la propreté",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage chien papillon",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage de teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage papillon chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain aquitaine",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain arlequin",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain bretagne",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain grand est",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain haut de france",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain haut de-france",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain ile de france",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain ile de-france",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain ile-de-france",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain normandie",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain occitanie",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain paca",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain poil ras",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain var",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel nain vosges",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel poil long",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "élevage teckel poils longs",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprentissage de la propreté pour un chiot",
+              "keyword_difficulty": 14
+            },
+            {
+              "se_type": "google",
+              "keyword": "caractère du teckel nain",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "teckel #chien",
+              "keyword_difficulty": 0
+            },
+            {
+              "se_type": "google",
+              "keyword": "meilleure alimentation chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "nourriture pour chien sans cereales",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "a quel age sevrer un chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "acheter vermifuge pour chien",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "age pour vermifuger un chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "age sevrage chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "age vermifuge chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot nuit pleure",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot sevrage quel age",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "combien de temps pour sevrer un chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "croquettes pour chiot sans cereales",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "dolthene pour chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "drontal pour chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "duree sevrage chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "milbemax vermifuge chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "primo vaccin chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "prix du vermifuge pour chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage chien age",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage d un chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "sevrage des chiots a quel age",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "temps de sevrage chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "temps sevrage chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vaccin chiots",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifugation du chiot",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge chiot quel age",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge pour chiot a quel age",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuge pour chiots 15 jours",
+              "keyword_difficulty": null
+            },
+            {
+              "se_type": "google",
+              "keyword": "vermifuges pour chiots",
+              "keyword_difficulty": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

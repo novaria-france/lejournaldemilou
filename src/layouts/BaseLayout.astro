@@ -1,0 +1,146 @@
+---
+import '~/styles/globals.css';
+import Header from '~/components/Header.astro';
+import Footer from '~/components/Footer.astro';
+import { SITE } from '~/config/site';
+
+export interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  publishedTime?: string;
+  modifiedTime?: string;
+  articleAuthor?: string;
+  articleSection?: string;
+  keywords?: string[];
+}
+
+const {
+  title,
+  description = SITE.description,
+  canonical,
+  ogImage = SITE.defaultOgImage,
+  ogType = 'website',
+  noindex = false,
+  jsonLd,
+  publishedTime,
+  modifiedTime,
+  articleAuthor,
+  articleSection,
+  keywords = [],
+} = Astro.props;
+
+const pageTitle = title ? `${title} — ${SITE.shortName}` : `${SITE.name} — Journal d'un mini-chien à Marseille`;
+const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.url).toString();
+const ogImageUrl = ogImage.startsWith('http') ? ogImage : new URL(ogImage, SITE.url).toString();
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: SITE.url,
+  inLanguage: SITE.locale,
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.org.legalName,
+    url: SITE.url,
+    email: SITE.org.email,
+  },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${SITE.url}/guides?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: SITE.org.legalName,
+  legalName: SITE.org.legalName,
+  url: SITE.url,
+  email: SITE.org.email,
+  founder: {
+    '@type': 'Person',
+    name: SITE.author.name,
+  },
+  identifier: SITE.org.siret,
+};
+
+const schemas = [websiteSchema, orgSchema];
+if (jsonLd) {
+  if (Array.isArray(jsonLd)) schemas.push(...(jsonLd as Record<string, unknown>[]));
+  else schemas.push(jsonLd as Record<string, unknown>);
+}
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
+    <link rel="canonical" href={canonicalUrl} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    <meta name="theme-color" content="#FAF6F0" />
+    <meta name="color-scheme" content="light" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title ?? SITE.name} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:locale" content="fr_FR" />
+    {ogType === 'article' && publishedTime && <meta property="article:published_time" content={publishedTime} />}
+    {ogType === 'article' && modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+    {ogType === 'article' && articleAuthor && <meta property="article:author" content={articleAuthor} />}
+    {ogType === 'article' && articleSection && <meta property="article:section" content={articleSection} />}
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title ?? SITE.name} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- GSC verification — placeholder, replace SITE.gsc once verified -->
+    {SITE.gsc && SITE.gsc !== 'REPLACE_WITH_GSC_TOKEN' && (
+      <meta name="google-site-verification" content={SITE.gsc} />
+    )}
+
+    <!-- JSON-LD -->
+    {schemas.map((s) => (
+      <script type="application/ld+json" set:html={JSON.stringify(s)} />
+    ))}
+
+    <!--
+      GA4 placeholder — décommente une fois SITE.ga4 rempli.
+      <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}`}></script>
+      <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${SITE.ga4}');`} />
+    -->
+  </head>
+  <body class="min-h-screen flex flex-col bg-[var(--color-bg)] text-[var(--color-ink)]">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-[var(--color-ink)] focus:text-[var(--color-cream)] focus:px-4 focus:py-2 focus:rounded-md">
+      Aller au contenu principal
+    </a>
+    <Header />
+    <main id="main" class="flex-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,100 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import PawDivider from '~/components/PawDivider.astro';
+import Newsletter from '~/components/Newsletter.astro';
+import { SITE } from '~/config/site';
+
+const julienSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: SITE.author.name,
+  url: SITE.author.url,
+  email: SITE.author.email,
+  jobTitle: 'Président, NOVARIA SASU',
+  worksFor: {
+    '@type': 'Organization',
+    name: SITE.org.legalName,
+    identifier: SITE.org.siret,
+  },
+};
+
+const milouSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person', // represented as a character/persona for narrative purposes
+  name: 'Milou',
+  description: 'Chiot croisé Teckel × Papillon né le 15 janvier 2026 à Marseille. Narrateur à la 1ère personne du Journal.',
+  birthDate: '2026-01-15',
+};
+---
+<BaseLayout
+  title="À propos — la méthodo, Julien et Milou"
+  description="Qui écrit ce site, pourquoi, et comment nous garantissons la fiabilité de chaque guide. Méthodologie E-E-A-T."
+  jsonLd={[julienSchema, milouSchema]}
+>
+  <section class="container-wide pt-12 md:pt-16 pb-8">
+    <Breadcrumbs items={[{ label: 'Accueil', href: '/' }, { label: 'À propos' }]} />
+    <p class="text-xs uppercase tracking-[0.28em] text-[var(--color-terracotta)] mb-4">À propos</p>
+    <h1 class="text-5xl md:text-6xl leading-[1.05] mb-6 max-w-3xl">Un humain, un mini-chien, et l'envie de bien faire.</h1>
+    <p class="text-xl text-[var(--color-muted)] leading-relaxed max-w-3xl">
+      Ce site n'est pas un blog SEO recyclé par IA. C'est le carnet sincère d'un premier accueil de chiot, croisé avec des sources vétérinaires et comportementalistes reconnues.
+    </p>
+  </section>
+
+  <section class="container-wide py-10">
+    <div class="container-prose">
+      <div class="prose-milou">
+        <h2>Qui écrit ici</h2>
+        <p>
+          Je suis <strong>Julien Amodeo</strong>, fondateur de NOVARIA SASU (e-commerce et conseil marketing digital). En janvier 2026, j'ai accueilli <strong>Milou</strong> — un croisé Teckel × Papillon de 2,9 kg, au 11e étage d'un immeuble marseillais sans ascenseur aux dimensions adaptées aux dos fragiles. Autrement dit : un cas d'école de chiot en appartement, avec toutes les contraintes qu'on imagine (propreté, cage, socialisation sans sol autorisé pendant des semaines).
+        </p>
+        <p>
+          Je ne suis <strong>pas vétérinaire, pas éducateur canin certifié</strong>. Je suis un humain qui prend son rôle au sérieux : véto fixe, méthodes positives, lectures solides. Tout ce que vous lisez ici est testé sur Milou, sourcé, et mis à jour quand je change d'avis.
+        </p>
+
+        <h2>Milou, la vraie vedette</h2>
+        <p>
+          Né le <strong>15 janvier 2026</strong>, Milou pèse 2,9 kg à 10 semaines et demie. Race : croisé Teckel × Papillon — avec tout ce que cela implique (dos fragile, rotules à surveiller, ossature fine). Il vit entre Marseille et un second foyer familial. Sa cage, son alèse, son KONG, sa peur panique des sèche-cheveux — tout est vrai, rien n'est scripté.
+        </p>
+        <p>
+          Dans le <a href="/journal">Journal de Milou</a>, c'est lui qui écrit, à la 1ère personne. Licence poétique assumée.
+        </p>
+
+        <h2>Notre méthodologie E-E-A-T</h2>
+        <p>
+          Les sujets que nous traitons touchent à la santé et au bien-être d'un être vivant. Nous suivons donc une méthodologie stricte, inspirée des <em>Quality Rater Guidelines</em> de Google (E-E-A-T : Experience, Expertise, Authoritativeness, Trustworthiness).
+        </p>
+        <ul>
+          <li><strong>Experience</strong> — chaque protocole décrit est testé ou en cours d'application sur Milou. Les résultats (même décevants) sont documentés.</li>
+          <li><strong>Expertise</strong> — nous nous appuyons sur des sources reconnues : Ian Dunbar (méthode KONG, socialisation précoce), Turid Rugaas (signaux d'apaisement), Karen Pryor (renforcement positif), Patricia McConnell. Les ouvrages sont cités lorsqu'ils sont mobilisés.</li>
+          <li><strong>Authoritativeness</strong> — toute affirmation médicale est renvoyée à un vétérinaire. Nous ne posons jamais de diagnostic, nous ne prescrivons rien.</li>
+          <li><strong>Trustworthiness</strong> — les liens d'affiliation sont signalés (<a href="/transparence">page Transparence</a>), et nous refusons les partenariats qui compromettraient la qualité des recommandations.</li>
+        </ul>
+
+        <h2>Ce que nous ne ferons jamais</h2>
+        <ul>
+          <li>Recommander un produit que Milou n'a pas utilisé (ou que nous n'avons pas sérieusement évalué).</li>
+          <li>Poser un diagnostic médical à la place du vétérinaire.</li>
+          <li>Utiliser des méthodes coercitives (collier étrangleur, collier électrique, punition physique). Renforcement positif exclusivement.</li>
+          <li>Publier un "contenu piège à clic" qui instrumentalise Milou (mise en scène stressante, fausse urgence).</li>
+        </ul>
+
+        <h2>Mises à jour</h2>
+        <p>
+          Chaque guide indique sa date de publication et sa date de dernière mise à jour. Quand un protocole évolue pour Milou, nous corrigeons le guide et signalons le changement.
+        </p>
+
+        <h2>Me contacter</h2>
+        <p>
+          Écrivez-moi à <a href={`mailto:${SITE.org.email}`}>{SITE.org.email}</a>. Je réponds personnellement — propositions de sujets, retours d'expérience, ou erreur repérée.
+        </p>
+      </div>
+
+      <PawDivider />
+
+      <div class="mt-12">
+        <Newsletter />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

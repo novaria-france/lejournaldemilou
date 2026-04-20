@@ -1,0 +1,47 @@
+---
+import { NAV_MAIN, SITE } from '~/config/site';
+const path = Astro.url.pathname;
+---
+<header class="border-b border-[var(--color-line)] bg-[var(--color-cream)]/95 backdrop-blur-sm sticky top-0 z-40">
+  <div class="container-wide flex items-center justify-between py-4 md:py-5">
+    <a href="/" class="group no-underline" aria-label={SITE.name}>
+      <span class="block font-[var(--font-display)] text-[var(--color-ink)] leading-none">
+        <span class="block text-[0.7rem] md:text-xs uppercase tracking-[0.28em] text-[var(--color-muted)] mb-1">Le journal de</span>
+        <span class="block text-2xl md:text-3xl font-medium italic" style="font-variation-settings: 'opsz' 144;">Milou</span>
+      </span>
+    </a>
+
+    <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-8">
+      {NAV_MAIN.map((item) => {
+        const active = path === item.href || path.startsWith(item.href + '/');
+        return (
+          <a
+            href={item.href}
+            class:list={[
+              'text-sm uppercase tracking-wider no-underline transition-colors',
+              active
+                ? 'text-[var(--color-terracotta)]'
+                : 'text-[var(--color-ink)] hover:text-[var(--color-terracotta)]',
+            ]}
+          >
+            {item.label}
+          </a>
+        );
+      })}
+    </nav>
+
+    <!-- Mobile: native <details> dropdown, no JS -->
+    <details class="md:hidden relative">
+      <summary class="list-none cursor-pointer p-2 -mr-2" aria-label="Ouvrir le menu">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+          <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </summary>
+      <nav aria-label="Navigation mobile" class="absolute right-0 top-full mt-2 min-w-[200px] bg-[var(--color-cream)] border border-[var(--color-line)] rounded-md shadow-[var(--shadow-card)] py-2">
+        {NAV_MAIN.map((item) => (
+          <a href={item.href} class="block px-4 py-2 text-[var(--color-ink)] no-underline hover:bg-[var(--color-cream-soft)]">{item.label}</a>
+        ))}
+      </nav>
+    </details>
+  </div>
+</header>

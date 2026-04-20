@@ -1,0 +1,4727 @@
+{
+  "version": "0.1.20260420",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "0.1846 sec.",
+  "cost": 0.0141,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "04210022-1488-0399-0000-5fca87c266a3",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "0.1281 sec.",
+      "cost": 0.0141,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "dataforseo_labs",
+        "google",
+        "keyword_suggestions",
+        "live"
+      ],
+      "data": {
+        "api": "dataforseo_labs",
+        "function": "keyword_suggestions",
+        "se_type": "google",
+        "keyword": "chiot appartement",
+        "location_code": 2250,
+        "language_code": "fr",
+        "include_seed_keyword": true,
+        "include_serp_info": false,
+        "limit": 100
+      },
+      "result": [
+        {
+          "se_type": "google",
+          "seed_keyword": "chiot appartement",
+          "seed_keyword_data": {
+            "se_type": "google",
+            "keyword": "chiot appartement",
+            "location_code": 2250,
+            "language_code": "fr",
+            "keyword_info": {
+              "se_type": "google",
+              "last_updated_time": "2026-04-14 10:50:04 +00:00",
+              "competition": 0.29,
+              "competition_level": "LOW",
+              "cpc": 0.75,
+              "search_volume": 30,
+              "low_top_of_page_bid": 0.2,
+              "high_top_of_page_bid": 0.79,
+              "categories": [
+                10015,
+                10130,
+                10683
+              ],
+              "monthly_searches": [
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "search_volume": 20
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "search_volume": 20
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "search_volume": 30
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "search_volume": 40
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "search_volume": 30
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "search_volume": 40
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "search_volume": 40
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "search_volume": 40
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "search_volume": 40
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "search_volume": 30
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "search_volume": 40
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "search_volume": 50
+                }
+              ],
+              "search_volume_trend": {
+                "monthly": 0,
+                "quarterly": -33,
+                "yearly": null
+              }
+            },
+            "keyword_info_normalized_with_bing": null,
+            "keyword_info_normalized_with_clickstream": null,
+            "clickstream_keyword_info": null,
+            "keyword_properties": {
+              "se_type": "google",
+              "core_keyword": null,
+              "synonym_clustering_algorithm": "text_processing",
+              "keyword_difficulty": 49,
+              "detected_language": "fr",
+              "is_another_language": false,
+              "words_count": 2
+            },
+            "serp_info": {
+              "se_type": "google",
+              "check_url": "https://www.google.fr/search?q=chiot%20appartement&num=100&hl=fr&gl=FR&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=w+CAIQIFISCTFXeDMpoFQNEffZR8eWP_1r",
+              "serp_item_types": [
+                "people_also_ask",
+                "organic",
+                "video",
+                "featured_snippet",
+                "related_searches",
+                "multi_carousel"
+              ],
+              "se_results_count": 4240000,
+              "last_updated_time": "2022-06-30 23:06:23 +00:00",
+              "previous_updated_time": "2022-05-16 02:39:25 +00:00"
+            },
+            "search_intent_info": {
+              "se_type": "google",
+              "main_intent": "navigational",
+              "foreign_intent": [
+                "commercial",
+                "informational"
+              ],
+              "last_updated_time": "2026-04-18 12:32:41 +00:00"
+            },
+            "avg_backlinks_info": null
+          },
+          "location_code": 2250,
+          "language_code": "fr",
+          "total_count": 41,
+          "items_count": 41,
+          "offset": 0,
+          "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo0MSwiUmVxdWVzdERhdGEiOnsia2V5d29yZCI6ImNoaW90IGFwcGFydGVtZW50IiwiaW5jbHVkZV9zZWVkX2tleXdvcmQiOnRydWUsImZ1bGxfbWF0Y2giOmZhbHNlLCJsb2FkX3NlcnBfaW5mbyI6ZmFsc2UsInNlYXJjaF9hZnRlcl90b2tlbiI6bnVsbCwiaWdub3JlX3N5bm9ueW1zIjpmYWxzZSwibGFuZ3VhZ2UiOiJmciIsInNlYXJjaF9lbmdpbmUiOiJnb29nbGUiLCJsb2NhdGlvbiI6MjI1MCwidXNlX25ld19jYXRlZ29yaWVzIjp0cnVlLCJvcmRlcl9ieSI6eyJvcmRlcl9maWVsZCI6ImtleXdvcmRfaW5mby5zZWFyY2hfdm9sdW1lIiwib3JkZXJfdHlwZSI6IkRlc2MiLCJuZXh0IjpudWxsfSwibGltaXQiOjEwMCwib2Zmc2V0IjowLCJhaWQiOjE0ODgwOSwidXNlX2NhY2hlIjp0cnVlLCJ0YXNrX2lkIjoiMDQyMTAwMjItMTQ4OC0wMzk5LTAwMDAtNWZjYTg3YzI2NmEzIiwiZmxhZ3MiOm51bGx9LCJSYXdRdWVyeSI6bnVsbCwiSWQiOiI5ZDRlNTM0MS0xNjlkLTRhNjQtOTg4Yi1jMzhkMmFhNmUwNzgiLCJTZWFyY2hBZnRlckRhdGEiOlstOTIyMzM3MjAzNjg1NDc3NTgwOCwiZjc1OTM5ZDktNTM4Ni0zYjM0LTgyYTEtNjQ0YjMxZjM0ZDE5Il0sIkV4ZWN1dG9yIjotOTE4NDQwNTk0MDQ0NDUxNzYzM30=",
+          "items": [
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté à un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-14 19:14:32 +00:00",
+                "competition": 0.4,
+                "competition_level": "MEDIUM",
+                "cpc": 0.84,
+                "search_volume": 40,
+                "low_top_of_page_bid": 0.22,
+                "high_top_of_page_bid": 0.79,
+                "categories": [
+                  10004,
+                  10015,
+                  10130,
+                  10276,
+                  10684,
+                  11088,
+                  11969,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 30
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 25,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "apprendre propreté chiot appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 48,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 8
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 9.25,
+                "dofollow": 3.875,
+                "referring_pages": 7.125,
+                "referring_domains": 5,
+                "referring_main_domains": 4.75,
+                "rank": 171.875,
+                "main_domain_rank": 425.5,
+                "last_updated_time": "2022-07-29 14:02:48 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-03 04:15:38 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre propreté chiot appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-13 21:41:05 +00:00",
+                "competition": 0.4,
+                "competition_level": "MEDIUM",
+                "cpc": 0.84,
+                "search_volume": 40,
+                "low_top_of_page_bid": 0.22,
+                "high_top_of_page_bid": 0.79,
+                "categories": [
+                  10108
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 30
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 25,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 48,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "navigational",
+                  "transactional"
+                ],
+                "last_updated_time": "2023-03-03 04:15:49 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-13 06:51:32 +00:00",
+                "competition": 0.29,
+                "competition_level": "LOW",
+                "cpc": 0.75,
+                "search_volume": 30,
+                "low_top_of_page_bid": 0.2,
+                "high_top_of_page_bid": 0.79,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 50
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -33,
+                  "yearly": -71
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 49,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 21:44:11 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-14 10:50:04 +00:00",
+                "competition": 0.29,
+                "competition_level": "LOW",
+                "cpc": 0.75,
+                "search_volume": 30,
+                "low_top_of_page_bid": 0.2,
+                "high_top_of_page_bid": 0.79,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 50
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -33,
+                  "yearly": -71
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 49,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 2
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 3.7777777777777777,
+                "dofollow": 2.7777777777777777,
+                "referring_pages": 3,
+                "referring_domains": 2.3333333333333335,
+                "referring_main_domains": 1.8888888888888888,
+                "rank": 163.11111450195312,
+                "main_domain_rank": 335.1111111111111,
+                "last_updated_time": "2022-07-29 13:00:31 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "commercial",
+                  "informational"
+                ],
+                "last_updated_time": "2026-04-18 12:32:41 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment rendre un chiot propre en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-19 09:48:40 +00:00",
+                "competition": 0.68,
+                "competition_level": "HIGH",
+                "cpc": 0.4,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.07,
+                "high_top_of_page_bid": 0.6,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 20
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -50,
+                  "quarterly": -50,
+                  "yearly": -80
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 48,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 7
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 12:27:15 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-15 16:59:20 +00:00",
+                "competition": 0.42,
+                "competition_level": "MEDIUM",
+                "cpc": 0.85,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.2,
+                "high_top_of_page_bid": 0.85,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 40
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -50,
+                  "yearly": -80
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot propreté appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 27,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 7.9,
+                "dofollow": 4.5,
+                "referring_pages": 6.1,
+                "referring_domains": 4,
+                "referring_main_domains": 2.9,
+                "rank": 71.5,
+                "main_domain_rank": 351.4,
+                "last_updated_time": "2022-08-05 20:18:18 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "informational"
+                ],
+                "last_updated_time": "2026-04-20 18:43:47 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté du chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-14 03:21:06 +00:00",
+                "competition": 0.42,
+                "competition_level": "MEDIUM",
+                "cpc": 0.85,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.2,
+                "high_top_of_page_bid": 0.85,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 40
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -50,
+                  "yearly": -80
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot propreté appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 27,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-05 13:15:03 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot propreté appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-15 10:19:47 +00:00",
+                "competition": 0.42,
+                "competition_level": "MEDIUM",
+                "cpc": 0.85,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.2,
+                "high_top_of_page_bid": 0.85,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 40
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -50,
+                  "yearly": -80
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 27,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2026-04-18 17:34:07 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment rendre propre un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-16 23:56:50 +00:00",
+                "competition": 0.68,
+                "competition_level": "HIGH",
+                "cpc": 0.4,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.07,
+                "high_top_of_page_bid": 0.6,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 20
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -50,
+                  "quarterly": -50,
+                  "yearly": -80
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "comment rendre un chiot propre en appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 48,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 7
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 14:22:19 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "rendre un chiot propre en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-09 21:52:38 +00:00",
+                "competition": 0.76,
+                "competition_level": "HIGH",
+                "cpc": 0.55,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 6
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-08-16 15:47:15 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "éduquer un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-16 17:35:45 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10015,
+                  10130,
+                  10276,
+                  10684,
+                  11088,
+                  11969,
+                  13014,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-04 06:31:04 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot pour appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 18:52:17 +00:00",
+                "competition": 0.14,
+                "competition_level": "LOW",
+                "cpc": 0.54,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": -50
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 49,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2026-04-18 19:44:49 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre à un chiot à être propre en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-10 01:35:04 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10002,
+                  10015,
+                  10029,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -100,
+                  "quarterly": -100,
+                  "yearly": -100
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 10
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 10:57:48 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "propreté chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 14:06:56 +00:00",
+                "competition": 0.29,
+                "competition_level": "LOW",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot propreté appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 27,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2026-04-20 20:32:26 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment rendre son chiot propre en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-15 15:46:44 +00:00",
+                "competition": 0,
+                "competition_level": "LOW",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "keyword_metrics",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 7
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 04:30:15 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "élever un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-12 14:07:10 +00:00",
+                "competition": 0.24,
+                "competition_level": "LOW",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10015,
+                  10130,
+                  10276,
+                  10684,
+                  11088,
+                  11969,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": null,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2025-04-09 23:08:18 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "accueillir un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-08 18:05:39 +00:00",
+                "competition": 0.29,
+                "competition_level": "LOW",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10276,
+                  11088,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": -50
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 49,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-03 02:55:45 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "rendre propre un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-12 08:41:07 +00:00",
+                "competition": 0.76,
+                "competition_level": "HIGH",
+                "cpc": 0.55,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10015,
+                  10108,
+                  10130,
+                  10276,
+                  10684,
+                  11088,
+                  11969,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "rendre un chiot propre en appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 6
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-06 05:32:15 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre a un chiot a etre propre en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-11 05:50:12 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 10
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 10:57:48 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment elever un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-14 01:11:39 +00:00",
+                "competition": 0.86,
+                "competition_level": "HIGH",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": null,
+                  "quarterly": null,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 6
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 08:54:19 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "avoir un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-18 09:07:33 +00:00",
+                "competition": 0.57,
+                "competition_level": "MEDIUM",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10015,
+                  10130,
+                  10276,
+                  10684,
+                  11088,
+                  11969,
+                  13014,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": null,
+                  "quarterly": null,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-03 10:15:07 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment eduquer un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-11 05:50:12 +00:00",
+                "competition": 0.71,
+                "competition_level": "HIGH",
+                "cpc": 0.56,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 6
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 00:00:28 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre la propreté à son chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-19 09:00:14 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": -100
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 8
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-03 04:15:38 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "comment apprendre la propreté à un chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 04:21:39 +00:00",
+                "competition": 0.38,
+                "competition_level": "MEDIUM",
+                "cpc": 0.44,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10002,
+                  10015,
+                  10029,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "keyword_metrics",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 9
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 04:30:07 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot seul appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-10 02:52:27 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -100,
+                  "quarterly": -100,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 17:34:07 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprentissage propreté chiot appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-08 23:12:33 +00:00",
+                "competition": 0.25,
+                "competition_level": "LOW",
+                "cpc": 3.68,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10276,
+                  11088,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-03 04:16:04 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot chien d appartement qui n aboie pas",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-10 04:35:43 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 8
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 04:51:21 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot appartement propreté",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-09 16:16:03 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -100,
+                  "quarterly": -100,
+                  "yearly": -100
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot propreté appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 27,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "informational",
+                  "navigational"
+                ],
+                "last_updated_time": "2026-04-18 03:24:58 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "rendre son chiot propre en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-13 08:20:24 +00:00",
+                "competition": 0.36,
+                "competition_level": "MEDIUM",
+                "cpc": 0.51,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10108,
+                  10276,
+                  11088,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 6
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "informational",
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-06 05:32:16 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "la propreté du chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 19:39:42 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10002,
+                  10029
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -100,
+                  "quarterly": 0,
+                  "yearly": -100
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot propreté appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 27,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 6
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 10:24:56 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "parc a chiot appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-23 12:37:53 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10108,
+                  10276,
+                  11088,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-06 20:23:28 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot berger australien appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-02 01:16:08 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "informational",
+                  "navigational"
+                ],
+                "last_updated_time": "2026-04-18 20:36:38 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "apprendre à son chiot à être propre en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-25 22:22:57 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 9
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-03 04:15:57 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "accueillir chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-02 15:36:32 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10276,
+                  11088,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "accueillir un chiot en appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 49,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-03 02:55:45 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "occuper chiot appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-29 13:39:51 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10108,
+                  10276,
+                  11088,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "informational"
+                ],
+                "last_updated_time": "2023-03-06 15:35:18 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot pleure nuit appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-01 05:20:56 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 21:44:11 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot bouledogue francais en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-28 08:56:07 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2026-04-18 21:44:11 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "portée de chiot en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-28 18:37:19 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2026-04-20 20:00:09 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot pleure la nuit appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-25 02:49:39 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "chiot pleure nuit appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-18 05:01:36 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "chiot labrador en appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-25 04:56:44 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "navigational",
+                  "transactional"
+                ],
+                "last_updated_time": "2026-04-18 00:02:36 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "accueil chiot appartement",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-28 08:27:57 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10004,
+                  10276,
+                  11088,
+                  13412
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "accueillir un chiot en appartement",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 49,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-03 02:55:38 +00:00"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

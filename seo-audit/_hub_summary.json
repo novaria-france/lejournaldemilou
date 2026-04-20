@@ -1,0 +1,1262 @@
+{
+  "Race Teckel": {
+    "pillar": "teckel",
+    "pillar_sv": 110000,
+    "pillar_diff": 0,
+    "n": 175,
+    "total_volume": 858580,
+    "avg_difficulty": 0.4,
+    "top_spokes": [
+      {
+        "k": "teckel long poil",
+        "sv": 33100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3972.0
+      },
+      {
+        "k": "teckel nain",
+        "sv": 33100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3972.0
+      },
+      {
+        "k": "teckel poil long",
+        "sv": 33100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3972.0
+      },
+      {
+        "k": "teckel poils long",
+        "sv": 33100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3972.0
+      },
+      {
+        "k": "teckel poils longs",
+        "sv": 33100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3972.0
+      },
+      {
+        "k": "teckel poil dur",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "teckel poil durs",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "teckel poils dur",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "teckel poils durs",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "teckel à poil dur",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "teckel à poils dur",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "teckel à poils durs",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "teckel arlequin",
+        "sv": 18100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 2172.0
+      },
+      {
+        "k": "teckel arlequin nain",
+        "sv": 9900,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 1188.0
+      },
+      {
+        "k": "teckel nain arlequin",
+        "sv": 9900,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 1188.0
+      }
+    ]
+  },
+  "Race Papillon": {
+    "pillar": "chien epagneul papillon",
+    "pillar_sv": 27100,
+    "pillar_diff": 6,
+    "n": 81,
+    "total_volume": 234740,
+    "avg_difficulty": 3.2,
+    "top_spokes": [
+      {
+        "k": "chien le papillon",
+        "sv": 27100,
+        "diff": 3,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "chien papillon",
+        "sv": 27100,
+        "diff": 4,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "chien papillon epagneul",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "chien papillon nain",
+        "sv": 27100,
+        "diff": 7,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "chien race papillon",
+        "sv": 27100,
+        "diff": 4,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "papillon chien",
+        "sv": 27100,
+        "diff": 7,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "race chien papillon",
+        "sv": 27100,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3252.0
+      },
+      {
+        "k": "chien papillon noir",
+        "sv": 1300,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 156.0
+      },
+      {
+        "k": "chien papillon prix",
+        "sv": 880,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 132.0
+      },
+      {
+        "k": "papillon chien prix",
+        "sv": 880,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 132.0
+      },
+      {
+        "k": "prix chien papillon",
+        "sv": 880,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 132.0
+      },
+      {
+        "k": "prix d un chien papillon",
+        "sv": 880,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 132.0
+      },
+      {
+        "k": "prix d'un chien papillon",
+        "sv": 880,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 132.0
+      },
+      {
+        "k": "chien papillon croise",
+        "sv": 880,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 105.6
+      },
+      {
+        "k": "chien papillon croisé",
+        "sv": 880,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 105.6
+      }
+    ]
+  },
+  "Alimentation Chiot": {
+    "pillar": "croquettes chiot",
+    "pillar_sv": 5400,
+    "pillar_diff": 10,
+    "n": 136,
+    "total_volume": 83060,
+    "avg_difficulty": 2.7,
+    "top_spokes": [
+      {
+        "k": "croquette sans cereale chien",
+        "sv": 6600,
+        "diff": 3,
+        "intent": "commercial",
+        "pr": 990.0
+      },
+      {
+        "k": "croquette sans cereale pour chien",
+        "sv": 6600,
+        "diff": 3,
+        "intent": "commercial",
+        "pr": 990.0
+      },
+      {
+        "k": "croquette sans cereales chien",
+        "sv": 6600,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 990.0
+      },
+      {
+        "k": "croquettes pour chien sans céréales",
+        "sv": 6600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 792.0
+      },
+      {
+        "k": "croquettes pour chiens sans cereales",
+        "sv": 6600,
+        "diff": 3,
+        "intent": "informational",
+        "pr": 792.0
+      },
+      {
+        "k": "croquettes sans cereales chiens",
+        "sv": 6600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 792.0
+      },
+      {
+        "k": "croquettes sans céréales pour chien",
+        "sv": 6600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 792.0
+      },
+      {
+        "k": "croquettes pour chiot",
+        "sv": 5400,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 648.0
+      },
+      {
+        "k": "meilleur croquettes chiot",
+        "sv": 1000,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 150.0
+      },
+      {
+        "k": "meilleur croquettes pour chiot",
+        "sv": 1000,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 150.0
+      },
+      {
+        "k": "meilleures croquettes chiot",
+        "sv": 1000,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 120.0
+      },
+      {
+        "k": "meilleures croquettes pour chiot",
+        "sv": 1000,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 120.0
+      },
+      {
+        "k": "croquettes chiot sans céréales",
+        "sv": 720,
+        "diff": 2,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "croquettes sans céréales chiot",
+        "sv": 720,
+        "diff": 2,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "croquettes sans céréales pour chiot",
+        "sv": 720,
+        "diff": 2,
+        "intent": "informational",
+        "pr": 86.4
+      }
+    ]
+  },
+  "Santé & Vaccinations": {
+    "pillar": "chiot et vermifuge",
+    "pillar_sv": 3600,
+    "pillar_diff": 0,
+    "n": 82,
+    "total_volume": 43580,
+    "avg_difficulty": 5.9,
+    "top_spokes": [
+      {
+        "k": "chiot vermifuge",
+        "sv": 3600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 432.0
+      },
+      {
+        "k": "vermifugation du chiot",
+        "sv": 3600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 432.0
+      },
+      {
+        "k": "vermifuge chiot",
+        "sv": 3600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 432.0
+      },
+      {
+        "k": "vermifuge pour chiot",
+        "sv": 3600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 432.0
+      },
+      {
+        "k": "vermifuger les chiots",
+        "sv": 3600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 432.0
+      },
+      {
+        "k": "vermifuges pour chiots",
+        "sv": 3600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 432.0
+      },
+      {
+        "k": "vaccin chiots",
+        "sv": 2400,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 288.0
+      },
+      {
+        "k": "vaccin pour chiot",
+        "sv": 2400,
+        "diff": 5,
+        "intent": "informational",
+        "pr": 288.0
+      },
+      {
+        "k": "vaccin pour un chiot",
+        "sv": 2400,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 288.0
+      },
+      {
+        "k": "vaccination du chiot",
+        "sv": 2400,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 288.0
+      },
+      {
+        "k": "vaccination chiot prix",
+        "sv": 880,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 132.0
+      },
+      {
+        "k": "prix vaccination chiot et puce",
+        "sv": 320,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 48.0
+      },
+      {
+        "k": "vermifuge chiot 2 mois",
+        "sv": 390,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 46.8
+      },
+      {
+        "k": "vermifuge pour chiot 2 mois",
+        "sv": 390,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 46.8
+      },
+      {
+        "k": "anti puce et vermifuge chien",
+        "sv": 320,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 38.4
+      }
+    ]
+  },
+  "Propreté Chiot": {
+    "pillar": "chiot et propreté",
+    "pillar_sv": 1600,
+    "pillar_diff": 0,
+    "n": 59,
+    "total_volume": 16530,
+    "avg_difficulty": 3.7,
+    "top_spokes": [
+      {
+        "k": "chiot propreté",
+        "sv": 1600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 192.0
+      },
+      {
+        "k": "propreté chiot",
+        "sv": 1600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 192.0
+      },
+      {
+        "k": "propreté du chiot",
+        "sv": 1600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 192.0
+      },
+      {
+        "k": "apprendre au chiot la propreté",
+        "sv": 720,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "apprendre la propreté au chiot",
+        "sv": 720,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "apprendre la propreté chiot",
+        "sv": 720,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "apprendre la propreté à un chiot",
+        "sv": 720,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "apprendre propreté chiot",
+        "sv": 720,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "apprendre à un chiot la propreté",
+        "sv": 720,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "chiot apprendre la propreté",
+        "sv": 720,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "comment apprendre la propreté à un chiot",
+        "sv": 480,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 57.6
+      },
+      {
+        "k": "comment apprendre propreté chiot",
+        "sv": 480,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 57.6
+      },
+      {
+        "k": "tapis de propreté pour chiot",
+        "sv": 260,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 31.2
+      },
+      {
+        "k": "apprentissage chiot propreté",
+        "sv": 210,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 25.2
+      },
+      {
+        "k": "apprentissage propreté chiot",
+        "sv": 210,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 25.2
+      }
+    ]
+  },
+  "Développement & Étapes": {
+    "pillar": "chiot sevrage",
+    "pillar_sv": 1600,
+    "pillar_diff": 0,
+    "n": 19,
+    "total_volume": 8090,
+    "avg_difficulty": 4.1,
+    "top_spokes": [
+      {
+        "k": "sevrage chiot",
+        "sv": 1600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 192.0
+      },
+      {
+        "k": "sevrage des chiots",
+        "sv": 1600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 192.0
+      },
+      {
+        "k": "sevrage du chiot",
+        "sv": 1600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 192.0
+      },
+      {
+        "k": "sevrage chien",
+        "sv": 590,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 70.8
+      },
+      {
+        "k": "age sevrage chiot",
+        "sv": 170,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 20.4
+      },
+      {
+        "k": "chiot sevrage quel age",
+        "sv": 170,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 20.4
+      },
+      {
+        "k": "sevrage chiot age",
+        "sv": 110,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 13.2
+      },
+      {
+        "k": "sevrage d un chiot",
+        "sv": 110,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 13.2
+      },
+      {
+        "k": "temps de sevrage chiot",
+        "sv": 110,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 13.2
+      },
+      {
+        "k": "temps sevrage chiot",
+        "sv": 70,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 8.4
+      },
+      {
+        "k": "sevrage chiot 1 mois",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "sevrage des chiots a quel age",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "duree sevrage chiot",
+        "sv": 40,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 4.8
+      },
+      {
+        "k": "sevrage chien age",
+        "sv": 40,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 4.8
+      },
+      {
+        "k": "sevrage chiot duree",
+        "sv": 40,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 4.8
+      }
+    ]
+  },
+  "Divers / Chiot Général": {
+    "pillar": "chiot sevré",
+    "pillar_sv": 1600,
+    "pillar_diff": 0,
+    "n": 43,
+    "total_volume": 13540,
+    "avg_difficulty": 8.3,
+    "top_spokes": [
+      {
+        "k": "sevrer un chiot",
+        "sv": 1600,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 192.0
+      },
+      {
+        "k": "dronstop chiot",
+        "sv": 1300,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 156.0
+      },
+      {
+        "k": "chien croise papillon",
+        "sv": 880,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 105.6
+      },
+      {
+        "k": "noeud papillon pour chien",
+        "sv": 880,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 105.6
+      },
+      {
+        "k": "noeuds papillon pour chien",
+        "sv": 880,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 105.6
+      },
+      {
+        "k": "nœud papillon pour chien",
+        "sv": 880,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 105.6
+      },
+      {
+        "k": "chien de race papillon",
+        "sv": 720,
+        "diff": 7,
+        "intent": "informational",
+        "pr": 86.4
+      },
+      {
+        "k": "dronstop",
+        "sv": 480,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 57.6
+      },
+      {
+        "k": "drontal chiot",
+        "sv": 480,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 57.6
+      },
+      {
+        "k": "drontal pour chiot",
+        "sv": 480,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 57.6
+      },
+      {
+        "k": "milbemax chiot",
+        "sv": 480,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 57.6
+      },
+      {
+        "k": "panacur chiot",
+        "sv": 260,
+        "diff": 5,
+        "intent": "informational",
+        "pr": 31.2
+      },
+      {
+        "k": "dolthene chiot",
+        "sv": 210,
+        "diff": 8,
+        "intent": "informational",
+        "pr": 25.2
+      },
+      {
+        "k": "dolthene pour chiot",
+        "sv": 210,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 25.2
+      },
+      {
+        "k": "sociabilisation du chiot",
+        "sv": 210,
+        "diff": 9,
+        "intent": "informational",
+        "pr": 25.2
+      }
+    ]
+  },
+  "Croisés Teckel/Papillon": {
+    "pillar": "chien croisé papillon",
+    "pillar_sv": 880,
+    "pillar_diff": 0,
+    "n": 7,
+    "total_volume": 2130,
+    "avg_difficulty": 13.7,
+    "top_spokes": [
+      {
+        "k": "croisé papillon chien",
+        "sv": 880,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 105.6
+      },
+      {
+        "k": "teckel papillon",
+        "sv": 260,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 31.2
+      },
+      {
+        "k": "teckel croisé papillon",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "chien papillon croisé teckel",
+        "sv": 50,
+        "diff": 48,
+        "intent": "informational",
+        "pr": 1.25
+      },
+      {
+        "k": "chien croisé papillon teckel",
+        "sv": 10,
+        "diff": 48,
+        "intent": "informational",
+        "pr": 0.25
+      },
+      {
+        "k": "chien papillon teckel",
+        "sv": 0,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 0.0
+      }
+    ]
+  },
+  "Cage & Enrichissement": {
+    "pillar": "cage chiot",
+    "pillar_sv": 480,
+    "pillar_diff": 0,
+    "n": 29,
+    "total_volume": 5650,
+    "avg_difficulty": 11.6,
+    "top_spokes": [
+      {
+        "k": "cage pour chiot",
+        "sv": 480,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 72.0
+      },
+      {
+        "k": "chiot cage",
+        "sv": 480,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 72.0
+      },
+      {
+        "k": "kong pour chiot",
+        "sv": 720,
+        "diff": 19,
+        "intent": "commercial",
+        "pr": 56.84
+      },
+      {
+        "k": "jouet chiot kong",
+        "sv": 480,
+        "diff": 17,
+        "intent": "commercial",
+        "pr": 42.35
+      },
+      {
+        "k": "jouet kong chiot",
+        "sv": 480,
+        "diff": 17,
+        "intent": "commercial",
+        "pr": 42.35
+      },
+      {
+        "k": "jouet kong pour chiot",
+        "sv": 480,
+        "diff": 17,
+        "intent": "commercial",
+        "pr": 42.35
+      },
+      {
+        "k": "jouets kong chiot",
+        "sv": 480,
+        "diff": 17,
+        "intent": "commercial",
+        "pr": 42.35
+      },
+      {
+        "k": "jouets kong pour chiot",
+        "sv": 480,
+        "diff": 17,
+        "intent": "commercial",
+        "pr": 42.35
+      },
+      {
+        "k": "cage chiot nuit",
+        "sv": 110,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 16.5
+      },
+      {
+        "k": "cage pour chiot la nuit",
+        "sv": 110,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 16.5
+      },
+      {
+        "k": "chiot cage nuit",
+        "sv": 110,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 16.5
+      },
+      {
+        "k": "cage pour chiot interieur",
+        "sv": 70,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 10.5
+      },
+      {
+        "k": "remplir un kong pour chiot",
+        "sv": 70,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 10.5
+      },
+      {
+        "k": "cage chiot maison",
+        "sv": 50,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 7.5
+      },
+      {
+        "k": "cage d éducation chiot",
+        "sv": 50,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 7.5
+      }
+    ]
+  },
+  "Éducation & Obéissance": {
+    "pillar": "comment éduquer chiot",
+    "pillar_sv": 590,
+    "pillar_diff": 0,
+    "n": 21,
+    "total_volume": 3410,
+    "avg_difficulty": 8.7,
+    "top_spokes": [
+      {
+        "k": "comment éduquer un chiot",
+        "sv": 590,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 70.8
+      },
+      {
+        "k": "éduquer son chiot",
+        "sv": 480,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 57.6
+      },
+      {
+        "k": "éduquer chiot",
+        "sv": 320,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 38.4
+      },
+      {
+        "k": "éduquer un chiot",
+        "sv": 320,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 38.4
+      },
+      {
+        "k": "apprendre le rappel à son chien",
+        "sv": 210,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 25.2
+      },
+      {
+        "k": "éduquer son chiot pas à pas mois par mois",
+        "sv": 170,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 20.4
+      },
+      {
+        "k": "apprendre le rappel à son chiot",
+        "sv": 110,
+        "diff": 12,
+        "intent": "informational",
+        "pr": 11.0
+      },
+      {
+        "k": "comment bien éduquer un chiot",
+        "sv": 70,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 8.4
+      },
+      {
+        "k": "comment éduquer son chiot",
+        "sv": 70,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 8.4
+      },
+      {
+        "k": "comment éduquer un chiot de 2 mois",
+        "sv": 70,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 8.4
+      },
+      {
+        "k": "comment éduquer un chiot de 3 mois",
+        "sv": 70,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 8.4
+      },
+      {
+        "k": "dressage chien rappel",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "dresser un chien au rappel",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "rappel du chien dressage",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "éduquer son chiot pas à pas mois par mois pdf",
+        "sv": 40,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 4.8
+      }
+    ]
+  },
+  "Adoption & Choix": {
+    "pillar": "chien epagneul nain papillon à vendre petit prix non lof",
+    "pillar_sv": 320,
+    "pillar_diff": 0,
+    "n": 2,
+    "total_volume": 350,
+    "avg_difficulty": 0.0,
+    "top_spokes": [
+      {
+        "k": "dronstop chiot prix",
+        "sv": 30,
+        "diff": 0,
+        "intent": "commercial",
+        "pr": 4.5
+      }
+    ]
+  },
+  "Socialisation & Morsure": {
+    "pillar": "chiot nuit pleure",
+    "pillar_sv": 390,
+    "pillar_diff": 0,
+    "n": 21,
+    "total_volume": 3510,
+    "avg_difficulty": 7.3,
+    "top_spokes": [
+      {
+        "k": "chiot pleure la nuit",
+        "sv": 390,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 46.8
+      },
+      {
+        "k": "chiot pleure nuit",
+        "sv": 390,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 46.8
+      },
+      {
+        "k": "chiot qui pleure la nuit",
+        "sv": 390,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 46.8
+      },
+      {
+        "k": "pendant combien de temps un chiot pleure la nuit",
+        "sv": 320,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 38.4
+      },
+      {
+        "k": "socialisation chiot",
+        "sv": 210,
+        "diff": 3,
+        "intent": "informational",
+        "pr": 25.2
+      },
+      {
+        "k": "socialisation du chiot",
+        "sv": 210,
+        "diff": 3,
+        "intent": "informational",
+        "pr": 25.2
+      },
+      {
+        "k": "socialiser un chiot",
+        "sv": 210,
+        "diff": 3,
+        "intent": "informational",
+        "pr": 25.2
+      },
+      {
+        "k": "mon chien pleure la nuit",
+        "sv": 170,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 20.4
+      },
+      {
+        "k": "mon chiot pleure la nuit",
+        "sv": 170,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 20.4
+      },
+      {
+        "k": "chiot socialisation",
+        "sv": 210,
+        "diff": 14,
+        "intent": "informational",
+        "pr": 18.0
+      },
+      {
+        "k": "que faire quand mon chiot pleure la nuit",
+        "sv": 70,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 8.4
+      },
+      {
+        "k": "chien pleure la nuit",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "chiot qui pleure la nuit que faire",
+        "sv": 50,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 6.0
+      },
+      {
+        "k": "combien de temps un chiot pleure la nuit",
+        "sv": 40,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 4.8
+      },
+      {
+        "k": "chiot pleure la nuit que faire",
+        "sv": 30,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 3.6
+      }
+    ]
+  },
+  "Accessoires & Matériel": {
+    "pillar": "collier chien noeud papillon",
+    "pillar_sv": 110,
+    "pillar_diff": 0,
+    "n": 3,
+    "total_volume": 330,
+    "avg_difficulty": 0.0,
+    "top_spokes": [
+      {
+        "k": "collier noeud papillon pour chien",
+        "sv": 110,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 13.2
+      },
+      {
+        "k": "collier pour chien noeud papillon",
+        "sv": 110,
+        "diff": 0,
+        "intent": "informational",
+        "pr": 13.2
+      }
+    ]
+  },
+  "Chiot en Appartement": {
+    "pillar": "chiot appartement",
+    "pillar_sv": 30,
+    "pillar_diff": 49,
+    "n": 2,
+    "total_volume": 60,
+    "avg_difficulty": 49.0,
+    "top_spokes": [
+      {
+        "k": "chiot en appartement",
+        "sv": 30,
+        "diff": 49,
+        "intent": "informational",
+        "pr": 0.73
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+---
+import { SITE } from '~/config/site';
+
+interface Crumb {
+  label: string;
+  href?: string;
+}
+interface Props {
+  items: Crumb[];
+}
+const { items } = Astro.props;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.label,
+    ...(c.href ? { item: new URL(c.href, SITE.url).toString() } : {}),
+  })),
+};
+---
+<nav aria-label="Fil d'Ariane" class="text-sm text-[var(--color-muted)] mb-6">
+  <ol class="flex flex-wrap items-center gap-1.5">
+    {items.map((c, i) => (
+      <li class="flex items-center gap-1.5">
+        {c.href && i < items.length - 1 ? (
+          <a href={c.href} class="no-underline hover:text-[var(--color-terracotta)]">{c.label}</a>
+        ) : (
+          <span class="text-[var(--color-ink)]">{c.label}</span>
+        )}
+        {i < items.length - 1 && <span aria-hidden="true" class="text-[var(--color-line)]">/</span>}
+      </li>
+    ))}
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

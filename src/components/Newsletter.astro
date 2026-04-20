@@ -1,0 +1,61 @@
+---
+import { SITE } from '~/config/site';
+
+interface Props {
+  compact?: boolean;
+  title?: string;
+  subtitle?: string;
+}
+const {
+  compact = false,
+  title = 'Le Courrier de Milou',
+  subtitle = '1 email par semaine, zéro spam. 1 guide pratique + 1 histoire du journal.',
+} = Astro.props;
+
+// Klaviyo native endpoint (client-side JS submit would be better,
+// but we expose a form action placeholder so Julien n'a qu'à remplir le listId).
+const klaviyoAction = `https://manage.kmail-lists.com/subscriptions/subscribe?a=${SITE.klaviyo.companyId}&g=${SITE.klaviyo.listId}`;
+---
+<section
+  class:list={[
+    'not-prose rounded-[var(--radius-lg)] border border-[var(--color-line)] bg-white',
+    compact ? 'p-6 md:p-8' : 'p-8 md:p-12',
+  ]}
+>
+  <div class:list={[compact ? 'md:flex md:items-center md:gap-8' : 'max-w-2xl mx-auto text-center']}>
+    <div class={compact ? 'md:flex-1 mb-5 md:mb-0' : 'mb-6'}>
+      <p class="text-xs uppercase tracking-[0.25em] text-[var(--color-terracotta)] mb-2">Newsletter</p>
+      <h2 class:list={[compact ? 'text-2xl md:text-3xl' : 'text-3xl md:text-4xl', 'mb-2']}>{title}</h2>
+      <p class="text-[var(--color-muted)] text-base leading-relaxed">{subtitle}</p>
+    </div>
+
+    <form
+      action={klaviyoAction}
+      method="post"
+      target="_blank"
+      class:list={[compact ? 'md:flex-1' : '']}
+      data-form="newsletter"
+    >
+      <label for="nl-email" class="sr-only">Adresse email</label>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <input
+          id="nl-email"
+          name="email"
+          type="email"
+          required
+          placeholder="votre@email.fr"
+          class="flex-1 px-4 py-3 rounded-[var(--radius-sm)] border border-[var(--color-line)] bg-[var(--color-cream)] text-[var(--color-ink)] placeholder:text-[var(--color-muted)] focus:border-[var(--color-terracotta)] outline-none"
+        />
+        <button
+          type="submit"
+          class="px-6 py-3 rounded-[var(--radius-sm)] bg-[var(--color-ink)] text-[var(--color-cream)] font-medium hover:bg-[var(--color-moka)] transition-colors"
+        >
+          S'inscrire
+        </button>
+      </div>
+      <p class="text-xs text-[var(--color-muted)] mt-3">
+        En vous inscrivant, vous acceptez notre <a href="/confidentialite" class="underline">politique de confidentialité</a>. Désabonnement en 1 clic.
+      </p>
+    </form>
+  </div>
+</section>

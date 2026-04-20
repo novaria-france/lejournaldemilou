@@ -1,0 +1,5743 @@
+{
+  "version": "0.1.20260420",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "0.0919 sec.",
+  "cost": 0.015,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "04210022-1488-0399-0000-842c3b1dfd01",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "0.0825 sec.",
+      "cost": 0.015,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "dataforseo_labs",
+        "google",
+        "keyword_suggestions",
+        "live"
+      ],
+      "data": {
+        "api": "dataforseo_labs",
+        "function": "keyword_suggestions",
+        "se_type": "google",
+        "keyword": "kong chiot",
+        "location_code": 2250,
+        "language_code": "fr",
+        "include_seed_keyword": true,
+        "include_serp_info": false,
+        "limit": 100
+      },
+      "result": [
+        {
+          "se_type": "google",
+          "seed_keyword": "kong chiot",
+          "seed_keyword_data": {
+            "se_type": "google",
+            "keyword": "kong chiot",
+            "location_code": 2250,
+            "language_code": "fr",
+            "keyword_info": {
+              "se_type": "google",
+              "last_updated_time": "2026-04-19 12:16:55 +00:00",
+              "competition": 1,
+              "competition_level": "HIGH",
+              "cpc": 0.54,
+              "search_volume": 720,
+              "low_top_of_page_bid": 0.17,
+              "high_top_of_page_bid": 0.76,
+              "categories": [
+                10015,
+                10130,
+                10684,
+                11969
+              ],
+              "monthly_searches": [
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "search_volume": 720
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "search_volume": 720
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "search_volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "search_volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "search_volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "search_volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "search_volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "search_volume": 590
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "search_volume": 590
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "search_volume": 590
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "search_volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "search_volume": 720
+                }
+              ],
+              "search_volume_trend": {
+                "monthly": 0,
+                "quarterly": -18,
+                "yearly": 22
+              }
+            },
+            "keyword_info_normalized_with_bing": null,
+            "keyword_info_normalized_with_clickstream": null,
+            "clickstream_keyword_info": null,
+            "keyword_properties": {
+              "se_type": "google",
+              "core_keyword": "kong pour chiot",
+              "synonym_clustering_algorithm": "text_processing",
+              "keyword_difficulty": 19,
+              "detected_language": "en",
+              "is_another_language": true,
+              "words_count": 2
+            },
+            "serp_info": {
+              "se_type": "google",
+              "check_url": "https://www.google.fr/search?q=kong%20chiot&num=100&hl=fr&gl=FR&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=w+CAIQIFISCTFXeDMpoFQNEffZR8eWP_1r",
+              "serp_item_types": [
+                "organic",
+                "people_also_ask",
+                "video",
+                "related_searches"
+              ],
+              "se_results_count": 1060000,
+              "last_updated_time": "2023-08-27 22:13:37 +00:00",
+              "previous_updated_time": "2023-07-23 17:32:29 +00:00"
+            },
+            "search_intent_info": {
+              "se_type": "google",
+              "main_intent": "commercial",
+              "foreign_intent": null,
+              "last_updated_time": "2023-03-04 19:31:13 +00:00"
+            },
+            "avg_backlinks_info": {
+              "se_type": "google",
+              "backlinks": 25.9,
+              "dofollow": 20.7,
+              "referring_pages": 22.2,
+              "referring_domains": 10.1,
+              "referring_main_domains": 12.4,
+              "rank": 59.6,
+              "main_domain_rank": 410,
+              "last_updated_time": "2023-08-27 19:13:38 +00:00"
+            }
+          },
+          "location_code": 2250,
+          "language_code": "fr",
+          "total_count": 50,
+          "items_count": 50,
+          "offset": 0,
+          "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo1MCwiUmVxdWVzdERhdGEiOnsia2V5d29yZCI6ImtvbmcgY2hpb3QiLCJpbmNsdWRlX3NlZWRfa2V5d29yZCI6dHJ1ZSwiZnVsbF9tYXRjaCI6ZmFsc2UsImxvYWRfc2VycF9pbmZvIjpmYWxzZSwic2VhcmNoX2FmdGVyX3Rva2VuIjpudWxsLCJpZ25vcmVfc3lub255bXMiOmZhbHNlLCJsYW5ndWFnZSI6ImZyIiwic2VhcmNoX2VuZ2luZSI6Imdvb2dsZSIsImxvY2F0aW9uIjoyMjUwLCJ1c2VfbmV3X2NhdGVnb3JpZXMiOnRydWUsIm9yZGVyX2J5Ijp7Im9yZGVyX2ZpZWxkIjoia2V5d29yZF9pbmZvLnNlYXJjaF92b2x1bWUiLCJvcmRlcl90eXBlIjoiRGVzYyIsIm5leHQiOm51bGx9LCJsaW1pdCI6MTAwLCJvZmZzZXQiOjAsImFpZCI6MTQ4ODA5LCJ1c2VfY2FjaGUiOnRydWUsInRhc2tfaWQiOiIwNDIxMDAyMi0xNDg4LTAzOTktMDAwMC04NDJjM2IxZGZkMDEiLCJmbGFncyI6bnVsbH0sIlJhd1F1ZXJ5IjpudWxsLCJJZCI6IjQxMDYwMzY0LTdkZGYtNDlhZi04NDcwLWY3MGU3YTNhODQ2YiIsIlNlYXJjaEFmdGVyRGF0YSI6Wy05MjIzMzcyMDM2ODU0Nzc1ODA4LCJmZDNjY2FkOC0zMjU0LWE3ZDItOGEwYy1lMDExNjZhZWJiMjAiXSwiRXhlY3V0b3IiOi05MTg0NDA1OTQwNDQ0NTE3NjMzfQ==",
+          "items": [
+            {
+              "se_type": "google",
+              "keyword": "kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 01:25:38 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.54,
+                "search_volume": 720,
+                "low_top_of_page_bid": 0.17,
+                "high_top_of_page_bid": 0.76,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 720
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 720
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 880
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 720
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 880
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 720
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 720
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 720
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 720
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -18,
+                  "yearly": 22
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 19,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 30.9,
+                "dofollow": 24,
+                "referring_pages": 25.5,
+                "referring_domains": 10.1,
+                "referring_main_domains": 13.3,
+                "rank": 66.2,
+                "main_domain_rank": 420.9,
+                "last_updated_time": "2023-11-05 10:29:42 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": [
+                  "informational"
+                ],
+                "last_updated_time": "2026-04-20 05:50:31 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-09 16:26:35 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.42,
+                "search_volume": 480,
+                "low_top_of_page_bid": 0.13,
+                "high_top_of_page_bid": 0.37,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 480
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -18,
+                  "yearly": -18
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "jouet kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 17,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 8,
+                "dofollow": 7.4,
+                "referring_pages": 7.9,
+                "referring_domains": 3.1,
+                "referring_main_domains": 4.3,
+                "rank": 39,
+                "main_domain_rank": 438.6,
+                "last_updated_time": "2023-10-15 16:15:12 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 07:13:52 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouets kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-16 11:03:05 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.42,
+                "search_volume": 480,
+                "low_top_of_page_bid": 0.13,
+                "high_top_of_page_bid": 0.37,
+                "categories": [
+                  10015,
+                  10125,
+                  10671,
+                  11939
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 480
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -18,
+                  "yearly": -18
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "jouet kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 17,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 42.9,
+                "dofollow": 28.5,
+                "referring_pages": 30.1,
+                "referring_domains": 10.1,
+                "referring_main_domains": 13.3,
+                "rank": 66.2,
+                "main_domain_rank": 420.9,
+                "last_updated_time": "2023-11-06 18:06:07 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 04:55:27 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouets kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-15 05:14:01 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.42,
+                "search_volume": 480,
+                "low_top_of_page_bid": 0.13,
+                "high_top_of_page_bid": 0.37,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 480
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -18,
+                  "yearly": -18
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "jouet kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 17,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 8,
+                "dofollow": 7.4,
+                "referring_pages": 7.9,
+                "referring_domains": 3.1,
+                "referring_main_domains": 4.3,
+                "rank": 39,
+                "main_domain_rank": 394.5,
+                "last_updated_time": "2023-10-18 14:12:02 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 05:57:11 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-13 19:16:32 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.42,
+                "search_volume": 480,
+                "low_top_of_page_bid": 0.13,
+                "high_top_of_page_bid": 0.37,
+                "categories": [
+                  10015,
+                  10125,
+                  10671,
+                  11939
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 480
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -18,
+                  "yearly": -18
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 17,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 42.9,
+                "dofollow": 28.5,
+                "referring_pages": 30.1,
+                "referring_domains": 10.1,
+                "referring_main_domains": 13.3,
+                "rank": 66.2,
+                "main_domain_rank": 414.3,
+                "last_updated_time": "2023-11-06 18:06:09 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 04:19:57 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet chiot kong",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-19 14:15:44 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.42,
+                "search_volume": 480,
+                "low_top_of_page_bid": 0.13,
+                "high_top_of_page_bid": 0.37,
+                "categories": [
+                  10015,
+                  10125,
+                  10671,
+                  11939
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 320
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 590
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 480
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 390
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 480
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -18,
+                  "yearly": -18
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "jouet kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 17,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 8,
+                "dofollow": 7.4,
+                "referring_pages": 7.9,
+                "referring_domains": 3.1,
+                "referring_main_domains": 4.3,
+                "rank": 39,
+                "main_domain_rank": 408.2,
+                "last_updated_time": "2023-10-18 14:12:07 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 05:44:59 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "remplir un kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-18 23:40:23 +00:00",
+                "competition": 0.8,
+                "competition_level": "HIGH",
+                "cpc": 0.12,
+                "search_volume": 70,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 90
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 90
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 90
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 25,
+                  "quarterly": -29,
+                  "yearly": -44
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": 0,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": {
+                "se_type": "google",
+                "backlinks": 0.2,
+                "dofollow": 0.2,
+                "referring_pages": 0.2,
+                "referring_domains": 0.1,
+                "referring_main_domains": 0.1,
+                "rank": 3.7,
+                "main_domain_rank": 444.9,
+                "last_updated_time": "2025-12-24 07:56:28 +00:00"
+              },
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-06 05:30:12 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "recette kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 12:36:58 +00:00",
+                "competition": 0.42,
+                "competition_level": "MEDIUM",
+                "cpc": 0.65,
+                "search_volume": 30,
+                "low_top_of_page_bid": 0.74,
+                "high_top_of_page_bid": 2.16,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 20
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 50,
+                  "quarterly": -25,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": null,
+                "last_updated_time": "2023-09-03 13:13:34 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "que mettre dans un kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-14 12:51:53 +00:00",
+                "competition": 0.98,
+                "competition_level": "HIGH",
+                "cpc": 0.75,
+                "search_volume": 30,
+                "low_top_of_page_bid": 0.16,
+                "high_top_of_page_bid": 0.7,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 40
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -29,
+                  "quarterly": 0,
+                  "yearly": 400
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 44,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 7
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "transactional"
+                ],
+                "last_updated_time": "2023-03-06 04:41:31 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "quoi mettre dans un kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-19 16:00:40 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.53,
+                "search_volume": 30,
+                "low_top_of_page_bid": 0.2,
+                "high_top_of_page_bid": 1.12,
+                "categories": [
+                  10015,
+                  10130,
+                  10683,
+                  10684,
+                  11963,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 70
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -29,
+                  "quarterly": -29,
+                  "yearly": 400
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 7
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "transactional"
+                ],
+                "last_updated_time": "2025-10-16 13:14:04 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong easy treat chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-09 21:59:38 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.65,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.16,
+                "high_top_of_page_bid": 0.67,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 20
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -33,
+                  "quarterly": -33,
+                  "yearly": 100
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "transactional"
+                ],
+                "last_updated_time": "2023-03-04 19:31:13 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong congelé chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-19 12:14:48 +00:00",
+                "competition": 0.98,
+                "competition_level": "HIGH",
+                "cpc": 0.1,
+                "search_volume": 20,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683,
+                  10684,
+                  11963,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 20
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 50
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-04 19:31:13 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot amazon",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-11 10:05:03 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.08,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.06,
+                "high_top_of_page_bid": 0.16,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 20
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -50,
+                  "quarterly": -67,
+                  "yearly": -50
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-03-31 19:26:09 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "pâte kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 10:54:05 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.43,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.12,
+                "high_top_of_page_bid": 0.36,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -50,
+                  "yearly": -50
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 46,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-05 13:32:16 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "pate kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-15 04:17:49 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.43,
+                "search_volume": 20,
+                "low_top_of_page_bid": 0.12,
+                "high_top_of_page_bid": 0.36,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -50,
+                  "yearly": -50
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "keyword_metrics",
+                "keyword_difficulty": 46,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-06 21:24:44 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "que mettre dans un kong pour un chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-09 12:10:55 +00:00",
+                "competition": 0.98,
+                "competition_level": "HIGH",
+                "cpc": 0.33,
+                "search_volume": 20,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683,
+                  10684,
+                  11963,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 50
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 40
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": -33,
+                  "yearly": 100
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "que mettre dans un kong pour chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 44,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 8
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-06 04:41:31 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jeux kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-09 18:38:48 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "keyword_metrics",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 04:45:29 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot recette",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-18 03:59:28 +00:00",
+                "competition": 0.51,
+                "competition_level": "MEDIUM",
+                "cpc": 0.2,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "recette kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": null,
+                "last_updated_time": "2023-09-04 07:22:05 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong puppy pour petit chien et chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-09 08:43:21 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.57,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10015,
+                  10130,
+                  10130,
+                  10683,
+                  10683,
+                  11963
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "keyword_metrics",
+                "keyword_difficulty": 49,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 8
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 07:27:00 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong recette chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-18 16:02:36 +00:00",
+                "competition": 0.29,
+                "competition_level": "LOW",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683,
+                  10684,
+                  11963,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "recette kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": null,
+                "last_updated_time": "2023-07-06 11:04:45 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "pate a kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 13:09:20 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.51,
+                "search_volume": 10,
+                "low_top_of_page_bid": 0.12,
+                "high_top_of_page_bid": 1.04,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-08-31 01:15:10 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "quoi mettre dans un kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-18 12:37:34 +00:00",
+                "competition": 0.83,
+                "competition_level": "HIGH",
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683,
+                  10684,
+                  11963,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "quoi mettre dans un kong pour chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 6
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-06 04:52:22 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "recette kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 22:58:19 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -100,
+                  "quarterly": -100,
+                  "yearly": -100
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "recette kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-09-03 13:04:12 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "os kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 21:48:10 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.24,
+                "search_volume": 10,
+                "low_top_of_page_bid": 0.1,
+                "high_top_of_page_bid": 0.39,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "pt",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-06 18:06:03 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "recette pour kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-16 20:46:44 +00:00",
+                "competition": 0.27,
+                "competition_level": "LOW",
+                "cpc": 0.81,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "recette kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-09-04 02:16:11 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet pour chiot kong",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-11 19:32:52 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.33,
+                "search_volume": 10,
+                "low_top_of_page_bid": 0.1,
+                "high_top_of_page_bid": 0.34,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 30
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": -50,
+                  "quarterly": -50,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "jouet kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 17,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 05:17:34 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "balle kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-04-17 13:39:54 +00:00",
+                "competition": 1,
+                "competition_level": "HIGH",
+                "cpc": 0.25,
+                "search_volume": 10,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2026,
+                    "month": 3,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 2,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2026,
+                    "month": 1,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 20
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 10
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 10
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-06-19 20:16:31 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong os chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-01 16:48:43 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "os kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "pt",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-04 19:31:14 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot bouledogue français",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-25 02:40:35 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969,
+                  13014
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 06:33:47 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "amazon kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-23 11:51:55 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "kong chiot amazon",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-03 03:45:42 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong bleu chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-30 05:39:48 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 07:22:48 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "taille kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-01 02:25:24 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969,
+                  13013,
+                  13014
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-02 21:44:18 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot xs",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-23 22:15:30 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-04 19:31:13 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong spécial chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-29 06:37:17 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 05:26:03 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot pas cher",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-27 18:24:02 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 06:37:56 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "acheter kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-02 10:31:53 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-03 02:59:22 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong chiot amazon",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-27 13:06:13 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  13575,
+                  13860
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 05:23:58 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "balle kong pour chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-30 08:20:49 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "balle kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": [
+                  "informational"
+                ],
+                "last_updated_time": "2026-04-17 21:23:17 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot taille l",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-28 14:37:02 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "transactional"
+                ],
+                "last_updated_time": "2026-04-20 06:01:30 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "frisbee kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-23 16:46:40 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-03 20:24:37 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong friandise chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-27 22:54:02 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683,
+                  10684,
+                  11963,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "friandise kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": [
+                  "navigational"
+                ],
+                "last_updated_time": "2023-03-04 19:31:13 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong puppy chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-25 08:48:22 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969,
+                  13014
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "commercial"
+                ],
+                "last_updated_time": "2023-03-04 19:31:14 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "pâte pour kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-25 16:56:38 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "pâte kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 46,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": [
+                  "transactional"
+                ],
+                "last_updated_time": "2023-03-05 13:32:18 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "friandise kong stuff'n spécial chiot de kong",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-24 09:57:52 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683,
+                  10684,
+                  11963,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 7
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "navigational",
+                "foreign_intent": [
+                  "transactional"
+                ],
+                "last_updated_time": "2023-03-03 20:23:43 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "friandise kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-29 08:53:46 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-03 20:23:43 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot taille m",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-02 14:01:40 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10683
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "informational",
+                "foreign_intent": [
+                  "transactional",
+                  "commercial"
+                ],
+                "last_updated_time": "2026-04-20 06:33:47 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "farcir kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-23 09:00:43 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "ca",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-03 14:20:53 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "kong chiot golden",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-26 09:55:59 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969,
+                  13013
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "en",
+                "is_another_language": true,
+                "words_count": 3
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-04 19:31:13 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "pâte à kong chiot",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-01-23 10:57:56 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10130,
+                  10684,
+                  11969
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": "pâte kong chiot",
+                "synonym_clustering_algorithm": "text_processing",
+                "keyword_difficulty": 46,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 4
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "commercial",
+                "foreign_intent": null,
+                "last_updated_time": "2023-03-05 13:32:25 +00:00"
+              }
+            },
+            {
+              "se_type": "google",
+              "keyword": "jouet kong chiot berger australien",
+              "location_code": 2250,
+              "language_code": "fr",
+              "keyword_info": {
+                "se_type": "google",
+                "last_updated_time": "2026-02-02 13:51:23 +00:00",
+                "competition": null,
+                "competition_level": null,
+                "cpc": null,
+                "search_volume": null,
+                "low_top_of_page_bid": null,
+                "high_top_of_page_bid": null,
+                "categories": [
+                  10015,
+                  10125,
+                  10671,
+                  11932
+                ],
+                "monthly_searches": [
+                  {
+                    "year": 2025,
+                    "month": 12,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 11,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 10,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 9,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 8,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 7,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 6,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 5,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 4,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 3,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 2,
+                    "search_volume": 0
+                  },
+                  {
+                    "year": 2025,
+                    "month": 1,
+                    "search_volume": 0
+                  }
+                ],
+                "search_volume_trend": {
+                  "monthly": 0,
+                  "quarterly": 0,
+                  "yearly": 0
+                }
+              },
+              "keyword_info_normalized_with_bing": null,
+              "keyword_info_normalized_with_clickstream": null,
+              "clickstream_keyword_info": null,
+              "keyword_properties": {
+                "se_type": "google",
+                "core_keyword": null,
+                "synonym_clustering_algorithm": null,
+                "keyword_difficulty": null,
+                "detected_language": "fr",
+                "is_another_language": false,
+                "words_count": 5
+              },
+              "serp_info": null,
+              "avg_backlinks_info": null,
+              "search_intent_info": {
+                "se_type": "google",
+                "main_intent": "transactional",
+                "foreign_intent": null,
+                "last_updated_time": "2026-04-20 04:50:50 +00:00"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

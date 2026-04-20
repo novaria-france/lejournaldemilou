@@ -1,0 +1,96 @@
+---
+import { getCollection, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import Newsletter from '~/components/Newsletter.astro';
+import PawDivider from '~/components/PawDivider.astro';
+import { SITE } from '~/config/site';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('journal', ({ data }) => !data.draft);
+  return entries.map((e) => ({
+    params: { slug: e.id.replace(/\.(md|mdx)$/, '') },
+    props: { entry: e },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const data = entry.data;
+const dateFmt = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: data.title,
+  description: data.excerpt,
+  datePublished: data.date.toISOString(),
+  author: {
+    '@type': 'Person',
+    name: 'Milou',
+    description: 'Chiot croisé Teckel × Papillon, narrateur à la 1ère personne',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.org.legalName,
+    url: SITE.url,
+  },
+  inLanguage: SITE.locale,
+  image: data.heroImage?.src ?? data.heroImageUrl ?? `${SITE.url}${SITE.defaultOgImage}`,
+};
+---
+<BaseLayout
+  title={data.title}
+  description={data.excerpt}
+  ogType="article"
+  publishedTime={data.date.toISOString()}
+  jsonLd={schema}
+>
+  <article class="container-wide pt-10 md:pt-16 pb-16">
+    <Breadcrumbs
+      items={[
+        { label: 'Accueil', href: '/' },
+        { label: 'Journal', href: '/journal' },
+        { label: data.title },
+      ]}
+    />
+
+    <header class="max-w-2xl mb-10">
+      <p class="text-xs uppercase tracking-[0.25em] text-[var(--color-terracotta)] mb-4">
+        <time datetime={data.date.toISOString()}>{dateFmt.format(data.date)}</time>
+        {data.mood && <> · {data.mood}</>}
+      </p>
+      <h1 class="text-4xl md:text-6xl leading-[1.05] mb-5" style="font-variation-settings: 'opsz' 144;">{data.title}</h1>
+    </header>
+
+    {data.heroImage && (
+      <figure class="mb-12 rounded-[var(--radius-lg)] overflow-hidden max-w-4xl">
+        <Image
+          src={data.heroImage}
+          alt={data.heroImageAlt}
+          widths={[600, 900, 1200]}
+          sizes="(max-width: 900px) 100vw, 900px"
+          class="w-full aspect-[16/10] object-cover"
+        />
+      </figure>
+    )}
+
+    <div class="container-prose">
+      <div class="prose-milou">
+        <Content />
+      </div>
+      <PawDivider />
+      <p class="text-center mt-8">
+        <span class="diary-signature">— Milou 🐾</span>
+      </p>
+    </div>
+
+    <div class="max-w-3xl mx-auto mt-16">
+      <Newsletter
+        title="Les nouvelles entrées du journal, chez vous."
+        subtitle="Le Courrier de Milou — 1 email par semaine, entre guide et histoire."
+      />
+    </div>
+  </article>
+</BaseLayout>
